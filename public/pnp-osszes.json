@@ -515,7 +515,7 @@
     },
     {
       "id": "pnp-13",
-      "prompt": "Melyik végzés ellen van helye fellebbezésnek? Budai Komornyik Kft. 2021. január 20-án tartott egy taggyűlést, melyen 3 esztendőre új ügyvezetőt választott és további változásokat fogadtak el. A változások alapján folyó év február 11-én változásbejegyzési kérelem benyújtására került sor. A taggyűlés összehívására vonatkozó meghívó azonban bizonyíthatóan nem felelt meg a szabályoknak. Vizsgálja-e ezt a kérdést a cégbíróság a változásbejegyzési eljárás keretében?",
+      "prompt": "Budai Komornyik Kft. 2021. január 20-án tartott egy taggyűlést, melyen 3 esztendőre új ügyvezetőt választott és további változásokat fogadtak el. A változások alapján folyó év február 11-én változásbejegyzési kérelem benyújtására került sor. A taggyűlés összehívására vonatkozó meghívó azonban bizonyíthatóan nem felelt meg a szabályoknak. Vizsgálja-e ezt a kérdést a cégbíróság a változásbejegyzési eljárás keretében?",
       "options": [
         {
           "id": "q13-opt-0",
@@ -550,7 +550,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 45. § / 50. § (a változásbejegyzési eljárásban nem vizsgálja; törvényességi felügyeletben viszont igen)"
     },
     {
       "id": "pnp-14",
@@ -998,7 +999,7 @@
           "label": "b",
           "text": "a bíróság visszautasítja a kérelmet",
           "isCorrect": true,
-          "certainty": "uncertain"
+          "certainty": "law"
         },
         {
           "id": "q25-opt-2",
@@ -1020,7 +1021,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 25. §"
+      "note": "Cstv. 25. § (1) b) (moratórium idején előterjesztett kérelmet a bíróság visszautasítja)"
     },
     {
       "id": "pnp-26",
@@ -5189,8 +5190,8 @@
           "id": "q136-opt-0",
           "label": "a",
           "text": "a bíróság visszautasítja a kérelmet",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "q136-opt-1",
@@ -5203,8 +5204,8 @@
           "id": "q136-opt-2",
           "label": "c",
           "text": "a bíróság a felszámolási eljárást a csődeljárás jogerős befejezéséig felfüggeszti",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q136-opt-3",
@@ -5219,7 +5220,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 25. §"
+      "note": "Cstv. 25. § (1) b) (moratórium idején előterjesztett kérelmet a bíróság visszautasítja)"
     },
     {
       "id": "pnp-137",
@@ -6065,45 +6066,6 @@
           "text": "A cégbíróság cégbejegyzési eljárásban akár a kérelem beérkezését követő nyolcadik és tizenötödik munkanap között is élhet hiánypótlási felhívással. szerk.: előadásban külön fel lett hívva rá a figyelem",
           "isCorrect": true,
           "certainty": "confirmed"
-        }
-      ],
-      "pageNumber": 103,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
-      "id": "pnp-168",
-      "prompt": "Budai Komornyik Kft. 2021. január 20-án tartott egy taggyűlést, melyen 3 esztendőre új ügyvezetőt választott és további változásokat fogadtak el. A változások alapján folyó év február 11-én változásbejegyzési kérelem benyújtására került sor. A taggyűlés összehívására vonatkozó meghívó azonban bizonyíthatóan nem felelt meg a szabályoknak. Vizsgálja-e ezt a kérdést a cégbíróság a változásbejegyzési eljárás keretében?",
-      "options": [
-        {
-          "id": "q168-opt-0",
-          "label": "a",
-          "text": "Nem, hiszen a változásbejegyzési eljárásban a cégbíróság vizsgálata erre nem terjed ki.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q168-opt-1",
-          "label": "b",
-          "text": "Igen, a cégbíróság hiánypótlási eljárásban köteles bekérni a meghívót és annak alapján hoz döntést.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q168-opt-2",
-          "label": "c",
-          "text": "Nem, a cégbíróság semmilyen eljárásában nem vizsgálhatja ezt a kérdést. szerk.: köze nincs ehhez",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q168-opt-3",
-          "label": "d",
-          "text": "Igen, hiszen a cégbíróság csak szabályszerűen összehívott taggyűlés alapján hozhat határozatot.",
-          "isCorrect": false,
-          "certainty": "unmarked"
         }
       ],
       "pageNumber": 103,
@@ -8220,15 +8182,15 @@
           "id": "q240-opt-0",
           "label": "a",
           "text": "a bíróság visszautasítja a kérelmet",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "q240-opt-1",
           "label": "b",
           "text": "a bíróság elutasítja a kérelmet",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q240-opt-2",
@@ -8250,7 +8212,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 25. § / 27. § (a bíróság elutasítja/felfüggeszti – a bankban 'b' / 'c')"
+      "note": "Cstv. 25. § (1) b) (moratórium idején előterjesztett kérelmet a bíróság visszautasítja)"
     },
     {
       "id": "pnp-242",
