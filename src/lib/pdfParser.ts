@@ -317,8 +317,8 @@ export async function parsePdfToQuestions(
       rawItems.push({ str: item.str, x1, y1, x2, y2, ty, highlight });
     }
 
-    // Detect if this page is a 2-column Q&A table (left col x < ~325, right col x >= ~325 with options)
-    const splitX = 325;
+    // Detect if this page is a 2-column Q&A table (left col x < ~315, right col x >= ~315 with options)
+    const splitX = 315;
     const rightItems = rawItems.filter((it) => it.x1 >= splitX);
     const leftItems = rawItems.filter((it) => it.x1 < splitX);
     const hasRightOptions = rightItems.some((it) => /^[a-d]([.)]|\s*$)/i.test(it.str.trim()));
