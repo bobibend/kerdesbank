@@ -46,10 +46,25 @@ export default function App() {
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
-    loadAllDecks().then((loaded) => {
+    (async () => {
+      let loaded = await loadAllDecks();
+      const seededKey = 'jogquiz-seeded-gezuka-v1';
+      if (!localStorage.getItem(seededKey) && !loaded.some((d) => d.id === 'gezuka-2025')) {
+        try {
+          const res = await fetch('./gezuka.json');
+          if (res.ok) {
+            const deck = (await res.json()) as Deck;
+            await saveDeck({ ...deck, updatedAt: Date.now() });
+            localStorage.setItem(seededKey, '1');
+            loaded = await loadAllDecks();
+          }
+        } catch {
+          // Ignore if offline before first cache
+        }
+      }
       setDecks(loaded);
       setLoadingDecks(false);
-    });
+    })();
   }, []);
 
   const activeDeck = decks.find((d) => d.id === activeDeckId) ?? null;
