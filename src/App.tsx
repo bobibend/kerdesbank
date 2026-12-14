@@ -50,7 +50,7 @@ export default function App() {
       let loaded = await loadAllDecks();
       const builtInDecks = [
         { id: 'gezuka-2025', file: './gezuka.json', flag: 'jogquiz-seeded-gezuka-v1' },
-        { id: 'pnp-osszes-2025', file: './pnp-osszes.json', flag: 'jogquiz-seeded-pnp-osszes-v1' },
+        { id: 'pnp-osszes-2025', file: './pnp-osszes.json', flag: 'jogquiz-seeded-pnp-osszes-v2' },
       ];
       let changed = false;
       for (const item of builtInDecks) {
