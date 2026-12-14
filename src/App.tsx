@@ -54,7 +54,7 @@ export default function App() {
       ];
       let changed = false;
       for (const item of builtInDecks) {
-        if (!localStorage.getItem(item.flag) && !loaded.some((d) => d.id === item.id)) {
+        if (!localStorage.getItem(item.flag)) {
           try {
             const res = await fetch(item.file);
             if (res.ok) {
