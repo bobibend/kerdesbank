@@ -48,19 +48,28 @@ export default function App() {
   useEffect(() => {
     (async () => {
       let loaded = await loadAllDecks();
-      const seededKey = 'jogquiz-seeded-gezuka-v1';
-      if (!localStorage.getItem(seededKey) && !loaded.some((d) => d.id === 'gezuka-2025')) {
-        try {
-          const res = await fetch('./gezuka.json');
-          if (res.ok) {
-            const deck = (await res.json()) as Deck;
-            await saveDeck({ ...deck, updatedAt: Date.now() });
-            localStorage.setItem(seededKey, '1');
-            loaded = await loadAllDecks();
+      const builtInDecks = [
+        { id: 'gezuka-2025', file: './gezuka.json', flag: 'jogquiz-seeded-gezuka-v1' },
+        { id: 'pnp-osszes-2025', file: './pnp-osszes.json', flag: 'jogquiz-seeded-pnp-osszes-v1' },
+      ];
+      let changed = false;
+      for (const item of builtInDecks) {
+        if (!localStorage.getItem(item.flag) && !loaded.some((d) => d.id === item.id)) {
+          try {
+            const res = await fetch(item.file);
+            if (res.ok) {
+              const deck = (await res.json()) as Deck;
+              await saveDeck({ ...deck, updatedAt: Date.now() });
+              localStorage.setItem(item.flag, '1');
+              changed = true;
+            }
+          } catch {
+            // Ignore if offline before first cache
           }
-        } catch {
-          // Ignore if offline before first cache
         }
+      }
+      if (changed) {
+        loaded = await loadAllDecks();
       }
       setDecks(loaded);
       setLoadingDecks(false);
