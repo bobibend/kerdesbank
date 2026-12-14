@@ -1,4 +1,4 @@
-export type AnswerCertainty = 'confirmed' | 'uncertain' | 'unmarked';
+export type AnswerCertainty = 'confirmed' | 'uncertain' | 'law' | 'unmarked';
 
 export interface QuestionOption {
   id: string;
@@ -36,4 +36,4 @@ export interface Deck {
 }
 
 export type QuizMode = 'practice' | 'exam';
-export type QuestionFilter = 'all' | 'wrong' | 'unanswered' | 'uncertain' | 'unmarked' | 'uncertain_or_unmarked';
+export type QuestionFilter = 'all' | 'wrong' | 'unanswered' | 'uncertain' | 'law' | 'unmarked' | 'uncertain_or_unmarked';

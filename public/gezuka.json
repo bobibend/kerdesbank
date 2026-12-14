@@ -134,8 +134,8 @@
           "id": "opt-0-0afh2",
           "label": "a",
           "text": "jegyző",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-3ac2n",
@@ -163,7 +163,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Bpnp. 17. § (1)"
     },
     {
       "id": "q-4-l3pok",
@@ -181,8 +182,8 @@
           "id": "opt-1-8ftn0",
           "label": "b",
           "text": "határidő nélkül",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-v4bjj",
@@ -203,7 +204,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Bpnp. II. fejezet (határidő nélkül)"
     },
     {
       "id": "q-5-xtm4k",
@@ -421,8 +423,8 @@
           "id": "opt-1-13cet",
           "label": "b",
           "text": "Hagyatéki eljárás.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-gu88r",
@@ -443,7 +445,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. (a hagyatéki eljárás közjegyzői nemperes eljárás)"
     },
     {
       "id": "q-11-se7sp",
@@ -835,15 +838,16 @@
           "id": "opt-3-qtinp",
           "label": "d",
           "text": "Bpnp eljárás feleli a kérelmező és kérelmezett",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 4,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 25. § (a felszámolási eljárást a csődeljárás jogerős befejezéséig kell felfüggeszteni)"
     },
     {
       "id": "q-21-41i5n",
@@ -2154,15 +2158,8 @@
     {
       "id": "q-54-e2y0o",
       "section": "II.BÍRÓSÁGI VÉGREHAJTÁS",
-      "prompt": "Az alábbi esetek közül mikor tagadhatja meg a végrehajtható okirat kiállítását",
+      "prompt": "Az alábbi esetek közül mikor tagadhatja meg a végrehajtható okirat kiállítását bíróság/közjegyző?",
       "options": [
-        {
-          "id": "opt-0-ziatj",
-          "label": "a",
-          "text": "bíróság/közjegyző?",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
         {
           "id": "opt-1-xg0xj",
           "label": "a",
@@ -2795,8 +2792,8 @@
           "id": "opt-2-gueiw",
           "label": "c",
           "text": "az ingóságra vonatkozólag jogot csak azzal lehet szerzeni, hogy azt a végrehajtást kérő végrehajtási jogát nem sérti",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-odyq6",
@@ -2810,7 +2807,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 106. § (2)"
     },
     {
       "id": "q-70-bpytc",
@@ -2955,8 +2953,8 @@
           "id": "opt-2-dpfy8",
           "label": "c",
           "text": "Ha az adós okirattal valószínűsítette, hogy a végrehajtandó követelést már teljesítették és ezt a végrehajtó felhívására a végrehajtást kérő elismerte.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-92u03",
@@ -2970,7 +2968,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 41. § (1)–(3)"
     },
     {
       "id": "q-74-xuzrc",
@@ -3522,15 +3521,16 @@
           "id": "opt-3-4sbe1",
           "label": "d",
           "text": "A hagyatéki eljárásban a végrendeleti végrehajtó, a kötelmi hagyomány jogosultja és a végintézkedéssel alapítani rendelt alapítvány öröklésben érdekeltnek minősülnek.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 17,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 6. § (1)"
     },
     {
       "id": "q-88-1idha",
@@ -3855,15 +3855,8 @@
     {
       "id": "q-96-obtz0",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "A fizetési meghagyás kézbesítése nem járt sikerrel a magánszemély kötelezett részére, a posta tájékoztatása szerint a megadott címen nem volt",
+      "prompt": "A fizetési meghagyás kézbesítése nem járt sikerrel a magánszemély kötelezett részére, a posta tájékoztatása szerint a megadott címen nem volt kötelezett megtalálható. Hogyan folytatódik az eljárás?",
       "options": [
-        {
-          "id": "opt-0-2lmpa",
-          "label": "a",
-          "text": "kötelezett megtalálható. Hogyan folytatódik az eljárás?",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
         {
           "id": "opt-1-h50xm",
           "label": "a",
@@ -5395,8 +5388,8 @@
           "id": "opt-1-ebamk",
           "label": "b",
           "text": "Az egységes szerkezetbe foglalt létesítő okiraton az ügyvéd igazolja, hogy a létesítő okirat egységes szerkezetbe foglalt szövege megfelel a létesítőokirat- módosítások alapján hatályos tartalmának, és egyben ellenjegyzi, és Kis Milán és Nagy Noémi társaság tagoknak nem kell aláírnia.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-9gg0y",
@@ -5417,7 +5410,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 51. § (3)"
     },
     {
       "id": "q-135-7igx0",
@@ -5475,8 +5469,8 @@
           "id": "opt-1-yb1wg",
           "label": "b",
           "text": "a cégbejegyzési eljárásban a kérelmet hiánypótlási eljárás lefolytatása nélkül visszautasítani kizárólag formai hiányosságok esetén, legkésőbb a kérelem érkezését követő harmadik munkanapon lehetséges (ez volt jelölve a kérdésbankban)",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-jcwga",
@@ -5497,7 +5491,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 44–45. § (a PDF szövegében is ez volt megjelölve)"
     },
     {
       "id": "q-137-9nobu",
@@ -5955,8 +5950,8 @@
           "id": "opt-1-5gvme",
           "label": "b",
           "text": "A törvényességi felügyelet kiterjed a cég gazdálkodásának és döntéseinek gazdasági-célszerűségi szempontból való felülvizsgálatára is.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-5w9i1",
@@ -5977,20 +5972,14 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 72. § (2) (nem terjed ki a gazdasági célszerűségre)"
     },
     {
       "id": "q-149-jb4co",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "A megállapítás nem igaz a törvényességi felügyeleti eljárásra?",
+      "prompt": "Budai Komornyik Kft. működésével kapcsolatban – kérelemre - törvényességi felügyeleti eljárás indul. A kérelemben a kérelmező két különböző törvényességi felügyeleti okot jelöl meg és kéri a cégbíróságtól, hogy alkalmazzon 500 ezer forintos pénzbírságot a céggel szemben. Az alábbiak szerint mikor jár el hibásan a cégbíróság?",
       "options": [
-        {
-          "id": "opt-0-8dsij",
-          "label": "a",
-          "text": "A törvényességi felügyelet nem terjed ki a cég gazdálkodásának és döntéseinek gazdasági célszerűségi szempontból való felülvizsgálatára. 4.VÉGELSZÁMOLÁS Budai Komornyik Kft. működésével kapcsolatban – kérelemre - törvényességi felügyeleti eljárás indul. A kérelemben a kérelmező két különböző törvényességi felügyeleti okot jelöl meg és kéri a cégbíróságtól, hogy alkalmazzon 500 ezer forintos pénzbírságot a céggel szemben. Az alábbiak szerint mikor jár el hibásan a cégbíróság?",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
         {
           "id": "opt-1-grge3",
           "label": "a",
@@ -6016,15 +6005,16 @@
           "id": "opt-4-3ejkm",
           "label": "d",
           "text": "a két különböző felügyeleti ok közül az egyik esetében nyilvánvalónak tartja, hogy nem alapos, ezért csak a másik ok vonatkozásában dönt és 500 ezer forintos pénzbírságot szab ki",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 33,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 74–81. § (mindkét megjelölt okot vizsgálni kell; a bírság összegéhez nincs kötve a bíróság)"
     },
     {
       "id": "q-150-zhsai",
@@ -6682,8 +6672,8 @@
           "id": "opt-1-s4mte",
           "label": "b",
           "text": "Ha a bíróság a csődeljárás iránti kérelmet visszautasítja, az ideiglenes moratórium azonnal megszűnik.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-usy25",
@@ -6704,7 +6694,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § / 11. §"
     },
     {
       "id": "q-167-3s77f",
@@ -6715,8 +6706,8 @@
           "id": "opt-0-tcifk",
           "label": "a",
           "text": "a csődeljárást meg kell szüntetni",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-bdoai",
@@ -6744,7 +6735,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § (4) / 14. §"
     },
     {
       "id": "q-168-wud9q",
@@ -7178,13 +7170,6 @@
           "text": "Az ideiglenes (és azonnali) moratórium nem minden esetben illeti meg a kérelem benyújtóját.",
           "isCorrect": false,
           "certainty": "unmarked"
-        },
-        {
-          "id": "opt-4-odasw",
-          "label": "c",
-          "text": "A cég 20%-os üzletrészének a hitelezőkre történő átruházásáról. céggel a hitelezők?",
-          "isCorrect": true,
-          "certainty": "confirmed"
         }
       ],
       "pageNumber": 41,
@@ -7223,15 +7208,16 @@
           "id": "opt-3-4aggs",
           "label": "d",
           "text": "Ha a céggel szemben december 10-én felszámolási eljárás megindítása iránti kérelemet nyújtanak be, akkor a december 9-én benyújtott csődeljárás iránti kérelem elbírálásáig a felszámolási eljárás iránti kérelem elbírálását fel kell függeszteni.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 42,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 25. § (a felszámolási eljárást a csődeljárás jogerős befejezéséig kell felfüggeszteni)"
     },
     {
       "id": "q-180-ix5ug",
@@ -7449,8 +7435,8 @@
           "id": "opt-1-tcz1z",
           "label": "b",
           "text": "A Csődeljárás alatt létrehozott hitelezői választmány a felszámolási eljárásban is tovább működhet, amennyiben a felszámolási eljárás speciális feltételeinek is megfelel.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-7zfvs",
@@ -7471,7 +7457,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 6. § (8)"
     },
     {
       "id": "q-186-w65au",
@@ -7943,15 +7930,16 @@
           "id": "opt-3-3q1ep",
           "label": "d",
           "text": "az adóssal szemben lefolytatott végrehajtás eredménytelen volt",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 48,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 27. § (2) c)"
     },
     {
       "id": "q-198-oo9zn",
@@ -8263,15 +8251,16 @@
           "id": "opt-3-0pxbk",
           "label": "d",
           "text": "Az adós gazdálkodó szervezet nem nyújthat be csődeljárás lefolytatása iránti kérelmet, ha ellene felszámolás iránti kérelmet nyújtottak be és a felszámolás elrendeléséről már meghozták az elsőfokú végzést.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 51,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § (4) f)"
     },
     {
       "id": "q-206-wcnn5",
@@ -8296,8 +8285,8 @@
           "id": "opt-2-0leew",
           "label": "c",
           "text": "az adós a felszámolási eljárásban kötött egyezségben foglaltak ellenére nem teljesítette.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-50shb",
@@ -8311,7 +8300,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 27. § (2) b)"
     },
     {
       "id": "q-207-ug5lk",
@@ -8409,8 +8399,8 @@
           "id": "opt-1-frp2s",
           "label": "b",
           "text": "Az egyezség megkötésében valamennyi nyilvántartásba vett hitelező jogosult részt venni.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-ti11h",
@@ -8431,7 +8421,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 41. §"
     },
     {
       "id": "q-210-c7ess",
@@ -8456,8 +8447,8 @@
           "id": "opt-2-yzet9",
           "label": "c",
           "text": "A felszámoló az árverésről jegyzőkönyvet készít, amelyről az árverési vevőnek másolatot kell adni.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-uvhjh",
@@ -8471,7 +8462,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 49. § / Vht."
     },
     {
       "id": "q-211-aogr8",
@@ -8536,8 +8528,8 @@
           "id": "opt-2-lg7jv",
           "label": "c",
           "text": "A felszámolási eljárásban az adós gazdálkodó szervezetet terhelő életjáradék fizetési kötelezettség megelőzi az adók módjára behajtandó tartozásokat.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-ai52d",
@@ -8551,7 +8543,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 57. § (1) c) vs e)"
     },
     {
       "id": "q-213-ka1bg",
@@ -8585,70 +8578,9 @@
           "text": "Az eljárás lefolytatását az adós kérelmére akkor rendeli el a bíróság, ha megállapítja, hogy az adós tartozását (tartozásait) az esedékességkor nem tudta vagy előreláthatóan nem tudja kiegyenlíteni.",
           "isCorrect": false,
           "certainty": "unmarked"
-        },
-        {
-          "id": "opt-4-y1w5h",
-          "label": "c",
-          "text": "Igen, hiszen a hitelező valamennyi kritérium teljesülésével kéri az adós fizetésképtelenségének megállapítását.",
-          "isCorrect": true,
-          "certainty": "confirmed"
         }
       ],
       "pageNumber": 53,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
-      "id": "q-214-56ahe",
-      "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Cstv. 9.§ (4) A bíróság az adós által kezdeményezett csődeljárás iránti kérelmet visszautasítja, ha *",
-      "options": [
-        {
-          "id": "opt-0-skuak",
-          "label": "a",
-          "text": "a hiánypótlásra visszaadott kérelmet a kérelmező 8 munkanapon belül nem egészítette ki, vagy azt ismét hiányosan terjesztette elő,",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "opt-1-3qlxf",
-          "label": "b",
-          "text": "nincs meg a 8. § (1) bekezdésében említett legfőbb szerv előzetes egyetértése,",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-2-l5i8r",
-          "label": "c",
-          "text": "a 7. § (3) bekezdés a) pontja szerinti követelés kielégítése még nem történt meg,",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-3-5c1ff",
-          "label": "d",
-          "text": "a korábbi csődeljárás jogerős befejezésének közzétételétől számítva két év még nem telt el,",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-4-ulbah",
-          "label": "e",
-          "text": "az adós ellen belföldön más bíróság előtt csődeljárás van folyamatban,",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-5-glopr",
-          "label": "f",
-          "text": "az adós ellen felszámolási eljárás indult, és a felszámolás elrendeléséről már végzést hoztak,vagy g) a csődeljárás iránti kérelmet megelőző egy éven belül az adós már adott be ilyen kérelmet, amelyet e bekezdés alapján a bíróság visszautasított, és az erről szóló jogerős végzés közzétételétől számítva egy év még nem telt el. h) * az adós szerkezetátalakítási eljárást vagy reorganizációs eljárást indított, vagy i) * az adós korábban olyan szerkezetátalakítási eljárást vagy reorganizációs eljárást indított, amellyel összefüggésben a szerkezetátalakítási tervet, illetve a reorganizációs tervet a bíróság jogerősen jóváhagyta, de az annak végrehajtására meghatározott időtartam még nem telt el.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 55,
       "stats": {
         "attempts": 0,
         "correct": 0

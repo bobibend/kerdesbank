@@ -35,7 +35,7 @@ export default function App() {
   // Active view state
   const [activeDeckId, setActiveDeckId] = useState<string | null>(null);
   const [view, setView] = useState<'home' | 'quiz' | 'edit'>('home');
-  const [editorFilter, setEditorFilter] = useState<'all' | 'unmarked' | 'uncertain'>('all');
+  const [editorFilter, setEditorFilter] = useState<'all' | 'unmarked' | 'uncertain' | 'law'>('all');
 
   // Quiz configuration
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
@@ -50,8 +50,8 @@ export default function App() {
     (async () => {
       let loaded = await loadAllDecks();
       const builtInDecks = [
-        { id: 'gezuka-2025', file: './gezuka.json', flag: 'jogquiz-seeded-gezuka-v2' },
-        { id: 'pnp-osszes-2025', file: './pnp-osszes.json', flag: 'jogquiz-seeded-pnp-osszes-v3' },
+        { id: 'gezuka-2025', file: './gezuka.json', flag: 'jogquiz-seeded-gezuka-v3' },
+        { id: 'pnp-osszes-2025', file: './pnp-osszes.json', flag: 'jogquiz-seeded-pnp-osszes-v4' },
       ];
       let changed = false;
       for (const item of builtInDecks) {
@@ -159,6 +159,8 @@ export default function App() {
         return deck.questions.filter((q) => q.stats.attempts === 0);
       case 'uncertain':
         return deck.questions.filter((q) => q.options.some((o) => o.certainty === 'uncertain'));
+      case 'law':
+        return deck.questions.filter((q) => q.options.some((o) => o.certainty === 'law'));
       case 'unmarked':
         return deck.questions.filter((q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect));
       case 'uncertain_or_unmarked':
@@ -370,6 +372,9 @@ export default function App() {
                 const uncertain = deck.questions.filter((q) =>
                   q.options.some((o) => o.certainty === 'uncertain')
                 ).length;
+                const lawCount = deck.questions.filter((q) =>
+                  q.options.some((o) => o.certainty === 'law')
+                ).length;
                 const unmarked = deck.questions.filter(
                   (q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect)
                 ).length;
@@ -410,7 +415,7 @@ export default function App() {
                     </div>
 
                     <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-                      <span className="pill pill-green">{total - unmarked - uncertain} biztos</span>
+                      <span className="pill pill-green">{total - unmarked - uncertain - lawCount} biztos</span>
                       {uncertain > 0 && (
                         <button
                           className="pill pill-yellow"
@@ -418,6 +423,15 @@ export default function App() {
                           title="Csak a bizonytalan (sárga) kérdések gyakorlása"
                         >
                           {uncertain} bizonytalan (sárga) →
+                        </button>
+                      )}
+                      {lawCount > 0 && (
+                        <button
+                          className="pill pill-blue"
+                          onClick={() => startQuiz(deck, 'practice', getFilteredQuestions(deck, 'law'))}
+                          title="Csak a jogszabály alapján jelölt (kék) kérdések gyakorlása"
+                        >
+                          {lawCount} kék (jogszabály) →
                         </button>
                       )}
                       {unmarked > 0 && (
@@ -467,6 +481,7 @@ export default function App() {
                         <option value="wrong">Csak a hibázottak ({wrong})</option>
                         <option value="unanswered">Még nem látott ({total - answered})</option>
                         <option value="uncertain">Sárga / bizonytalan ({uncertain})</option>
+                        <option value="law">Kék / jogszabály ({lawCount})</option>
                         <option value="unmarked">Jelöletlen válaszúak ({unmarked})</option>
                         <option value="uncertain_or_unmarked">
                           Bizonytalan + jelöletlen ({getFilteredQuestions(deck, 'uncertain_or_unmarked').length})

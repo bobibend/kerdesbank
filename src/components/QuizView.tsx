@@ -63,6 +63,7 @@ export function QuizView({
 
   const hasMarkedCorrect = currentQuestion?.options.some((o) => o.isCorrect) ?? false;
   const hasUncertain = currentQuestion?.options.some((o) => o.certainty === 'uncertain') ?? false;
+  const hasLaw = currentQuestion?.options.some((o) => o.certainty === 'law') ?? false;
 
   const handleSelectOption = (optionId: string) => {
     if (!currentQuestion) return;
@@ -262,6 +263,11 @@ export function QuizView({
               Sárgával jelölt (bizonytalan)
             </span>
           )}
+          {hasLaw && (
+            <span className="pill pill-blue">
+              Jogszabály alapján jelölt (kék)
+            </span>
+          )}
           {currentQuestion.options.length > 0 && !hasMarkedCorrect && (
             <span className="pill pill-red">
               <HelpCircle size={13} />
@@ -294,11 +300,21 @@ export function QuizView({
               let stateClass = '';
               if (editMode) {
                 if (opt.isCorrect) {
-                  stateClass = opt.certainty === 'uncertain' ? 'uncertain-correct' : 'correct';
+                  stateClass =
+                    opt.certainty === 'uncertain'
+                      ? 'uncertain-correct'
+                      : opt.certainty === 'law'
+                      ? 'law-correct'
+                      : 'correct';
                 }
               } else if (mode === 'practice' && revealed) {
                 if (opt.isCorrect) {
-                  stateClass = opt.certainty === 'uncertain' ? 'uncertain-correct' : 'correct';
+                  stateClass =
+                    opt.certainty === 'uncertain'
+                      ? 'uncertain-correct'
+                      : opt.certainty === 'law'
+                      ? 'law-correct'
+                      : 'correct';
                 } else if (isSelected && hasMarkedCorrect) {
                   stateClass = 'wrong';
                 }
@@ -320,7 +336,13 @@ export function QuizView({
                   {(editMode || (mode === 'practice' && revealed)) && opt.isCorrect && (
                     <CheckCircle2
                       size={20}
-                      color={opt.certainty === 'uncertain' ? 'var(--yellow)' : 'var(--green)'}
+                      color={
+                        opt.certainty === 'uncertain'
+                          ? 'var(--yellow)'
+                          : opt.certainty === 'law'
+                          ? 'var(--blue)'
+                          : 'var(--green)'
+                      }
                       style={{ flexShrink: 0, marginTop: 2 }}
                     />
                   )}
@@ -363,6 +385,21 @@ export function QuizView({
                 </div>
               </>
             )}
+          </div>
+        )}
+
+        {mode === 'practice' && revealed && currentQuestion.note && (
+          <div
+            style={{
+              padding: '10px 12px',
+              borderRadius: 10,
+              background: 'var(--blue-bg)',
+              color: 'var(--blue)',
+              fontSize: '0.88rem',
+              fontWeight: 600,
+            }}
+          >
+            Jogszabály / megjegyzés: {currentQuestion.note}
           </div>
         )}
 

@@ -4,20 +4,21 @@ import type { Deck } from '../types';
 
 interface DeckEditorProps {
   deck: Deck;
-  initialFilter?: 'all' | 'unmarked' | 'uncertain';
+  initialFilter?: 'all' | 'unmarked' | 'uncertain' | 'law';
   onToggleOptionCorrect: (questionId: string, optionId: string) => void;
   onBack: () => void;
 }
 
 export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect, onBack }: DeckEditorProps) {
   const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<'all' | 'unmarked' | 'uncertain'>(initialFilter);
+  const [filter, setFilter] = useState<'all' | 'unmarked' | 'uncertain' | 'law'>(initialFilter);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
     return deck.questions.filter((item) => {
       if (filter === 'unmarked' && item.options.some((o) => o.isCorrect)) return false;
       if (filter === 'uncertain' && !item.options.some((o) => o.certainty === 'uncertain')) return false;
+      if (filter === 'law' && !item.options.some((o) => o.certainty === 'law')) return false;
       if (!q) return true;
       return (
         item.prompt.toLowerCase().includes(q) ||
@@ -75,6 +76,12 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
             {deck.questions.filter((q) => q.options.some((o) => o.certainty === 'uncertain')).length})
           </button>
           <button
+            className={`btn btn-sm ${filter === 'law' ? 'btn-primary' : 'btn-secondary'}`}
+            onClick={() => setFilter('law')}
+          >
+            Kék / jogszabály ({deck.questions.filter((q) => q.options.some((o) => o.certainty === 'law')).length})
+          </button>
+          <button
             className={`btn btn-sm ${filter === 'unmarked' ? 'btn-primary' : 'btn-secondary'}`}
             onClick={() => setFilter('unmarked')}
           >
@@ -88,6 +95,7 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
         {filtered.slice(0, 100).map((q, idx) => {
           const hasCorrect = q.options.some((o) => o.isCorrect);
           const hasUncertain = q.options.some((o) => o.certainty === 'uncertain');
+          const hasLaw = q.options.some((o) => o.certainty === 'law');
           return (
             <div key={q.id} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
               <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
@@ -98,6 +106,7 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
                     <AlertTriangle size={12} /> Bizonytalan
                   </span>
                 )}
+                {hasLaw && <span className="pill pill-blue">Kék (jogszabály)</span>}
                 {q.options.length > 0 && !hasCorrect && (
                   <span className="pill pill-red">
                     <HelpCircle size={12} /> Jelöletlen
@@ -111,7 +120,13 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
                     <button
                       key={opt.id}
                       className={`option-btn ${
-                        opt.isCorrect ? (opt.certainty === 'uncertain' ? 'uncertain-correct' : 'correct') : ''
+                        opt.isCorrect
+                          ? opt.certainty === 'uncertain'
+                            ? 'uncertain-correct'
+                            : opt.certainty === 'law'
+                            ? 'law-correct'
+                            : 'correct'
+                          : ''
                       }`}
                       style={{ padding: '10px 12px', fontSize: '0.9rem' }}
                       onClick={() => onToggleOptionCorrect(q.id, opt.id)}
@@ -121,7 +136,13 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
                       {opt.isCorrect && (
                         <CheckCircle2
                           size={18}
-                          color={opt.certainty === 'uncertain' ? 'var(--yellow)' : 'var(--green)'}
+                          color={
+                            opt.certainty === 'uncertain'
+                              ? 'var(--yellow)'
+                              : opt.certainty === 'law'
+                              ? 'var(--blue)'
+                              : 'var(--green)'
+                          }
                         />
                       )}
                     </button>
