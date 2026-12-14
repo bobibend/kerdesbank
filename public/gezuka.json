@@ -8,7 +8,7 @@
     {
       "id": "q-0-3xley",
       "section": "I.POLGÁRI NEMPERES ELJÁRÁSOK (PP. ÉS BPNP SZERINTI ELJÁRÁSOK)",
-      "prompt": "✨ + VB bírósági nemperes eljárásokban alkalmazandó szabályokról szóló törvényben szabályozott bírósági nemperes eljárásokban közös szabályai között melyik nem szerepel? Az eljárásban nincs helye…",
+      "prompt": "A bírósági nemperes eljárásokban alkalmazandó szabályokról szóló törvényben szabályozott bírósági nemperes eljárások közös szabályai között melyik nem szerepel? Az eljárásban nincs helye…",
       "options": [
         {
           "id": "opt-0-me1mx",
@@ -68,22 +68,23 @@
           "id": "opt-2-atqzg",
           "label": "c",
           "text": "A törvényszék elsőfokú hatáskörébe tartozó eljárásokban a fellebbezést benyújtó fél számára.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-nd022",
           "label": "d",
           "text": "Nem kötelező a jogi képviselet.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 1,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Bpnp. 1. § (6): főszabály szerint nem kötelező, de az ítélőtábla előtti (törvényszék elsőfokú hatáskörébe tartozó ügyben a fellebbezést benyújtó fél számára) és a Kúria előtti eljárásban a jogi képviselet kötelező."
     },
     {
       "id": "q-2-h919y",
@@ -847,7 +848,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Bpnp. 2. § (3) (a bírósági nemperes eljárásban beavatkozásnak nincs helye)"
+      "note": "Bpnp. 1. § (4) c): a bírósági polgári nemperes eljárásban beavatkozásnak nincs helye. (Megjegyzés: a Bpnp. eljárások főszabály szerint nem illetékmentesek, csak egyes meghatározott eljárások.)"
     },
     {
       "id": "q-21-41i5n",
@@ -932,7 +933,7 @@
     {
       "id": "q-23-kjazz",
       "section": "I.POLGÁRI NEMPERES ELJÁRÁSOK (PP. ÉS BPNP SZERINTI ELJÁRÁSOK)",
-      "prompt": "Melyik állítás hamis? Meddig lehet megtenni azokat az eljárási cselekményeket, amelyek megtételét a polgári perrendtartásról szóló 2016. évi CXXX. törvény (Pp.) a perfelvételt lezáró végzés meghozataláig teszi lehetővé? közvetítői eljárásra mennyi a nyitva álló idő, akkor ha eredetileg nemkívántak közvetítői eljárást igénybe venni?",
+      "prompt": "Melyik állítás hamis?",
       "options": [
         {
           "id": "opt-0-l32vd",
@@ -958,7 +959,7 @@
         {
           "id": "opt-3-7sok5",
           "label": "d",
-          "text": "A közjegyző működhet választottbíróként is. az elsőfokú eljárás befejezéséig",
+          "text": "A közjegyző működhet választottbíróként is.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -967,12 +968,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Kjtv. / Pp.: a közjegyző végzése elleni fellebbezést a törvényszék bírálja el, nem a járásbíróság."
     },
     {
       "id": "q-24-6d037",
       "section": "I.POLGÁRI NEMPERES ELJÁRÁSOK (PP. ÉS BPNP SZERINTI ELJÁRÁSOK)",
-      "prompt": "2 hónap Melyik eljárási kérdésben nem nemperes eljárásban dönt állami bíróság a választottbíróság eljárásához kapcsolódóan?",
+      "prompt": "Melyik eljárási kérdésben nem nemperes eljárásban dönt állami bíróság a választottbíróság eljárásához kapcsolódóan?",
       "options": [
         {
           "id": "opt-0-zo54x",
@@ -1292,24 +1294,31 @@
     {
       "id": "q-32-ua8hy",
       "section": "I.POLGÁRI NEMPERES ELJÁRÁSOK (PP. ÉS BPNP SZERINTI ELJÁRÁSOK)",
-      "prompt": "Ha a házassági életközösség alatt a házastársi vagyonközösség közös",
+      "prompt": "Ha a házassági életközösség alatt a házastársi vagyonközösség közös kérelemre történő megszüntetése iránt indított nemperes eljárásban a meghallgatást a kérelmezők bármelyike elmulasztja, a bíróság…",
       "options": [
         {
           "id": "opt-0-q6onc",
           "label": "a",
-          "text": "Az eljárást felfüggeszti kérelemre történő megszüntetése iránt indított nemperes eljárásban meghallgatást a kérelmezők bármelyike elmulasztja, a bíróság… a b. Az eljárást hivatalból megszünteti",
+          "text": "Az eljárást felfüggeszti",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "opt-1-aqmfw",
+          "label": "b",
+          "text": "Az eljárást hivatalból megszünteti",
           "isCorrect": true,
           "certainty": "confirmed"
         },
         {
-          "id": "opt-1-aqmfw",
+          "id": "opt-2-0addr",
           "label": "c",
           "text": "A kérelmet elutasítja",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
-          "id": "opt-2-0addr",
+          "id": "q-32-ua8hy-opt-3",
           "label": "d",
           "text": "A kérelmet visszautasítja",
           "isCorrect": false,
@@ -1320,7 +1329,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Bpnp. 22. § (4): ha a meghallgatást bármelyik kérelmező elmulasztja, a bíróság az eljárást hivatalból megszünteti."
     },
     {
       "id": "q-33-xxo7u",
@@ -1411,8 +1421,8 @@
           "id": "opt-0-f2ok1",
           "label": "a",
           "text": "bármennyit",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-md68j",
@@ -1425,8 +1435,8 @@
           "id": "opt-2-34izg",
           "label": "c",
           "text": "kettőt",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-8j9x3",
@@ -1440,7 +1450,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 158. § / 159. §: folyamatos árverési hirdetmény alapján bármennyi újabb árverés kitűzhető az eljárás során."
     },
     {
       "id": "q-36-kwuue",
@@ -1485,24 +1496,31 @@
     {
       "id": "q-37-53eqk",
       "section": "II.BÍRÓSÁGI VÉGREHAJTÁS",
-      "prompt": "Az adós végrehajtási kifogást terjesztett elő arra való hivatkozással, hogy sérti a végrehajtási kényszer arányos és fokozatos alkalmazásának elvét az a végrehajtói intézkedés, hogy a végrehajtási költségek, köztük az ingatlanügyi hatóságnál várhatóan felmerülő igazgatási szolgáltatási díjat megelőlegezését",
+      "prompt": "Az adós végrehajtási kifogást terjesztett elő arra való hivatkozással, hogy sérti a végrehajtási kényszer arányos és fokozatos alkalmazásának elvét az a végrehajtói intézkedés, hogy a végrehajtási költségek, köztük az ingatlanügyi hatóságnál várhatóan felmerülő igazgatási szolgáltatási díj megelőlegezését követő három napon belül intézkedés történt a lakóingatlanának lefoglalására. A végrehajtást kérő végrehajtási kérelmében külön nem jelölte meg a lefoglalni kívánt ingatlant, de a végrehajtás terjedelmét az adós bárhol fellelhető vagyonára kérte foganatosítani. Hogyan dönt a bíróság a kifogás tárgyában?",
       "options": [
         {
           "id": "opt-0-zje09",
           "label": "a",
-          "text": "Hiánypótlásra adja vissza a végrehajtási kifogást, felhívva az adóst, hogy jelölje meg, milyen más vagyontárgyára foganatosítható a végrehajtás, hogy ennek ismeretében mérlegelhesse, arányos-e a végrehajtó által alkalmazott kényszer. követő három napon belül intézkedés történt a lakóingatlanának lefoglalására. Végrehajtást kérő végrehajtási kérelmében külön nem jelölte meg a lefoglalni kívánt ingatlant, de a végrehajtás terjedelmét az adós bárhol fellelhető vagyonára kérte foganatosítani. Hogyan dönt a bíróság a kifogás tárgyában? a b) Elutasítja a végrehajtási kifogást, mert az intézkedés nem ütközik jogszabályba, a fokozatosság és az arányosság elvét a foglalás még önmagában nem sérti.",
+          "text": "Hiánypótlásra adja vissza a végrehajtási kifogást, felhívva az adóst, hogy jelölje meg, milyen más vagyontárgyára foganatosítható a végrehajtás, hogy ennek ismeretében mérlegelhesse, arányos-e a végrehajtó által alkalmazott kényszer.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "opt-1-lr5or",
+          "label": "b",
+          "text": "Elutasítja a végrehajtási kifogást, mert az intézkedés nem ütközik jogszabályba, a fokozatosság és az arányosság elvét a foglalás még önmagában nem sérti.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
         {
-          "id": "opt-1-lr5or",
+          "id": "opt-2-wrxqu",
           "label": "c",
           "text": "Helyt ad a kifogásnak, mert a foglalással meg kell várni, hogy a más vagyontárgyakra vezetett végrehajtásból sikerül-e behajtani a követelést.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
-          "id": "opt-2-wrxqu",
+          "id": "q-37-53eqk-opt-3",
           "label": "d",
           "text": "Visszautasítja a végrehajtási kifogást, mert egy alapelvre való hivatkozás nem jelent jogszabálysértésre történő hivatkozást, márpedig a végrehajtási kifogást csak jogszabálysértésre alapítva lehet előterjeszteni.",
           "isCorrect": false,
@@ -1513,7 +1531,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 7. §, 138. §, 217. §: a foglalás önmagában még nem sérti a fokozatosság és arányosság elvét."
     },
     {
       "id": "q-38-kboix",
@@ -1759,7 +1778,7 @@
     {
       "id": "q-44-5wpkk",
       "section": "II.BÍRÓSÁGI VÉGREHAJTÁS",
-      "prompt": "A fizetési meghagyás jogerőre emelkedését követően, de még Végrehajtó az ellenmondás előterjesztésére nyitva álló határidő lejárta előtt a kötelezett a fizetési meghagyásos eljárásról szóló 2009. évi L. Törvény 29. § (1)-(2) bekezdése szerinti részletfizetés engedélyezése iránti kérelmet terjeszt elő, amelynek a közjegyző 2021. február 1. napján kelt végzésével helyt is ad. Ezt követően a jogosult 2021. február 15. napján alaki és egyéb szempontból is megfelelő beadványában kéri a végrehajtás elrendelését, aminek nyomán a végrehajtási lap kiállítására is sor kerül. A végrehajtási lap alapján",
+      "prompt": "A fizetési meghagyás jogerőre emelkedését követően, de még az ellentmondás előterjesztésére nyitva álló határidő lejárta előtt a kötelezett a fizetési meghagyásos eljárásról szóló 2009. évi L. törvény 29. § (1)-(2) bekezdése szerinti részletfizetés engedélyezése iránti kérelmet terjeszt elő, amelynek a közjegyző 2021. február 1. napján kelt végzésével helyt is ad. Ezt követően a jogosult 2021. február 15. napján alaki és egyéb szempontból is megfelelő beadványában kéri a végrehajtás elrendelését, aminek nyomán a végrehajtási lap kiállítására is sor kerül. A végrehajtási lap alapján folyamatban lévő végrehajtási ügyben az adós beadványában jelzi a végrehajtó felé és igazolja is, hogy részletfizetést kapott, annak az esedékességkor pedig folyamatosan eleget is tesz. Mi a helyes eljárás?",
       "options": [
         {
           "id": "opt-0-k98hs",
@@ -1785,7 +1804,7 @@
         {
           "id": "opt-3-qt9tw",
           "label": "d",
-          "text": "a végrehajtó a végrehajtási lap visszavonását kezdeményezi arra hivatkozva, hogy a követelés lejártának hiányában nem álltak fenn a folyamatban lévő végrehajtási ügyben az adós beadványában jelzi végrehajtó felé és igazolja is, hogy részletfizetést kapott, annak az esedékességkor pedig folyamatosan eleget is tesz. Mi a helyes eljárás? a végrehajtás általános előfeltételei, a közjegyző pedig ennek helyt adva visszavonja a végrehajtási lapot",
+          "text": "a végrehajtó a végrehajtási lap visszavonását kezdeményezi arra hivatkozva, hogy a követelés lejártának hiányában nem álltak fenn a végrehajtás általános előfeltételei, a közjegyző pedig ennek helyt adva visszavonja a végrehajtási lapot",
           "isCorrect": true,
           "certainty": "confirmed"
         }
@@ -2324,19 +2343,26 @@
         {
           "id": "opt-0-w4ozo",
           "label": "a",
-          "text": "a végrehajtási eljárást a foganatosító bíróságnak meg kell szüntetnie, további végrehajtási cselekmények nem foganatosíthatók, de az árverés érvényes, a befolyt vételárat át kell adni a kijelölt felszámolónak - b. a felszámolási eljárás elrendelése nem hat ki a már folyamatban lévő végrehajtási eljárásra",
+          "text": "a végrehajtási eljárást a foganatosító bíróságnak meg kell szüntetnie, további végrehajtási cselekmények nem foganatosíthatók, de az árverés érvényes, a befolyt vételárat át kell adni a kijelölt felszámolónak",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
           "id": "opt-1-530qy",
+          "label": "b",
+          "text": "a felszámolási eljárás elrendelése nem hat ki a már folyamatban lévő végrehajtási eljárásra",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "opt-2-cuuja",
           "label": "c",
           "text": "a végrehajtási eljárást a végrehajtást foganatosító bíróságnak meg kell szüntetnie, az árverés érvénytelen, az ingatlant át kell adni a kijelölt felszámolónak",
           "isCorrect": true,
           "certainty": "confirmed"
         },
         {
-          "id": "opt-2-cuuja",
+          "id": "q-58-aromb-opt-3",
           "label": "d",
           "text": "a már lefoglalt vagyontárgyakat a végrehajtási eljárás keretében a végrehajtást kérő kielégítésére kell felhasználni, a még le nem foglalt vagyontárgyak a felszámolási eljárásban a csődvagyon részét képezik",
           "isCorrect": false,
@@ -2347,7 +2373,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 38. § (1): a felszámolás kezdő időpontjától folyamatban lévő végrehajtás megszüntetendő, a későbbi árverés érvénytelen."
     },
     {
       "id": "q-59-mx3sa",
@@ -2517,7 +2544,7 @@
         {
           "id": "opt-0-usbpe",
           "label": "a",
-          "text": "az árverésből nincs kizárva, aktivált felhasználói névvel és jelszóval rendelkezik és az árverési előleget befizette1 (én ebben nem vagyok biztos, de bemásolom a jsz szöveget) szerintem is ez a jó",
+          "text": "az árverésből nincs kizárva, aktivált felhasználói névvel és jelszóval rendelkezik és az árverési előleget befizette",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -2547,12 +2574,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 132/F. § (1), 145/C. §"
     },
     {
       "id": "q-64-xby2w",
       "section": "II.BÍRÓSÁGI VÉGREHAJTÁS",
-      "prompt": "Ha a követelés kielégítése érdekében végrehajtható okiratot még nem lehet kiállítani, a végrehajtást kérő azonban valószínűsítette, hogy a követelés",
+      "prompt": "Ha a követelés kielégítése érdekében végrehajtható okiratot még nem lehet kiállítani, a végrehajtást kérő azonban valószínűsítette, hogy a követelés későbbi kielégítése veszélyben van, mi a szükséges és elégséges feltétel ahhoz, hogy a végrehajtást kérő eredményesen kérhesse biztosítási intézkedés elrendelését?",
       "options": [
         {
           "id": "opt-0-7psl7",
@@ -2563,15 +2591,22 @@
         },
         {
           "id": "opt-5-pgx58",
-          "label": "c",
-          "text": "ha belföldi bíróságnál vagyonjogi keresetet indítottak, egyúttal a követelés létrejöttét közokirattal igazolták",
+          "label": "b",
+          "text": "Ha a követelés polgári bíróság olyan elsőfokú határozatán alapul, amely ellen a marasztalt fél fellebbezéssel élt",
           "isCorrect": true,
           "certainty": "law"
         },
         {
           "id": "opt-6-r4uyp",
+          "label": "c",
+          "text": "Ha belföldi bíróságnál vagyonjogi keresetet indítottak, egyúttal a követelés létrejöttét közokirattal igazolták",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "q-64-xby2w-opt-3",
           "label": "d",
-          "text": "ha a kft-vel szemben a követelés teljesítése érdekében végrehajtható okiratot állítottak ki, a társaság tagjával szemben az említett követelés érdekében biztosítási intézkedés rendelhető el. ahhoz, hogy a végrehajtást kérő eredményesen kérhesse biztosítási intézkedés elrendelését?",
+          "text": "Ha a kft-vel szemben a követelés teljesítése érdekében végrehajtható okiratot állítottak ki, a társaság tagjával szemben az említett követelés érdekében biztosítási intézkedés rendelhető el.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -2581,7 +2616,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Vht. 185. § (1)–(2)"
+      "note": "Vht. 185. §, 186. § (1) a): még nem jogerős marasztaló határozat esetén elrendelhető; a c) esetében a Vht. 188. § szerint a követelés összegét és lejártát is igazolni kellene."
     },
     {
       "id": "q-65-nbtmp",
@@ -2752,8 +2787,8 @@
           "id": "opt-0-spe3j",
           "label": "a",
           "text": "elidegenítési és terhelési tilalom keletkezik",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-rxfpx",
@@ -2766,8 +2801,8 @@
           "id": "opt-2-gueiw",
           "label": "c",
           "text": "az ingóságra vonatkozólag jogot csak azzal lehet szerzeni, hogy azt a végrehajtást kérő végrehajtási jogát nem sérti",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-odyq6",
@@ -2782,7 +2817,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Vht. 106. § (2)"
+      "note": "Vht. 104. § (3): a lefoglalt ingóságon elidegenítési és terhelési tilalom áll fenn. (A c) pont a Vht. 138. § (6) szerinti ingatlanfoglalás jogkövetkezménye.)"
     },
     {
       "id": "q-70-bpytc",
@@ -2927,15 +2962,15 @@
           "id": "opt-2-dpfy8",
           "label": "c",
           "text": "Ha az adós okirattal valószínűsítette, hogy a végrehajtandó követelést már teljesítették és ezt a végrehajtó felhívására a végrehajtást kérő elismerte.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-92u03",
           "label": "d",
-          "text": "Ha a bíróság közokirat alapjánmegállapította, hogy a polgári ügyben hozott végrehajtandó határozatot jogerős határozaton kívül helyezte.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "text": "Ha a bíróság közokirat alapján megállapította, hogy a polgári ügyben hozott végrehajtandó határozatot jogerős határozat hatályon kívül helyezte.",
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 14,
@@ -2943,7 +2978,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Vht. 41. § (1)–(3)"
+      "note": "Vht. 56. § (1) a): közokirat alapján megállapított jogerős hatályon kívül helyezés esetén a bíróság végzéssel megszünteti a végrehajtást. (A c) pont szerinti Vht. 41. §-nál a végrehajtási költségek megfizetése is szükséges.)"
     },
     {
       "id": "q-74-xuzrc",
@@ -3000,7 +3035,7 @@
         {
           "id": "opt-1-kg7x2",
           "label": "b",
-          "text": "a munkabérből levonható összeget egyenlő arányban osztják fel a versengő követelések jogosultjai között 1.KÖZJEGYZŐI OKIRATOK",
+          "text": "a munkabérből levonható összeget egyenlő arányban osztják fel a versengő követelések jogosultjai között",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -3028,7 +3063,7 @@
     {
       "id": "q-76-cliqu",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "arról, hogy a közjegyzői irodában megjelent személy életben van. III.KÖZJEGYZ Miről állíthat ki a közjegyző ténytanúsítványt? Melyik állítás hamis a közjegyzői okirat elkészítésénél közreműködő ügyleti tanúra vonatkozóan? Közjegyzői okiratok ténytanúsító okiratok, illetve ügyleti okiratok lehetnek. Ténytanúsító okiratok csak záradéki formában készülhetnek el. Ügyleti okiratok eredeti példányai az ügyfelek őrizetébe kerülnek. A közjegyzői ügyleti okirat szükségszerű joghatása a közvetlen végrehajtás Képviselők eljárása esetében ügyleti okiratszerkesztés során a közjegyző a képviseleti jogok fennállását kötelezően ellenőrzi. Ténytanúsító okirat felvételére szakkérdésekben történő állásfoglalás céljára kerülhet sor. Magánokiratban létrejött jogügylet később is megerősíthető körokirati formában. A közjegyzőt felelősség terheli a tekintetben, hogy a közokiratban szereplő tények általa a valóságnak megfelelően kerültek rögzítésre.",
+      "prompt": "Melyik állítás hamis a közjegyzői okirat elkészítésénél közreműködő ügyleti tanúra vonatkozóan?",
       "options": [
         {
           "id": "opt-0-tw4gj",
@@ -3063,12 +3098,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Kjtv. 122. §, 126. §: a fél kérheti, hogy az ügyleti tanúk csak az aláírásnál legyenek jelen (kivéve vak fél esetén)."
     },
     {
       "id": "q-77-205pd",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "Igaz Hamis Igaz Hamis (jegyzőkönyvi is) Igaz Hamis (közjegyzőnek kell megőriznie 5 évig utána archiválni) . Igaz Hamis (csak akkor közvetlenül végrehajtható, ha a tartalmazza az alapokirati tartalmi elemeket) Igaz Hamis Igaz Hamis Igaz Hamis Igaz Hamis 2.HAGYATÉKI ELJÁRÁSOK Kinek a részére nem adható hiteles kiadmány a közjegyzői okiratról?",
+      "prompt": "Kinek a részére nem adható hiteles kiadmány a közjegyzői okiratról?",
       "options": [
         {
           "id": "opt-0-brtyo",
@@ -3280,7 +3316,7 @@
         {
           "id": "opt-1-6pnvv",
           "label": "b",
-          "text": "a hagyatékban egy bécsi lakás szerepel. (mert csak belföldi ingatlan esetén kötelező)",
+          "text": "a hagyatékban egy bécsi lakás szerepel.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -3303,7 +3339,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 20. § (1) a): belföldi ingatlan esetén kötelező a leltározás (külföldi ingatlan esetén nem); hagyatéki hitelező kérelmére kötelező (Hetv. 20. § (3))."
     },
     {
       "id": "q-83-m3f9f",
@@ -3313,7 +3350,7 @@
         {
           "id": "opt-0-3x73f",
           "label": "a",
-          "text": "a közjegyző- ha az egyezség a jogszabályoknak megfelel- végzéssel jóváhagyja. (A hagyatékot az osztályos egyezség alapján öröklés jogcímén kell átadni. Az ilyen egyezséget a közjegyző nem alakszerű végzéssel hagyja jóvá, hanem az egyezségnek megfelelő hagyatékátadó végzést hoz)",
+          "text": "a közjegyző – ha az egyezség a jogszabályoknak megfelel – végzéssel jóváhagyja.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -3343,7 +3380,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 94. § (1): az osztályos egyezséget a közjegyző nem alakszerű végzéssel hagyja jóvá, hanem az egyezségnek megfelelő hagyatékátadó végzést hoz."
     },
     {
       "id": "q-84-x7p8m",
@@ -3367,7 +3405,7 @@
         {
           "id": "opt-2-gdyfg",
           "label": "c",
-          "text": "Ha az egyetlen törvényes örökös tárgyalás tartását kéri, és a hagyatékra vonatkozón nem lépett fel más semmilyen igénnyel. (mert ha egy leszármazó van, akkor tilos tartani)",
+          "text": "Ha az egyetlen törvényes örökös tárgyalás tartását kéri, és a hagyatékra vonatkozóan nem lépett fel más semmilyen igénnyel.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -3383,7 +3421,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 95. § (1) a): egyetlen törvényes örökös esetén a közjegyző tárgyalás tartása nélkül adja át a hagyatékot (tárgyalás kitűzését a 95. § (2) szerint a végzés jogerőre emelkedése előtt meghatározott okokból kérheti)."
     },
     {
       "id": "q-85-1c6ny",
@@ -3468,7 +3507,7 @@
     {
       "id": "q-87-ljr84",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "3.FIZETÉSI MEGHAGYÁSOS ELJÁRÁS Az alábbi - a hagyatéki eljárásra vonatkozó - állítások közül melyik igaz?",
+      "prompt": "Az alábbi – a hagyatéki eljárásra vonatkozó – állítások közül melyik igaz?",
       "options": [
         {
           "id": "opt-0-1kzng",
@@ -3481,8 +3520,8 @@
           "id": "opt-1-k0yz5",
           "label": "b",
           "text": "Biztosítási intézkedésként bírósági letétbe helyezés, értékesítés, birtokba adás és zárolás is elrendelhető.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-e7iho",
@@ -3495,8 +3534,8 @@
           "id": "opt-3-4sbe1",
           "label": "d",
           "text": "A hagyatéki eljárásban a végrendeleti végrehajtó, a kötelmi hagyomány jogosultja és a végintézkedéssel alapítani rendelt alapítvány öröklésben érdekeltnek minősülnek.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 17,
@@ -3504,7 +3543,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Hetv. 6. § (1)"
+      "note": "Hetv. 32. § (2) a), c), e), f): biztosítási intézkedésként bírósági letétbe helyezés, birtokba adás, zárolás és értékesítés is elrendelhető. (A végrendeleti végrehajtó nem öröklésben érdekelt, hanem hagyatéki eljárásban érdekelt; a jegyző leltára nem foglalható tárgyalási jegyzőkönyvbe.)"
     },
     {
       "id": "q-88-1idha",
@@ -3568,7 +3607,7 @@
         {
           "id": "opt-2-p4mt0",
           "label": "c",
-          "text": "30 napfizetési mnem",
+          "text": "30 nap",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -3834,7 +3873,7 @@
         {
           "id": "opt-1-h50xm",
           "label": "a",
-          "text": "a közjegyző felhívást intéz a jogosulthoz, hogy adja meg a helyes címet.(HP keretein belül)",
+          "text": "a közjegyző felhívást intéz a jogosulthoz, hogy adja meg a helyes címet.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -3864,7 +3903,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Fmhtv. 28. § (hiánypótlás keretében a közjegyző felhívja a jogosultat a helyes cím megadására)."
     },
     {
       "id": "q-97-e7nrz",
@@ -4015,7 +4055,7 @@
         {
           "id": "opt-3-hih3k",
           "label": "d",
-          "text": "A fizetési meghagyásos eljárás kizárt. (mert nincs belföldi kézbesítési címe a jogosultnak)",
+          "text": "A fizetési meghagyásos eljárás kizárt.",
           "isCorrect": true,
           "certainty": "confirmed"
         }
@@ -4024,12 +4064,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Fmhtv. 3. § (1): ha a jogosultnak nincs ismert belföldi kézbesítési címe (kézbesítési megbízottja), FMH kibocsátásának nincs helye."
     },
     {
       "id": "q-101-3jsza",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "Melyik fizetési meghagyásos eljárással kapcsolatos állítás igaz? Dániai kötelezettel szemben európai fizetési meghagyás nem bocsájtható ki. A fizetési meghagyás kibocsátása iránti kérelmet a társasház bt. Formában működő közös képviselője papír alapon is beadhatja. FMH kibocsátása iránti kérelmet vissza kell utasítani, ha a kötelezett csődmoratórium alatt áll. Kézbesítési fikció útján jogerőre emelkedett fmh-val szemben a végrehajtás elrendelését követően is terjeszthető elő ellentmondás. Burgenlandi nyugdíjas autóssal szemben parkolási díj megfizetése iránt a magyarországi parkolóüzemeltető által indított eufmh eljárást a magyar közjegyző jogosult lefolytatni",
+      "prompt": "Melyik fizetési meghagyásos eljárással kapcsolatos állítás igaz?",
       "options": [
         {
           "id": "opt-0-8m9i1",
@@ -4069,7 +4110,7 @@
     {
       "id": "q-102-vkvco",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "Igaz Hamis (csak a dán bíróságok nem alkalmazzák) Igaz Hamis (Aki választhat: jogi képviselő nélkül eljáró természetes személy és az olyan társasház amit nem bt, kft, vagy ügyvéd képvisel) Igaz Hamis (felszámolás alatt lenne a benyújtáskor csak akkor) Igaz (15 napig) Hamis Igaz Hamis (fogyasztói szerződésből eredő követelés - a kötelezett a fogyasztó, a kötelezett állandó lakóhelye szerinti tagállam kizárólagos joghatósága (azaz ha kötelezett nem HU: kizárt joghatóság) Igaz Hamis Igaz Hamis A 3.000.000,-Ft-os lejárt pénzkövetelés közvetlenül perrel is érvényesíthető Fizetési meghagyással szemben ellentmondás határideje a kötelezett részére történt kézbesítéstől számított 15 nap Az alábbiak közül melyik esetben kell végrehajthatóvá nyilvánítási (exequatur) eljárást lefolytatni a Magyarországon indítandó végrehajtási eljáráshoz?",
+      "prompt": "Az alábbiak közül melyik esetben kell végrehajthatóvá nyilvánítási (exequatur) eljárást lefolytatni a Magyarországon indítandó végrehajtási eljáráshoz?",
       "options": [
         {
           "id": "opt-0-ttuoc",
@@ -4081,7 +4122,7 @@
         {
           "id": "opt-1-xf327",
           "label": "b",
-          "text": "2014. március 1-jén indított európai fizetési meghagyásos eljárásban született, jogerős érdemi határozat végrehajtása?",
+          "text": "2014. március 1-jén indított európai fizetési meghagyásos eljárásban született, jogerős érdemi határozat végrehajtása",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -4089,27 +4130,28 @@
           "id": "opt-2-zg01p",
           "label": "c",
           "text": "2014. március 1-jén indított német fizetési meghagyásos eljárásban született, jogerős érdemi határozat végrehajtása",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-fmkq1",
           "label": "d",
           "text": "2014. március 1-jén kölcsön visszafizetése iránt indított olasz polgári perben született, jogerős érdemi határozat végrehajtása",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 20,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "44/2001/EK (Brüsszel I): a 2015. január 10. előtt indult vitatott polgári perekben (olasz per) még exequatur szükséges. A román tartásdíj (4/2009/EK), az euFMH (1896/2006/EK) és a német FMH mint nem vitatott követelés (805/2004/EK EVO) exequatur nélkül végrehajtható."
     },
     {
       "id": "q-103-dyu50",
       "section": "ŐI ELJÁRÁSOK",
-      "prompt": "Melyik állítás hamis? hitelező",
+      "prompt": "Melyik állítás hamis?",
       "options": [
         {
           "id": "opt-0-13r1t",
@@ -4149,7 +4191,7 @@
     {
       "id": "q-104-mrxnc",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": ",ELŐTÁRSASÁG ÉS JOGORVOSLATOK 1.ÁLTALÁNOS FOGALMAK,ALÁÍRÁS Van-e lehetőség arra, hogy cégekkel kapcsolatos eljárásban ne kizárólag mínősített elektronikus aláírással lehessen ellátni egy dokumentumot?",
+      "prompt": "Van-e lehetőség arra, hogy cégekkel kapcsolatos eljárásban ne kizárólag minősített elektronikus aláírással lehessen ellátni egy dokumentumot?",
       "options": [
         {
           "id": "opt-0-06idh",
@@ -4248,9 +4290,9 @@
         {
           "id": "opt-2-agc75",
           "label": "c",
-          "text": "Elektronikus aláírással ellátott dokumentumok kinyomtatást követő, papír alapú felhasználására. (hárman is azt mondjuk rá, hogy valszeg ez, de kezeld fenntartással)",
+          "text": "Elektronikus aláírással ellátott dokumentumok kinyomtatást követő, papír alapú felhasználására.",
           "isCorrect": true,
-          "certainty": "uncertain"
+          "certainty": "law"
         },
         {
           "id": "opt-3-ygepl",
@@ -4264,7 +4306,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Az elektronikus aláírás kinyomtatással nem marad érvényes elektronikus aláírás (a) Ctv. 45. § (4), b) egyszerűsített cégeljárás közzétételi költségtérítés-mentes, d) Ctv. 114. § egyszerűsített végelszámolás NAV-bejelentéssel)."
     },
     {
       "id": "q-107-aja3j",
@@ -4349,14 +4392,14 @@
     {
       "id": "q-109-cckha",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "Külföldi vállalkozás kereskedelmi képviseletet létesít Magyarországon. Melyik állítás igaz a képviselettel kapcsolatban? (kétféleképpen is szerepel)",
+      "prompt": "Külföldi vállalkozás kereskedelmi képviseletet létesít Magyarországon. Melyik állítás igaz a képviselettel kapcsolatban?",
       "options": [
         {
           "id": "opt-0-yup4b",
           "label": "a",
-          "text": "Akülföldi vállalkozás kereskedelmi képviselete nem minősül cégnek, mert nem folytat üzletszerű gazdasági tevékenységet.",
-          "isCorrect": true,
-          "certainty": "law"
+          "text": "A külföldi vállalkozás kereskedelmi képviselete nem minősül cégnek, mert nem folytat üzletszerű gazdasági tevékenységet.",
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-bxety",
@@ -4369,8 +4412,8 @@
           "id": "opt-2-0kj25",
           "label": "c",
           "text": "A Cégtörvény szerint a cégre vonatkozó fogalmi definíció szerint az üzletszerű gazdasági tevékenység is fogalmi elemnek minősül. Azonban ez alól törvény kivételt tehet, így például a külföldi vállalkozás kereskedelmi képviselete ugyan cégnek minősül, de nem folytat üzletszerű gazdasági tevékenységet",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-fovh5",
@@ -4385,7 +4428,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Ctv. 2. § (1)"
+      "note": "Ctv. 2. § (1) és 1997. évi CXXXII. tv. 2. § c): a külföldi vállalkozás kereskedelmi képviselete cégnek minősül (a cégnyilvántartásba bejegyzik), de törvényi kivételként nem folytat üzletszerű gazdasági tevékenységet."
     },
     {
       "id": "q-110-iozup",
@@ -4470,14 +4513,14 @@
     {
       "id": "q-112-8bhr1",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "Külföldi vállalkozás kereskedelmi képviseletet létesít Magyarországon. Melyik állítás igaz a képviselettel kapcsolatban? (kétféleképpen is szerepel)",
+      "prompt": "Külföldi vállalkozás kereskedelmi képviseletet létesít Magyarországon. Melyik állítás igaz a képviselettel kapcsolatban?",
       "options": [
         {
           "id": "opt-0-cmkli",
           "label": "a",
           "text": "A külföldi vállalkozás kereskedelmi képviselete nem minősül cégnek, mert nem folytat üzletszerű gazdasági tevékenységet.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-e260s",
@@ -4489,9 +4532,9 @@
         {
           "id": "opt-2-4ktmq",
           "label": "c",
-          "text": "A Cégtörvény szerint a cégre vonatkozó fogalmi definíció szerint az üzletszerű gazdasági tevékenység is fogalmi elemnek minősül. Azonban ez alól törvény kivételt tehet, így például a külföldi vállalkozás kereskedelmi képviselete Magyarországon nem kerül bejegyzésre, ezért nem is minősül cégnek.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "text": "A Cégtörvény szerint a cégre vonatkozó fogalmi definíció szerint az üzletszerű gazdasági tevékenység is fogalmi elemnek minősül. Azonban ez alól törvény kivételt tehet, így például a külföldi vállalkozás kereskedelmi képviselete ugyan cégnek minősül, de nem folytat üzletszerű gazdasági tevékenységet.",
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-ck2dm",
@@ -4506,7 +4549,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Ctv. 2. § (1)"
+      "note": "Ctv. 2. § (1) és 1997. évi CXXXII. tv. 2. § c): a külföldi vállalkozás kereskedelmi képviselete cégnek minősül (a cégnyilvántartásba bejegyzik), de törvényi kivételként nem folytat üzletszerű gazdasági tevékenységet."
     },
     {
       "id": "q-113-19dwm",
@@ -4650,54 +4693,55 @@
         {
           "id": "opt-2-dzfr7",
           "label": "c",
-          "text": "a cégnyilvántartás hitelesen tanúsítja a benne feltüntetett adatok, továbbá a bejegyzett jogok és tények fennállását, illetve azok változásait.",
+          "text": "a cégnyilvántartás hitelesen tanúsítja a benne feltüntetett adatok, továbbá a bejegyzett jogok és tények fennállását, illetve azok változásait. Ellenkező bizonyításáig vélelmezni kell annak jóhiszeműségét, aki a cégnyilvántartásba bejegyzett adatban bízva, ellenérték fejében szerez jogot.",
           "isCorrect": true,
           "certainty": "confirmed"
+        },
+        {
+          "id": "q-116-dg469-opt-3",
+          "label": "d",
+          "text": "a cégnyilvántartásba bejegyzett adatok, továbbá a bejegyzett jogok és tények fennállását, illetve azok változásait mindaddig hitelesen tanúsítja, míg annak hitelessége megdöntése iránt a cég, az ügyész, vagy olyan harmadik személy pert nem indít, akinek a közhitelesség megdöntéséhez jogi érdeke fűződik.",
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 24,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 10. § (1)–(2): a cégnyilvántartás közhitelessége."
     },
     {
       "id": "q-117-sd39n",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "Ellenkező bizonyításáig vélelmezni kell annak jóhiszeműség, aki a cégnyilvántartásba bejegyzett adatban bízva, ellenérték fejben szerez jogot",
+      "prompt": "A cég teljes, nem rövidített nevének az alábbi sorrendben kell tartalmaznia az adatokat...",
       "options": [
         {
           "id": "opt-0-9vy1z",
-          "label": "d",
-          "text": "a cég nyilvántartásba bejegyzett adatok, továbbá a bejegyzett jogok és tények fennállása, illetve azok változásait mindaddig hitelesen tanúsítja, mig annak hitelessége megdöntése iránt a cég, az ügyész, vagy olyan harmadik személy pert nem indít, akinek a közhitelesség megöntéséhez jogi érdeke fűződik. A cég teljes, nem rövidített nevének az alábbi sorrendben kell tartalmaznia az adatokat...",
+          "label": "a",
+          "text": "első helyen a vezérszót kell feltüntetni, ezt követően a cég tevékenységére való utalást kell szerepeltetni, végül tartalmaznia kell a választott cégforma megnevezését.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
           "id": "opt-1-ymejh",
-          "label": "a",
-          "text": "elsöhelyen a vezérszót kell feltüntetni, ezt követően cég tevékenységére való utalás feltüntetését kell szerepeltetni, végül tartalmaznia kell a választott cégforma megnevezését.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-2-6yh30",
           "label": "b",
-          "text": "első helyen a vezérszót kell feltüntetni, ezt követően a cég tevékenységére való utalás eltüntetése lehetséges, de nem kötelező, végül tartalmaznia kell a választott cégforma megnevezését.",
+          "text": "első helyen a vezérszót kell feltüntetni, ezt követően a cég tevékenységére való utalás feltüntetése lehetséges, de nem kötelező, végül tartalmaznia kell a választott cégforma megnevezését.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
         {
-          "id": "opt-3-vii9k",
+          "id": "opt-2-6yh30",
           "label": "c",
           "text": "első helyen a vezérszót kell tartalmaznia, majd végül a cég tevékenységére való utalást.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
-          "id": "opt-4-nv75e",
+          "id": "opt-3-vii9k",
           "label": "d",
-          "text": "első helyen a választott cégforma megnevezését kell feltüntetni, majd ezt követően a cég tevékenységére való utalás feltüntetése szerepelhet, de ennek feltüntetése nem kötelező végül a vezérszót kell tartalmaznia.",
+          "text": "első helyen a választott cégforma megnevezését kell feltüntetni, majd ezt követően a cég tevékenységére való utalás feltüntetése szerepelhet, de ennek feltüntetése nem kötelező, végül a vezérszót kell tartalmaznia.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -4706,7 +4750,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 3. § (2)–(4): vezérszó + (opcionálisan) tevékenységre utalás + cégforma."
     },
     {
       "id": "q-118-nbk0r",
@@ -4791,7 +4836,7 @@
     {
       "id": "q-120-w882u",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "Melyik - a Cégtörvény szerinti eltiltással kapcsolatos - állítás igaz? Egy egyszemélyes korlátolt felelősségű társaság alapítása során milyen",
+      "prompt": "Melyik – a Cégtörvény szerinti eltiltással kapcsolatos – állítás igaz?",
       "options": [
         {
           "id": "opt-0-s1qc8",
@@ -4817,7 +4862,7 @@
         {
           "id": "opt-3-qms0m",
           "label": "d",
-          "text": "Eltiltással külföldi állampolgár nem sújtható. feladattal nem találkozhat az ellenjegyző ügyvéd?",
+          "text": "Eltiltással külföldi állampolgár nem sújtható.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -4831,7 +4876,7 @@
     {
       "id": "q-121-jykq3",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "2.CÉGBEJEGYZÉSI ÉS VÁLTOZÁSBEJEGYZÉSI ELJÁRÁS feladattal nem találkozhat az ellenjegyző ügyvéd?",
+      "prompt": "Egy egyszemélyes korlátolt felelősségű társaság alapítása során milyen feladattal nem találkozhat az ellenjegyző ügyvéd?",
       "options": [
         {
           "id": "opt-0-lrx9m",
@@ -5236,7 +5281,7 @@
         {
           "id": "opt-0-4lho5",
           "label": "a",
-          "text": "a per megindításának a cégbejegyző vagy változást bejegyző végzés kézbesítésének napjától számított tizenöt",
+          "text": "a per megindításának a cégbejegyző vagy változást bejegyző végzés kézbesítésének napjától számított tizenöt napon belül van helye.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -5244,20 +5289,20 @@
           "id": "opt-1-us96c",
           "label": "b",
           "text": "a per megindításának a cégbejegyző vagy változást bejegyző végzés meghozatalának napjától számított harminc napon belül van helye. A határidő elmulasztása jogvesztéssel jár.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-8jztr",
           "label": "c",
           "text": "A per megindításának a cégbejegyző vagy változást bejegyző végzés Cégközlönyben való közzétételének napjától számított harminc napon belül van helye.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-5r8t3",
           "label": "d",
-          "text": "A per megindításának a cégbejegyző vagy változást bejegyző végzés",
+          "text": "A per megindításának a cégbejegyző vagy változást bejegyző végzés Cégközlönyben való közzétételének napjától számított tizenöt napon belül van helye. A határidő elmulasztása jogvesztéssel jár.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -5266,12 +5311,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 65. § (2): a per megindításának a végzés Cégközlönyben való közzétételétől számított 30 napon belül van helye (a határidő elmulasztása jogvesztéssel jár)."
     },
     {
       "id": "q-132-bs0eq",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "Cégközlönyben való közzétételének napjától számított tizenöt napon belül van helye. Ahatáridő elmulasztása jogvesztéssel jár. Mi a késedelmes kérelem benyújtás szankciója a cégbejegyzési (változás bejegyzési) eljárásban?",
+      "prompt": "Mi a késedelmes kérelem benyújtásának szankciója a cégbejegyzési (változásbejegyzési) eljárásban?",
       "options": [
         {
           "id": "opt-0-mau8d",
@@ -5337,7 +5383,7 @@
         {
           "id": "opt-3-rt8u0",
           "label": "d",
-          "text": "A változásbejegyzést elrendelő végzés hatályon kívül helyezése iránti perben csak fizetési meghagyás olyan jogszabálysértésre lehet hivatkozni, amelyet a cégbíróságnak az alapeljárásban észlelnie kellett volna.",
+          "text": "A változásbejegyzést elrendelő végzés hatályon kívül helyezése iránti perben csak olyan jogszabálysértésre lehet hivatkozni, amelyet a cégbíróságnak az alapeljárásban észlelnie kellett volna.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -5444,16 +5490,16 @@
         {
           "id": "opt-1-yb1wg",
           "label": "b",
-          "text": "a cégbejegyzési eljárásban a kérelmet hiánypótlási eljárás lefolytatása nélkül visszautasítani kizárólag formai hiányosságok esetén, legkésőbb a kérelem érkezését követő harmadik munkanapon lehetséges (ez volt jelölve a kérdésbankban)",
-          "isCorrect": true,
-          "certainty": "law"
+          "text": "a cégbejegyzési eljárásban a kérelmet hiánypótlási eljárás lefolytatása nélkül visszautasítani kizárólag formai hiányosságok esetén, legkésőbb a kérelem érkezését követő harmadik munkanapon lehetséges",
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-jcwga",
           "label": "c",
           "text": "A cégbejegyzési eljárásban a kérelmet hiánypótlási eljárás lefolytatása nélkül visszautasítani formai hiányosságok esetén és akkor lehetséges, ha a cég tagja, vezető tisztségviselője vagy cégvezetője vonatkozásában eltiltó bejegyzés van hatályban",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-qcbbq",
@@ -5468,12 +5514,12 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Ctv. 44–45. § (a PDF szövegében is ez volt megjelölve)"
+      "note": "Ctv. 45. § (1) és 46. § (1): formai hiányosságok esetén, illetve akkor is hiánypótlási eljárás nélkül visszautasítja a kérelmet a cégbíróság, ha eltiltási bejegyzés van hatályban."
     },
     {
       "id": "q-137-9nobu",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "3.TÖRVÉNYESSÉGI FELÜGYELET Melyik állítás igaz?",
+      "prompt": "Melyik állítás igaz?",
       "options": [
         {
           "id": "opt-0-2ozmw",
@@ -5588,7 +5634,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 74. § (5) és 34. § (2): a cégbíróság a jogi képviselőt 50 000 Ft-tól 900 000 Ft-ig terjedő pénzbírsággal sújtja."
     },
     {
       "id": "q-140-abxr1",
@@ -6047,9 +6094,9 @@
         {
           "id": "opt-1-zpx1s",
           "label": "b",
-          "text": "A végelszámolást az általános szabályok szerint folytatja (szerk Lizától: szerintem ez a jó)",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "text": "A végelszámolást az általános szabályok szerint folytatja",
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-6ps0a",
@@ -6061,16 +6108,17 @@
         {
           "id": "opt-3-zjmga",
           "label": "d",
-          "text": "A határidő lejártát követő 61. napon a végelszámolás befejezésének tényét bejegyzi és az egyszerűsített végelszámolás befejezését végzéssel megállapítja -Annával szerintünk ez a jó válasz nem a b",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "text": "A határidő lejártát követő 61. napon a végelszámolás befejezésének tényét bejegyzi és az egyszerűsített végelszámolás befejezését végzéssel megállapítja",
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 34,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 115/A. § (1) c), (2)–(3): a 150 napos határidő lejártát követően a cégnek 60 napja van az általános szabályokra áttérni; ha nem tesz további lépéseket, a 61. (= kezdő időponttól számított 211.) napon a cégbíróság automatikus végzéssel bejegyzi a végelszámolás befejezését."
     },
     {
       "id": "q-152-3paqi",
@@ -6141,7 +6189,7 @@
         {
           "id": "opt-3-mhqpe",
           "label": "d",
-          "text": "A Cégtörvény végelszámolási eljárásra vonatkozó része expressis verbis kizárja a vgelszámolás során a csődeljárás",
+          "text": "A Cégtörvény végelszámolási eljárásra vonatkozó része expressis verbis kizárja a végelszámolás során a csődeljárás megindítását, erre hivatkozással a kérelmet a bíróság vissza fogja utasítani.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -6175,15 +6223,15 @@
           "id": "opt-2-itsfs",
           "label": "c",
           "text": "A végelszámoló köteles haladéktalanul felszámolási eljárás iránti kérelmet benyújtani.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-dl7ig",
           "label": "d",
           "text": "A végelszámolónak törvényben meghatározott időtartamot biztosítani kell a társaság tulajdonosai számra a hiányzó pénzösszeg megfizetésére",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 34,
@@ -6191,7 +6239,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Ctv. 102. § / Cstv. 22. § (haladéktalanul felszámolási eljárást kell kezdeményezni)"
+      "note": "Ctv. 108. § (1): ha a cég vagyona nem elégséges, a végelszámoló köteles a tagokat felhívni a hiányzó összeg 30 napon belüli megfizetésére; csak ennek eredménytelensége esetén nyújt be felszámolási kérelmet."
     },
     {
       "id": "q-155-9bayq",
@@ -6222,7 +6270,7 @@
         {
           "id": "opt-3-slyyx",
           "label": "d",
-          "text": "Végelszámolási eljárásban semmilyen esetben nincs lehetőség cég vagyonának pótlására, amennyiben a hitlezői követelések kielégítése veszélybe kerül, ilyenkor minden esetben haladéktalanul felszámolási eljárást kell indítani.2",
+          "text": "Végelszámolási eljárásban semmilyen esetben nincs lehetőség a cég vagyonának pótlására, amennyiben a hitelezői követelések kielégítése veszélybe kerül, ilyenkor minden esetben haladéktalanul felszámolási eljárást kell indítani.",
           "isCorrect": true,
           "certainty": "confirmed"
         }
@@ -6302,7 +6350,7 @@
         {
           "id": "opt-3-0e29j",
           "label": "d",
-          "text": "A vezető tisztségviselő köteles a végelszámolónak átadni a titkos minősítésű iratokat is. I",
+          "text": "A vezető tisztségviselő köteles a végelszámolónak átadni a titkos minősítésű iratokat is.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -6356,12 +6404,12 @@
     {
       "id": "q-159-sawyv",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "BÓNUSZ KÉNYSZERTÖRLÉSI KÉNYSZER: kényszertörlési eljárás vonatkozásában melyik állítás igaz? 2 Itt amúgy a b) is szerintem hamis gyanús, mert az egyszerűsített végelszámolást nem kell változásbejegyzésiben, de a d) fixen",
+      "prompt": "Kényszertörlési eljárás vonatkozásában melyik állítás igaz?",
       "options": [
         {
           "id": "opt-0-zi8la",
           "label": "a",
-          "text": "A kényszertörlési eljárás következtében a vezető tisztségviselő eltiltására mindenképpen sor kerül. hamis",
+          "text": "A kényszertörlési eljárás következtében a vezető tisztségviselő eltiltására mindenképpen sor kerül.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -6396,7 +6444,7 @@
     {
       "id": "q-160-45li7",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "1.CSŐDELJÁRÁS Melyik eljárás esetében találunk – az eljárást általánosságban szabályozó törvényben – a kérelem elbírálása vonatkozásában a hiánypótlásra vonatkozó egzakt határidőt?",
+      "prompt": "Melyik eljárás esetében találunk – az eljárást általánosságban szabályozó törvényben – a kérelem elbírálása vonatkozásában a hiánypótlásra vonatkozó egzakt határidőt?",
       "options": [
         {
           "id": "opt-0-u8xbm",
@@ -6502,7 +6550,7 @@
         {
           "id": "opt-3-v9kd9",
           "label": "d",
-          "text": "a korábbi csődeljárás elrendelésének időpontjában fennállt, illetve annak során keletkezett hitelezői igényeket az adós kielégítette, és a korábbi csődeljárás befejezése óta 18 hónap telt el csődeljárásban a fizetési haladékot (moratórium) honnan számítjuk?",
+          "text": "a korábbi csődeljárás elrendelésének időpontjában fennállt, illetve annak során keletkezett hitelezői igényeket az adós kielégítette, és a korábbi csődeljárás befejezése óta 18 hónap telt el",
           "isCorrect": true,
           "certainty": "confirmed"
         }
@@ -6511,12 +6559,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 7. § (3), 9. § (4) d): a korábbi csődeljárás jogerős befejezésének közzétételétől számított 2 éven belül nem nyújtható be újabb csődeljárás iránti kérelem."
     },
     {
       "id": "q-163-0lni1",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Budai Komornyik Kft. január 2-án Szekszárdról áttette székhelyét Fótra. Ezt követően a bejegyző végzés feburár 15-én született meg a székhely Fehérgyarmatra történő módosításáról. Június 30-án ismét bejegyeztek egy",
+      "prompt": "Budai Komornyik Kft. január 2-án Szekszárdról áttette székhelyét Fótra. Ezt követően a bejegyző végzés február 15-én született meg a székhely Fehérgyarmatra történő módosításáról. Június 30-án ismét bejegyeztek egy újabb székhelymódosítást, amellyel a cég a székhelyét Budára, a XI. kerületbe tette át. Melyik bírósághoz kell benyújtani a csődeljárás iránti kérelmet ugyanazon év augusztus 1-jén?",
       "options": [
         {
           "id": "opt-0-4kh6k",
@@ -6542,7 +6591,7 @@
         {
           "id": "opt-3-ij2k2",
           "label": "d",
-          "text": "Budapest Környéki Törvényszék újabb székhelymódosítást, amellyel a cég a székhelyét Budára, a XI. kerületbe tette át. Melyik bírósághoz kell benyújtani a csődeljárás iránti kérelmet ugyanazon év augusztus 1-jén?",
+          "text": "Budapest Környéki Törvényszék",
           "isCorrect": true,
           "certainty": "confirmed"
         }
@@ -6551,7 +6600,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 6. § (2): a székhelyáthelyezést megelőző 180 napon túli utolsó székhely (Fót, Pest vármegye -> Budapest Környéki Törvényszék) szerinti törvényszék illetékes."
     },
     {
       "id": "q-164-3fpxn",
@@ -6568,7 +6618,7 @@
         {
           "id": "opt-1-bzbiq",
           "label": "b",
-          "text": "a bíróság visszautasítja a kérelmet (edit Lizától, szereintem ez, mert 180 napos csődmoratórium idején terjesztette elő a kérelmet. Cstv. 25. § (1) bek. b)",
+          "text": "a bíróság visszautasítja a kérelmet",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -6591,7 +6641,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 25. § (1) b): csődeljárás (moratórium) alatt benyújtott felszámolási kérelmet a bíróság visszautasítja."
     },
     {
       "id": "q-165-5mx83",
@@ -6649,15 +6700,15 @@
           "id": "opt-1-s4mte",
           "label": "b",
           "text": "Ha a bíróság a csődeljárás iránti kérelmet visszautasítja, az ideiglenes moratórium azonnal megszűnik.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-usy25",
           "label": "c",
           "text": "A rendes moratórium hosszabbítás hiányában is több, mint 180 napig tart.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-4i9d7",
@@ -6672,7 +6723,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 9. § / 11. §"
+      "note": "Cstv. 10. § (4): a rendes moratórium a közzétételt követő 180. napot követő második munkanap 0 óráig tart (azaz több mint 180 napig). A b) azért hamis, mert a Cstv. 9. § (5) szerint az ideiglenes moratórium a visszautasító végzés jogerőre emelkedésének közzétételével szűnik meg."
     },
     {
       "id": "q-167-3s77f",
@@ -6683,8 +6734,8 @@
           "id": "opt-0-tcifk",
           "label": "a",
           "text": "a csődeljárást meg kell szüntetni",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-bdoai",
@@ -6697,8 +6748,8 @@
           "id": "opt-2-i4rvz",
           "label": "c",
           "text": "semmi, mivel az adós fizetésképtelenségét a felszámolási eljárásban még nem állapították meg",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-ctswx",
@@ -6713,7 +6764,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 9. § (4) / 14. §"
+      "note": "Cstv. 7. § (2) b), 9. § (4) f), 26. § (3): csak a felszámolás elrendeléséről szóló elsőfokú végzés meghozatala zárja ki a csődeljárást; a fizetési haladék alatt még nem állapították meg a fizetésképtelenséget."
     },
     {
       "id": "q-168-wud9q",
@@ -6878,7 +6929,7 @@
     {
       "id": "q-172-ltjcz",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Korlátolt felelősségű társaság csődeljárása során a vagyonfelügyelő",
+      "prompt": "Korlátolt felelősségű társaság csődeljárása során a vagyonfelügyelő észleli, hogy a cég egyetlen ügyvezetője fiktív megállapodásokkal pénzt von ki a társaságból. Kivel szemben nem áll fenn a vagyonfelügyelő értesítési vagy tájékoztatási kötelezettsége?",
       "options": [
         {
           "id": "opt-0-t077r",
@@ -6904,7 +6955,7 @@
         {
           "id": "opt-3-sxbe5",
           "label": "d",
-          "text": "felügyelőbiztossággal szemben (edit Lizától: szerintem a d) a helyes válasz az alábbiak miatt: Cstv. 15. § (1) bek. „A vagyonfelügyelő elvárható gondosságának körébe tartozik az is, hogy amennyiben a csődeljárás előtt az adós vezető tisztségviselője részéről a hitelezők érdekeit sértő vagyonkimentés történt, akkor erről értesíti az adós legfőbb szervét, felügyelő bizottságát, könyvvizsgálóját,és kezdeményezi, hogy azok a szükséges intézkedéseket tegyék meg, kezdeményezzék, illetve indítsák meg a jogügyletek megtámadására irányuló eljárásokat is.”",
+          "text": "a felügyelőbizottsággal szemben",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -6913,19 +6964,20 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 15. § (1): a tájékoztatási kötelezettség nem áll fenn azon személyekkel szemben, akik a jogellenes cselekményt elkövették (itt a vezető tisztségviselő)."
     },
     {
       "id": "q-173-2g16i",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Ugyanezen bekezdés : A tájékoztatási kötelezettség nem áll fenn azon személyekkel szemben, akik a jogellenes cselekményeket elkövették. észleli, hogy a cég egyetlen ügyvezetője fiktív megállapodásokkal pénzt von ki a társaságból. Kivel szemben nem áll fenn a vagyonfelügyelő értesítése vagy tájékoztatási kötelezettsége? Mi a következménye annak, ha a bíróság a csődeljárás kezdő időpontját követően tudomást szerez arról, hogy az adós ellen egy másik törvényszék előtt korábban már csődeljárás indult, ami továbbra is folyamatban van?",
+      "prompt": "Mi a következménye annak, ha a bíróság a csődeljárás kezdő időpontját követően tudomást szerez arról, hogy az adós ellen egy másik törvényszék előtt korábban már csődeljárás indult, ami továbbra is folyamatban van?",
       "options": [
         {
           "id": "opt-0-kypvc",
           "label": "a",
           "text": "a bíróság visszautasítja a csődeljárás iránti kérelmet",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-9rwin",
@@ -6938,8 +6990,8 @@
           "id": "opt-2-bvrgd",
           "label": "c",
           "text": "a bíróság megszünteti az eljárást",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-f35jf",
@@ -6953,7 +7005,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 6. § (3), 9. § (4) e), Pp. 240. § (1) a): a csődeljárás kezdő időpontját (elrendelését) követően már nem a kérelem visszautasításának, hanem az eljárás megszüntetésének van helye."
     },
     {
       "id": "q-174-vrw75",
@@ -7043,14 +7096,14 @@
         {
           "id": "opt-0-nijrz",
           "label": "a",
-          "text": "az adós munkavállalóinak a munkabéréből a csődeljárás alatt levont, de még ki nem fizetett szakszervezeti díj Cstv. 4.§ 3 e",
+          "text": "az adós munkavállalóinak a munkabéréből a csődeljárás alatt levont, de még ki nem fizetett szakszervezeti díj",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
           "id": "opt-1-gxtpl",
           "label": "b",
-          "text": "az adós munkavállalóinak a munkabéréből a csődeljárás elrendelése előtt levont, de még ki nem fizetett gyermektartásdíjak u.e. g pont",
+          "text": "az adós munkavállalóinak a munkabéréből a csődeljárás elrendelése előtt levont, de még ki nem fizetett gyermektartásdíjak",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -7064,7 +7117,7 @@
         {
           "id": "opt-3-usy9g",
           "label": "d",
-          "text": "az adós munkavállalóinak a munkabéréből a csődeljárás elrendelése után levont, de még ki nem fizetett személyi jövedelemadó u.e. f pont az eljárás lefolytatásának akkor van helye, ha az adós fizetésképtelen az eljárás kérelemre indul ez az eljárás a törvényszék hatáskörébe tartozik az eljárásban nincs helye félbeszakadásnak",
+          "text": "az adós munkavállalóinak a munkabéréből a csődeljárás elrendelése után levont, de még ki nem fizetett személyi jövedelemadó",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -7073,7 +7126,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 4. § (3) e)–g): a szakszervezeti díj, a levont SZJA és a levont gyermektartásdíj ki van véve a vagyonból; a TB-járulék nem."
     },
     {
       "id": "q-177-n2s9x",
@@ -7118,7 +7172,7 @@
     {
       "id": "q-178-de4nv",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Az alábbiak közül melyik - csődeljárással kapcsolatos - állítás hamis? Az alábbiak közül miben nem állapodhatnak meg csődeljárásban az adós",
+      "prompt": "Az alábbiak közül melyik – csődeljárással kapcsolatos – állítás hamis?",
       "options": [
         {
           "id": "opt-0-gpe43",
@@ -7139,7 +7193,7 @@
           "label": "c",
           "text": "A moratórium legfeljebb a csődeljárás iránti kérelem előterjesztésétől számított egy évig tart.",
           "isCorrect": true,
-          "certainty": "uncertain"
+          "certainty": "confirmed"
         },
         {
           "id": "opt-3-akbnx",
@@ -7153,7 +7207,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 18. § (10): a moratórium legfeljebb a csődeljárás kezdő időpontjától (nem a kérelem előterjesztésétől) számított 365 napig tarthat."
     },
     {
       "id": "q-179-o493k",
@@ -7164,8 +7219,8 @@
           "id": "opt-0-a2bdy",
           "label": "a",
           "text": "Ha a cég a hiányosan előterjesztett csődeljárás iránti kérelmet 8 napon belül nem egészíti ki vagy ismét hiányosan terjeszti elő, a kérelem visszautasításra kerül.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-lvwtm",
@@ -7185,8 +7240,8 @@
           "id": "opt-3-4aggs",
           "label": "d",
           "text": "Ha a céggel szemben december 10-én felszámolási eljárás megindítása iránti kérelemet nyújtanak be, akkor a december 9-én benyújtott csődeljárás iránti kérelem elbírálásáig a felszámolási eljárás iránti kérelem elbírálását fel kell függeszteni.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 42,
@@ -7194,7 +7249,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 25. § (a felszámolási eljárást a csődeljárás jogerős befejezéséig kell felfüggeszteni)"
+      "note": "Cstv. 9. § (4) a): a hiánypótlási határidő 8 MUNKANAP (nem 8 naptári nap). A d) állítás igaz (ha a felszámolás elrendelése előtt csődeljárás iránti kérelmet nyújtanak be, a felszámolási kérelem elbírálását fel kell függeszteni)."
     },
     {
       "id": "q-180-ix5ug",
@@ -7460,7 +7515,7 @@
         {
           "id": "opt-2-h9y5o",
           "label": "c",
-          "text": "Az ideiglenes fizetési haladék az erre vonatkozó végzés Cégközlönyben történő közzétételét illeti meg az adóst. (Liza szerint)+1",
+          "text": "Az ideiglenes fizetési haladék az erre vonatkozó végzés Cégközlönyben történő közzétételétől illeti meg az adóst.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
@@ -7476,12 +7531,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § (1)."
     },
     {
       "id": "q-187-1l4b0",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "2.FELSZÁMOLÁSI ELJÁRÁS Az alábbiak közül melyik esetben nincs helye a csődeljárás iránti kérelem visszautasításának?",
+      "prompt": "Az alábbiak közül melyik esetben nincs helye a csődeljárás iránti kérelem visszautasításának?",
       "options": [
         {
           "id": "opt-0-yge7r",
@@ -7500,7 +7556,7 @@
         {
           "id": "opt-2-um19b",
           "label": "c",
-          "text": "az adós a kérelmet a korábbi csődeljárás elrendelése iránti kérelmét visszautasító jogerős végzés közzétételét követő 6 hónap elteltével terjeszti elő (ez nem szerepel a visszautasítási okok között)",
+          "text": "az adós a kérelmet a korábbi csődeljárás elrendelése iránti kérelmét visszautasító jogerős végzés közzétételét követő 6 hónap elteltével terjeszti elő",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -7516,7 +7572,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § (4) f): csak akkor kell visszautasítani, ha a felszámolás elrendeléséről már végzést hoztak (a c) esetében 1 éven belül vissza kell utasítani, 9. § (4) g))."
     },
     {
       "id": "q-188-u1oql",
@@ -7561,21 +7618,21 @@
     {
       "id": "q-189-kt5tc",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Az alábbi esetek közül melyik esetben nincs helye a hitelező kérelmére indult felszámolási eljárásban a fizetésképtelenség megállapításának? (nem volt időm ezt megnézni, holnap ezzel kezdek)",
+      "prompt": "Az alábbi esetek közül melyik esetben nincs helye a hitelező kérelmére indult felszámolási eljárásban a fizetésképtelenség megállapításának?",
       "options": [
         {
           "id": "opt-0-h5n82",
           "label": "a",
           "text": "Az adóst a hitelező javára a hitelező által szerződésen kívül okozott kár megtérítése iránt indított polgári perben első fokon 2.500.000,- Ft kártérítés megfizetésérekötelezték, az ítélet ellen egyik fél sem nyújtott be fellebbezést, de az adós az ítéletben szabott teljesítési határidőn belül nem fizette meg a kártérítést",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-t0vxt",
           "label": "b",
           "text": "az adós a hitelező szerződésen kívül okozott kár megtérítése iránti 2.500.000,- Ft összegű követelését közjegyzői okiratban elismerte, az okiratban vállalt teljesítési határidőn belül nem fizette meg, de nem is vitatta, majd a hitelező által a teljesítési határidő lejártát követő 30. napon küldött írásbeli felszólításra sem fizette meg",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-1cp1b",
@@ -7587,7 +7644,7 @@
         {
           "id": "opt-3-yqqua",
           "label": "d",
-          "text": "Az adós a bíróság jogerős végzésével jóváhagyott csőd egyezségben a hitelező javára szerződésen kívül okozott kár megtérítése címén 2.500.000,-",
+          "text": "Az adós a bíróság jogerős végzésével jóváhagyott csődegyezségben a hitelező javára szerződésen kívül okozott kár megtérítése címén 2.500.000,- Ft kártérítés megfizetésére vállalt kötelezettséget, de a kártérítést a csődegyezségben vállalt teljesítési határidőn belül nem fizette meg",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -7596,38 +7653,39 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 27. § (2) a): csak SZERZŐDÉSEN ALAPULÓ nem vitatott vagy elismert tartozásnál alkalmazható; a szerződésen kívül okozott (deliktuális) kár közjegyzői okiratban történő elismerése nem alapozza meg a 27. § (2) a) szerinti fizetésképtelenséget (az a), c), d) a 27. § (2) b), c), d) alapján megalapozza)."
     },
     {
       "id": "q-190-98ccw",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Ft kártérítés megfizetésére vállalt kötelezettséget, de a kártérítést a csőd egyezségben vállalt teljesítési határidőn belül nem fizette meg Az alábbi tartozások közül a kielégítési sorrend alapján melyiket kell a gazdálkodó szervezet vagyonábólharmadikkéntkiegyenlíteni afelszámolási eljárásban?",
+      "prompt": "Az alábbi tartozások közül a kielégítési sorrend alapján melyiket kell a gazdálkodó szervezet vagyonából harmadikként kiegyenlíteni a felszámolási eljárásban?",
       "options": [
         {
           "id": "opt-0-7tz2b",
           "label": "a",
-          "text": "az adós raktárépületének a felszámoló által meghirdetett nyilvános pályázat útján történő értékesítésével összefüggésben felmerült költségek (=felszámolási ktg. 1.)",
+          "text": "az adós raktárépületének a felszámoló által meghirdetett nyilvános pályázat útján történő értékesítésével összefüggésben felmerült költségek",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
           "id": "opt-1-yo2gs",
           "label": "b",
-          "text": "az adósban 55%-os részesedéssel rendelkező tag által nyújtott tagi kölcsön (követelések, amelyek jogosultja a szervezet többségi befolyással rendelkező tagha, vt, vezető állású mv, közeli ht, ingyesen szerzők 4.)",
+          "text": "az adósban 55%-os részesedéssel rendelkező tag által nyújtott tagi kölcsön",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
           "id": "opt-2-f453x",
           "label": "c",
-          "text": "az adós által forgalmazott gyógyszernek a betegtájékoztatón fel nem tüntetett mellékhatása folytán a hitelezőt ért egészségkárosodással összefüggő sérelemdíj késedelmi kamata (követelések járulékai (kamat, késedelmi kamat) 3.)",
+          "text": "az adós által forgalmazott gyógyszernek a betegtájékoztatón fel nem tüntetett mellékhatása folytán a hitelezőt ért egészségkárosodással összefüggő sérelemdíj késedelmi kamata",
           "isCorrect": true,
           "certainty": "confirmed"
         },
         {
           "id": "opt-3-bdg0g",
           "label": "d",
-          "text": "az adós által egy másik gazdálkodó szervezettel kötött vállalkozási szerződés késedelmes teljesítéséből fakadókésedelmi kötbér(egyéb követelés",
+          "text": "az adós által egy másik gazdálkodó szervezettel kötött vállalkozási szerződés késedelmes teljesítéséből fakadó késedelmi kötbér",
           "isCorrect": false,
           "certainty": "unmarked"
         }
@@ -7636,12 +7694,13 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 57. § (1): 1. értékesítési költség (a), 2. vállalkozási kötbér (f), 3. sérelemdíj késedelmi kamata (g), 4. többségi tag kölcsöne (h)."
     },
     {
       "id": "q-191-jfios",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "2.) Az alábbi esetek közül melyik esetben van helye a felszámolási eljárásban a hitelező kérelmére a fizetésképtelenség megállapításának?",
+      "prompt": "Az alábbi esetek közül melyik esetben van helye a felszámolási eljárásban a hitelező kérelmére a fizetésképtelenség megállapításának?",
       "options": [
         {
           "id": "opt-0-pfzyv",
@@ -7761,7 +7820,7 @@
     {
       "id": "q-194-5et4v",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Melyik állítás hamis az alábbiak közül? Jelölje meg, hogy a következő, felszámolási eljárással kapcsolatos állítások igazak (I), avagy hamisak (H)!",
+      "prompt": "Melyik állítás hamis az alábbiak közül?",
       "options": [
         {
           "id": "opt-0-2t95g",
@@ -7801,7 +7860,7 @@
     {
       "id": "q-195-azcb5",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Az adós, illetve képviselője a felszámolási eljárás megindítását csak végelszámolási eljárás alatt kérelmezheti. H Ha a felszámolási eljárás lefolytatását a hitelező kérte, és a bíróság a kérelmet érdemi vizsgálat nélkül nem utasította el, a bíróság a kérelem benyújtásáról (a kérelem egy példányának megküldésével) haladéktalanul értesíti az adóst. Az adós köteles az értesítés kézhezvételétől számított 8 napon belül a bíróságnak nyilatkozni arról, hogy a kérelemben foglaltakat elismeri-e. I Szünetelésnek az adós kérelmére, a felszámolás elrendeléséről szóló végzés jogerőre emelkedéséig van helye. H Az adós felszámolása iránti kérelem arra hivatkozással, hogy az adóssal szemben lefolytatott végrehajtás eredménytelen volt, csak akkor nyújtható be, ha a követelés összege (kamatok és járulékok nélkül számítva) meghaladja a 200.000 forintot. H A bíróság megállapítja az adós fizetésképtelenségét, ha az adós szerződésen alapuló nem vitatott vagy elismert tartozását a teljesítési idő lejártát követő 20 napon belül sem egyenlítette ki, és azt az ezt követő hitelezői írásbeli fizetési felszólításra sem vitatta. H A felszámolás alatt keletkezett és felszámolási költségnek nem minősülő követelések tekintetében (ha a felszámolási zárómérleget még nem nyújtották be) a hitelezői igényt a követelés esedékesséválását követő 40 napon belül kell a felszámolónak bejelenteni. I Nem vehet részt az egyezségkötésben az a hitelező, aki a gazdálkodó szervezetet terhelő életjáradék jogosultja. I A társadalombiztosítási alapok javára fennálló tartozások megelőzik a magánszemély a kötvényen alapuló követeléseit a kielégítési sorrendben. I A követelés után járó késedelmi kamatot a követeléssel azonos sorrendben kell kielégíteni. H Az alábbi tartozások közül a kielégítési sorrend alapján melyiket kell a gazdálkodó szervezet vagyonából elsőként kiegyenlíteni a felszámolási eljárásban?",
+      "prompt": "Az alábbi tartozások közül a kielégítési sorrend alapján melyiket kell a gazdálkodó szervezet vagyonából elsőként kiegyenlíteni a felszámolási eljárásban?",
       "options": [
         {
           "id": "opt-0-s5pkg",
@@ -7975,8 +8034,8 @@
           "id": "opt-1-q43to",
           "label": "b",
           "text": "Ha a kényszertörlési eljárásban beszerzett adatok alapján az adós vagyona eléri a 400.000,- Ft-ot, a cégbíróság kezdeményezésére az illetékes törvényszék el kell, hogy rendelje az adós felszámolását.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-7z6v7",
@@ -7989,15 +8048,16 @@
           "id": "opt-3-93e53",
           "label": "d",
           "text": "Ha a kényszertörlési eljárásban határidőben bejelentett hitelezői követelések összege együttesen eléri a 400.000,- Ft-ot, a cégbíróság kezdeményezésére az illetékes törvényszék el kell, hogy rendelje az adós felszámolását.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 49,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 118. § (3) a)–b): a cég vagyonának megléte önmagában (hitelezői követelés bejelentése nélkül) nem alapozza meg a felszámolást; csak akkor, ha követelés bejelentésére is sor került. (Megjegyzés: az értékhatár a hatályos Ctv.-ben időközben 1 000 000 Ft-ra emelkedett.)"
     },
     {
       "id": "q-200-gywkm",
@@ -8319,7 +8379,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 31. § (1) a): 'a felszámolás kezdő időpontját megelőző nappal' (nem 'a felszámolási eljárás kezdő időpontját megelőző nappal')."
     },
     {
       "id": "q-208-90rfc",
@@ -8359,7 +8420,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 38. § (2): a felszámolás kezdő időpontja előtt indult peres és nemperes eljárások a korábban eljáró bíróság előtt folytatódnak. (Az a) és c) opciók a vizsgakérdésben tévesen 'felszámolási eljárás kezdő időpontját' írnak; a d) azért hamis, mert az óvadék csak 3 hónapon belül elégíthető ki közvetlenül, Cstv. 38. § (5).)"
     },
     {
       "id": "q-209-e37ed",
@@ -8377,15 +8439,15 @@
           "id": "opt-1-frp2s",
           "label": "b",
           "text": "Az egyezség megkötésében valamennyi nyilvántartásba vett hitelező jogosult részt venni.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-ti11h",
           "label": "c",
-          "text": "az egyezségi tárgyalás során a felszámolás alatt álló gazdálkodó szervezet és a hietelző megállapodnak a bevételek növekedését célzó intézkedésben,",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "text": "Az egyezségi tárgyalás során a felszámolás alatt álló gazdálkodó szervezet és a hitelezők megállapodnak a bevételek növekedését célzó intézkedésben.",
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-a176y",
@@ -8400,7 +8462,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 41. §"
+      "note": "Cstv. 43. § (1): a felek megállapodhatnak a bevételek növekedését eredményező intézkedésekben. (a) Cstv. 41. § (1): csak 40 nap után zárómérlegig; b) 41. § (3): az 57. § (1) a) és c) hitelezők nem vehetnek részt; d) 41. § (5): a bíróság tartja, nem a felszámoló.)"
     },
     {
       "id": "q-210-c7ess",
@@ -8418,15 +8480,15 @@
           "id": "opt-1-u7ima",
           "label": "b",
           "text": "A felszámoló az árverést hirdetménnyel tűzi ki, melyben köteles feltüntetni a minimálárat.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-yzet9",
           "label": "c",
           "text": "A felszámoló az árverésről jegyzőkönyvet készít, amelyről az árverési vevőnek másolatot kell adni.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-uvhjh",
@@ -8441,7 +8503,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 49. § / Vht."
+      "note": "Cstv. 49/B. § (1) d): az árverést a felszámoló hirdetménnyel tűzi ki, amelyben kötelező feltüntetni a minimálárat. (A c) azért hamis, mert a jegyzőkönyvet közjegyző készíti, nem a felszámoló.)"
     },
     {
       "id": "q-211-aogr8",
@@ -8527,7 +8589,7 @@
     {
       "id": "q-213-ka1bg",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Az alábbi állítások közül melyik az, amelyik csak a felszámolási eljárásra igaz, a csődeljárásra nem? Szerződésen alapuló - 500.000 forintos - követelés esetében, a teljesítési határidő lejártát követő 25. napon - vitatásról történő értesítés vagy teljesítés hiányában - a hitelező fizetési felszólítással él az adós céggel szemben. A hitelező a fizetési felszólításban “haladéktalan” fizetésre szólítja fel az adós céget. Megállapítható ennek alapján a cég fizetésképtelensége? A csődeljárásban a rendes fizetési haladékot (moratórium) honnan számítjuk?",
+      "prompt": "Az alábbi állítások közül melyik az, amelyik csak a felszámolási eljárásra igaz, a csődeljárásra nem?",
       "options": [
         {
           "id": "opt-0-yuji8",
