@@ -824,8 +824,8 @@
           "id": "opt-1-nea17",
           "label": "b",
           "text": "Bpnp eljárásokban beavatkozás lehetséges",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-2-zrl6p",
@@ -838,8 +838,8 @@
           "id": "opt-3-qtinp",
           "label": "d",
           "text": "Bpnp eljárás feleli a kérelmező és kérelmezett",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 4,
@@ -847,7 +847,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 25. § (a felszámolási eljárást a csődeljárás jogerős befejezéséig kell felfüggeszteni)"
+      "note": "Bpnp. 2. § (3) (a bírósági nemperes eljárásban beavatkozásnak nincs helye)"
     },
     {
       "id": "q-21-41i5n",
@@ -1531,8 +1531,8 @@
           "id": "opt-1-p9j88",
           "label": "b",
           "text": "az eljáró végrehajtó székhelye szerinti járásbíróság",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-alz5u",
@@ -1545,15 +1545,16 @@
           "id": "opt-3-v2l8r",
           "label": "d",
           "text": "a végrehajtást elrendelő bíróság",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 8,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 39. § (1) (a végrehajtást elrendelő bíróság bírálja el)"
     },
     {
       "id": "q-39-lb8qh",
@@ -2564,22 +2565,23 @@
           "id": "opt-5-pgx58",
           "label": "c",
           "text": "ha belföldi bíróságnál vagyonjogi keresetet indítottak, egyúttal a követelés létrejöttét közokirattal igazolták",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-6-r4uyp",
           "label": "d",
           "text": "ha a kft-vel szemben a követelés teljesítése érdekében végrehajtható okiratot állítottak ki, a társaság tagjával szemben az említett követelés érdekében biztosítási intézkedés rendelhető el. ahhoz, hogy a végrehajtást kérő eredményesen kérhesse biztosítási intézkedés elrendelését?",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 12,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 185. § (1)–(2)"
     },
     {
       "id": "q-65-nbtmp",
@@ -6173,22 +6175,23 @@
           "id": "opt-2-itsfs",
           "label": "c",
           "text": "A végelszámoló köteles haladéktalanul felszámolási eljárás iránti kérelmet benyújtani.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-dl7ig",
           "label": "d",
           "text": "A végelszámolónak törvényben meghatározott időtartamot biztosítani kell a társaság tulajdonosai számra a hiányzó pénzösszeg megfizetésére",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 34,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 102. § / Cstv. 22. § (haladéktalanul felszámolási eljárást kell kezdeményezni)"
     },
     {
       "id": "q-155-9bayq",
@@ -7362,8 +7365,8 @@
           "id": "opt-0-fpfyv",
           "label": "a",
           "text": "Acsődeljárás kezdő időpontjától számított 90 napon belüla vagyonfelügyelő egyezségi tárgyalást tart.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-q4zw7",
@@ -7376,8 +7379,8 @@
           "id": "opt-2-gncfs",
           "label": "c",
           "text": "a megkötött egyezség azokra az egyezségkötésre jogosult hitelezőkre is kiterjed, akik az egyezségkötéshez nem járultak hozzá, vagy szabályszerű értesítésük ellenére az egyezség megkötésében nem vettek részt.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-3-so932",
@@ -7391,7 +7394,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 20. § (1) (kényszeregyezség hatálya)"
     },
     {
       "id": "q-185-6b9ap",
