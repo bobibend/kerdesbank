@@ -1531,8 +1531,8 @@
           "id": "opt-1-p9j88",
           "label": "b",
           "text": "az eljáró végrehajtó székhelye szerinti járásbíróság",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "confirmed"
         },
         {
           "id": "opt-2-alz5u",
@@ -1545,8 +1545,8 @@
           "id": "opt-3-v2l8r",
           "label": "d",
           "text": "a végrehajtást elrendelő bíróság",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 8,
@@ -1554,7 +1554,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Vht. 39. § (1) (a végrehajtást elrendelő bíróság bírálja el)"
+      "note": "Vht. 39. § (1) és 225. § (1) (a foganatosítás során a végrehajtást foganatosító bíróság, vagyis a végrehajtó székhelye szerinti járásbíróság dönt)"
     },
     {
       "id": "q-39-lb8qh",

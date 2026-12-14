@@ -160,7 +160,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 39. § (1) és 225. § (1) (a foganatosítás során a végrehajtást foganatosító bíróság, vagyis a végrehajtó székhelye szerinti járásbíróság dönt)"
     },
     {
       "id": "pnp-4",
@@ -6948,15 +6949,15 @@
           "id": "q200-opt-1",
           "label": "b",
           "text": "a végrehajtást elrendelő bíróság",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q200-opt-2",
           "label": "c",
           "text": "az eljáró végrehajtó székhelye szerinti járásbíróság",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "confirmed"
         },
         {
           "id": "q200-opt-3",
@@ -6971,7 +6972,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Vht. 39. § (1) (a végrehajtást elrendelő bíróság)"
+      "note": "Vht. 39. § (1) és 225. § (1) (a foganatosítás során a végrehajtást foganatosító bíróság, vagyis a végrehajtó székhelye szerinti járásbíróság dönt)"
     },
     {
       "id": "pnp-203",
