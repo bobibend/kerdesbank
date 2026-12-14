@@ -670,43 +670,44 @@
       }
     },
     {
-      "id": "pnp-17",
-      "prompt": "Melyik eljárás esetében találunk – az eljárást általánosságban szabályozó törvényben – a kérelem elbírálása vonatkozásában a hiánypótlásra vonatkozó egzakt határidőt?",
+      "id": "pnp-180",
+      "prompt": "Melyik eljárás esetében találunk - az eljárást általánosságban szabályozó törvényben – a kérelem elbírálása vonatkozásában a hiánypótlásra vonatkozó egzakt határidőt?",
       "options": [
         {
-          "id": "q17-opt-0",
+          "id": "q180-opt-0",
           "label": "a",
           "text": "Az egyszerűsített cégeljárásban.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
-          "id": "q17-opt-1",
+          "id": "q180-opt-1",
           "label": "b",
           "text": "A fizetési meghagyásos eljárásban.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
-          "id": "q17-opt-2",
+          "id": "q180-opt-2",
           "label": "c",
-          "text": "Mindhárom eljárásban.",
+          "text": "Mindhárom eljárásban",
           "isCorrect": false,
           "certainty": "unmarked"
         },
         {
-          "id": "q17-opt-3",
+          "id": "q180-opt-3",
           "label": "d",
-          "text": "A csődeljárásban.",
+          "text": "A csődeljárásban. szerk.: A-nál hiánypótlás sincs, B-nél nincs határideje",
           "isCorrect": true,
           "certainty": "confirmed"
         }
       ],
-      "pageNumber": 2,
+      "pageNumber": 121,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § (4) a)"
     },
     {
       "id": "pnp-18",
@@ -1061,43 +1062,44 @@
       }
     },
     {
-      "id": "pnp-27",
-      "prompt": "Melyik állítás igaz a hagyatéki eljárás vonatkozásában?",
+      "id": "pnp-138",
+      "prompt": "Melyik állítás igaz a hagyatéki eljárás vonatkozásában? Válasszon ki egyet:",
       "options": [
         {
-          "id": "q27-opt-0",
+          "id": "q138-opt-0",
           "label": "a",
-          "text": "Nincs helye az eljárás felfüggesztésének.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q27-opt-1",
-          "label": "b",
-          "text": "Nincs helye az eljárás megszüntetésének.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q27-opt-2",
-          "label": "c",
           "text": "Nincs helye az eljárás szünetelésének.",
           "isCorrect": true,
           "certainty": "confirmed"
         },
         {
-          "id": "q27-opt-3",
-          "label": "d",
+          "id": "q138-opt-1",
+          "label": "b",
           "text": "Nincs helye az eljárás félbeszakadásának.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "q138-opt-2",
+          "label": "c",
+          "text": "Nincs helye az eljárás felfüggesztésének.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "q138-opt-3",
+          "label": "d",
+          "text": "Nincs helye az eljárás megszüntetésének.",
           "isCorrect": false,
           "certainty": "unmarked"
         }
       ],
-      "pageNumber": 2,
+      "pageNumber": 23,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 10. §"
     },
     {
       "id": "pnp-28",
@@ -5260,46 +5262,6 @@
       "note": "Hetv. 20. §"
     },
     {
-      "id": "pnp-138",
-      "prompt": "Melyik állítás igaz a hagyatéki eljárás vonatkozásában? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q138-opt-0",
-          "label": "a",
-          "text": "Nincs helye az eljárás szünetelésének.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q138-opt-1",
-          "label": "b",
-          "text": "Nincs helye az eljárás félbeszakadásának.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q138-opt-2",
-          "label": "c",
-          "text": "Nincs helye az eljárás felfüggesztésének.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q138-opt-3",
-          "label": "d",
-          "text": "Nincs helye az eljárás megszüntetésének.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 23,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Hetv. 10. §"
-    },
-    {
       "id": "pnp-139",
       "prompt": "Mi nem igaz az osztályos egyezségre?",
       "options": [
@@ -5349,45 +5311,6 @@
         "correct": 0
       },
       "answerText": "a) Ki lehet a perben alperes? a végrehajtást kérő\nb) Milyen esetekben kérhető a végrehajtási záradékkal ellátott okirattal elrendelt végrehajtás"
-    },
-    {
-      "id": "pnp-141",
-      "prompt": "Mi nem igaz az osztályos egyezségre? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q141-opt-0",
-          "label": "a",
-          "text": "Nem minősül élők közötti jogügyletnek.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q141-opt-1",
-          "label": "b",
-          "text": "A közjegyző – ha az egyezség a jogszabályoknak megfelel – végzésével jóváhagyja.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q141-opt-2",
-          "label": "c",
-          "text": "A hagyatéki eljárásban az örökös és a dologi hagyományos is megkötheti.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q141-opt-3",
-          "label": "d",
-          "text": "A hagyatéki vagyontárgyak megszerzésének a jogcíme osztályos egyezség esetén is öröklés",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 63,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
     },
     {
       "id": "pnp-142",
@@ -5649,169 +5572,6 @@
       }
     },
     {
-      "id": "pnp-149",
-      "prompt": "Az alábbiak közül melyik eset nem történhet meg? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q149-opt-0",
-          "label": "a",
-          "text": "Kft. alapítása során a természetes személyek távazonosítása.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q149-opt-1",
-          "label": "b",
-          "text": "Ügyvédi ellenjegyzés személyes jelenlét nélkül.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q149-opt-2",
-          "label": "c",
-          "text": "Mindhárom lehetséges.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q149-opt-3",
-          "label": "d",
-          "text": "Fokozott biztonságú aláírás használata Cégtörvény szerinti eljárásokban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 74,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
-      "id": "pnp-150",
-      "prompt": "Melyik törvényességi felügyeleti intézkedésre vonatkozó állítás hamis? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q150-opt-0",
-          "label": "a",
-          "text": "A cégbíróság hivatalból is törölhet jogszabálysértő adatot.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q150-opt-1",
-          "label": "b",
-          "text": "A cégbíróság akár első intézkedésként is megszűntnek nyilváníthatja a céget.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q150-opt-2",
-          "label": "c",
-          "text": "A cégbíróság több intézkedést együttesen is alkalmazhat és pénzbírságot akár többször",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 75,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 81. §"
-    },
-    {
-      "id": "pnp-151",
-      "prompt": "Mi a következménye annak, ha a bíróság a csődeljárás kezdő időpontját követően tudomást szerez arról, hogy az adós ellen egy másik törvényszék előtt korábban már csődeljárás indult, ami továbbra is folyamatban van? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q151-opt-0",
-          "label": "a",
-          "text": "a bíróság visszautasítja a csődeljárás iránti kérelme",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q151-opt-1",
-          "label": "b",
-          "text": "a bíróság felfüggeszti az eljárást a másik csődeljárás jogerős",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 76,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
-      "id": "pnp-152",
-      "prompt": "A cégbíróságnak törvényességi felügyeleti eljárás során felmerül a gyanúja, hogy Budai Komornyik Kft. ügyvezetője a társaság egyik tagjával összejátszva, a cégre nézve hátrányos szerződéseket kötött. A cégbíróság bírája vélelmezi azt is, hogy az ügyvezető és nevezett tag harmadik személyekkel kötött szerződésekből anyagi előnyökben részesül. Mit tehet a cégbíróság? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q152-opt-0",
-          "label": "a",
-          "text": "Az ügyvezetőt 100 ezer forinttól 10 millió forintig terjedő pénzbírsággal sújtja.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q152-opt-1",
-          "label": "b",
-          "text": "Összehívja a cég legfőbb szervét és határidő tűzésével felhívja arra, hogy a taggyűlés",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        }
-      ],
-      "pageNumber": 78,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 81. §"
-    },
-    {
-      "id": "pnp-153",
-      "prompt": "Mi a következménye annak, ha a hitelező a felszámolási eljárás iránti kérelmét az adóssal szembeni csődeljárás kezdő időpontját követő 30 napon belül terjeszti elő? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q153-opt-0",
-          "label": "a",
-          "text": "a bíróság visszautasítja a kérelmet",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q153-opt-1",
-          "label": "b",
-          "text": "a bíróság elutasítja a kérelmet",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q153-opt-2",
-          "label": "c",
-          "text": "a bíróság a felszámolási eljárást a csődeljárás jogerős befejezéséig felfüggeszti",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q153-opt-3",
-          "label": "d",
-          "text": "a felszámolási eljárás a csődeljárás jogerős befejezéséig szünetel",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 79,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Cstv. 25. §"
-    },
-    {
       "id": "pnp-154",
       "prompt": "Az alábbiak közül melyik nem feltétele annak, hogy a hitelező szavazati joggal rendelkezzen a csődeljárásban az egyezségi tárgyaláson? Válasszon ki egyet:",
       "options": [
@@ -5876,46 +5636,6 @@
         "correct": 0
       },
       "note": "Hetv. 89. §"
-    },
-    {
-      "id": "pnp-156",
-      "prompt": "Melyik állítás hamis? Leltározni kell a hagyatékot, illetve a hagyatékban szereplő vagyontárgyat, ha… Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q156-opt-0",
-          "label": "a",
-          "text": "…az örökhagyó a végrendeletével alapítványt kívánt létesíteni.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q156-opt-1",
-          "label": "b",
-          "text": "…örökösként egy kiskorú személy merül fel, akinek az öröklési érdeke veszélyeztetve van.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q156-opt-2",
-          "label": "c",
-          "text": "…a hagyatékban egy bécsi lakás szerepel.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q156-opt-3",
-          "label": "d",
-          "text": "…az egyik hagyatéki hitelező a leltározást kéri.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        }
-      ],
-      "pageNumber": 80,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Hetv. 20. §"
     },
     {
       "id": "pnp-157",
@@ -6595,45 +6315,6 @@
       }
     },
     {
-      "id": "pnp-174",
-      "prompt": "Melyik - fizetési meghagyásos eljárással kapcsolatos - állítás igaz?",
-      "options": [
-        {
-          "id": "q174-opt-0",
-          "label": "a",
-          "text": "Ha a kötelezett az ellentmondásra nyitva álló határidőt elmulasztja, és arra hivatkozik, hogy koronavírus-fertőzéssel lélegeztetőgépen volt, a perbíróság befogadhatja az igazolási kérelmet. szerk.: az fmh-ban foglalt követelést kell vitatnia",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q174-opt-1",
-          "label": "b",
-          "text": "Az eljárás a közjegyző által nem nyilvánítható befejezetté. szerk.: Ha a jogosult a kötelezett állítását elismeri, vagy a felhívásra nem nyilatkozik, a közjegyző az eljárást megszünteti",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q174-opt-2",
-          "label": "c",
-          "text": "Létrejöhet pertársaság. szerk.: valószínűleg ez lesz a jó, mert a többi mind nyilvánvalóan hamis a törvény alapján",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q174-opt-3",
-          "label": "d",
-          "text": "A fizetési meghagyásos eljárásban a beavatkozót a jogosulttól eltérő jogok illetik meg. szerk: FMH-ban nincs beavatkozó tv. kizárja",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 110,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
       "id": "pnp-175",
       "prompt": "Nagy L. örökhagyó 2021. december 1-jén elhunyt. Nagy L. magyar állampolgár volt, de külföldön született, Magyarországon sosem élt. Halála idején lakóhelye Krakkóban volt, de a halálát megelőzően már évek óta Minszkben tartózkodott. A halál egy magyarországi útja során, Ráckevén érte. Az örökhagyó után Lengyelországban (Krakkó), illetve Magyarországon (Körmend) megtalálható vagyontárgyak maradtak. Melyik magyar közjegyző rendelkezik illetékességgel a hagyatéki eljárásra?",
       "options": [
@@ -6819,46 +6500,6 @@
       "note": "Cstv. 16. §"
     },
     {
-      "id": "pnp-180",
-      "prompt": "Melyik eljárás esetében találunk - az eljárást általánosságban szabályozó törvényben – a kérelem elbírálása vonatkozásában a hiánypótlásra vonatkozó egzakt határidőt?",
-      "options": [
-        {
-          "id": "q180-opt-0",
-          "label": "a",
-          "text": "Az egyszerűsített cégeljárásban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q180-opt-1",
-          "label": "b",
-          "text": "A fizetési meghagyásos eljárásban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q180-opt-2",
-          "label": "c",
-          "text": "Mindhárom eljárásban",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q180-opt-3",
-          "label": "d",
-          "text": "A csődeljárásban. szerk.: A-nál hiánypótlás sincs, B-nél nincs határideje",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        }
-      ],
-      "pageNumber": 121,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Cstv. 9. § (4) a)"
-    },
-    {
       "id": "pnp-181",
       "prompt": "Melyik követelést kell közvetlenül a tartásdíj követelések után kiegyenlíteni a felszámolási eljárásban?",
       "options": [
@@ -7010,38 +6651,6 @@
         }
       ],
       "pageNumber": 128,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
-      "id": "pnp-185",
-      "prompt": "A végelszámolással összefüggésben melyik esetben nem kötelező lekötött tartalékot képezni?",
-      "options": [
-        {
-          "id": "q185-opt-1",
-          "label": "b",
-          "text": "Nem, hiszen kétszer kell fizetési felszólítást küldeni az adósnak.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q185-opt-2",
-          "label": "c",
-          "text": "Nem, hiszen a felszólításban megfelelő határidőt kellett volna biztosítani az adós számára.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q185-opt-3",
-          "label": "d",
-          "text": "Nem, hiszen az adós fizetésképtelenségét kizárólag 200.000 forint alatti követelés esetén lehet végrehajtási eljárás mellőzésével megállapítani.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 129,
       "stats": {
         "attempts": 0,
         "correct": 0
@@ -7484,46 +7093,6 @@
       "note": "Fmhtv. 29. § / Vht. 56. § (a követelés nem járt le, végrehajtási lap visszavonása)"
     },
     {
-      "id": "pnp-198",
-      "prompt": "Ingatlan elektronikus végrehajtási árverése során legkésőbb meddig tart az árverés? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q198-opt-0",
-          "label": "a",
-          "text": "az árverési hirdetmény közzétételét követő 60. napot követő első munkanapnak a végrehajtó által meghatározott órájáig",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q198-opt-1",
-          "label": "b",
-          "text": "az árverési hirdetmény közzétételét követő 60. napnak a végrehajtó által meghatározott órájáig",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q198-opt-2",
-          "label": "c",
-          "text": "az árverési hirdetmény közzétételét követő 60. munkanapnak a végrehajtó által meghatározott órájáig",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q198-opt-3",
-          "label": "d",
-          "text": "az árverési hirdetmény közzétételét követő 60. napnak a foganatosító bíróság által meghatározott órájáig",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 204,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Vht. 145/A. § (60. nap a végrehajtó által meghatározott órájáig)"
-    },
-    {
       "id": "pnp-199",
       "prompt": "Milyen melléklet csatolható a fizetési meghagyás kibocsátása iránti 5 kérelemhez? Válasszon ki egyet:",
       "options": [
@@ -7602,86 +7171,6 @@
         "correct": 0
       },
       "note": "Vht. 39. § (1) (a végrehajtást elrendelő bíróság)"
-    },
-    {
-      "id": "pnp-201",
-      "prompt": "8 Mi nem minősül a végrehajtás általános feltételének?",
-      "options": [
-        {
-          "id": "q201-opt-0",
-          "label": "a",
-          "text": "a végrehajtandó határozatnak jogerősnek vagy előzetesen végrehajthatónak kell lennie",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q201-opt-1",
-          "label": "b",
-          "text": "marasztalást tartalmazó végrehajtandó okirat, határozat",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q201-opt-2",
-          "label": "c",
-          "text": "az adós teljesítésre történt felszólításának igazolása",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q201-opt-3",
-          "label": "d",
-          "text": "teljesítési határidő letelte",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 204,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Vht. 13. § (1) (az adós előzetes felszólításának igazolása nem általános feltétel)"
-    },
-    {
-      "id": "pnp-202",
-      "prompt": "9 Mely esetben lehet a munkabérből annak 50%-át végrehajtás alá vonni?",
-      "options": [
-        {
-          "id": "q202-opt-0",
-          "label": "a",
-          "text": "ha az adós ellen egyidejűleg több végrehajtás folyik",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q202-opt-1",
-          "label": "b",
-          "text": "ha a végrehajtás adó- vagy más köztartozás érvényesítése iránt folyik",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q202-opt-2",
-          "label": "c",
-          "text": "ha az adós munkabére meghaladja a minimálbér tízszeresét",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q202-opt-3",
-          "label": "d",
-          "text": "ha a munkáltató elmulasztja a letiltás teljesítését",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 204,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Vht. 65. § (2) (több végrehajtás esetén 50%-ig)"
     },
     {
       "id": "pnp-203",
@@ -7844,46 +7333,6 @@
       "note": "Cstv. 11. § (2) (csődeljárás / moratórium alatt nincs helye végrehajtás elrendelésének)"
     },
     {
-      "id": "pnp-207",
-      "prompt": "14 Milyen okirat alapján állíthat ki a közjegyző végrehajtási lapot?",
-      "options": [
-        {
-          "id": "q207-opt-0",
-          "label": "a",
-          "text": "perbeli egyezség",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q207-opt-1",
-          "label": "b",
-          "text": "jogerős fizetési meghagyás",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q207-opt-2",
-          "label": "c",
-          "text": "keresettel meg nem támadott munkáltatói intézkedés",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q207-opt-3",
-          "label": "d",
-          "text": "közjegyzői okirat",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 205,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Fmhtv. 52. § / Vht. 15. § (jogerős fizetési meghagyás alapján)"
-    },
-    {
       "id": "pnp-208",
       "prompt": "Az alábbiak közül melyik jogorvoslat kapcsolódhat a végrehajtás 15 elrendeléséhez és foganatosításához is?",
       "options": [
@@ -8002,46 +7451,6 @@
         "correct": 0
       },
       "note": "Pp. 533. § / Vht. 101. § (igényper)"
-    },
-    {
-      "id": "pnp-211",
-      "prompt": "19 Melyik körülmény alapján szakadhat meg a végrehajtási jog elévülése?",
-      "options": [
-        {
-          "id": "q211-opt-0",
-          "label": "a",
-          "text": "Nem szakadhat meg! Ha a követelés vonatkozásában végrehajtható okiratot állítottak ki, akkor fogalmilag kizárt az elévülés bekövetkezése.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q211-opt-1",
-          "label": "b",
-          "text": "A végrehajtási jog elévülését a végrehajtási cselekmények szakítják meg.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q211-opt-2",
-          "label": "c",
-          "text": "A végrehajtási eljárás folyamán csak az elévülés nyugvása tud bekövetkezni, megszakadása nem.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q211-opt-3",
-          "label": "d",
-          "text": "A végrehajtást kérőnek írásban fel kell szólítania az adóst a tartozás teljesítésére, függetlenül attól, hogy egyébként végrehajtási eljárás van folyamatban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 206,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Vht. 57. § (4) (bármely végrehajtási cselekmény megszakítja)"
     },
     {
       "id": "pnp-212",
@@ -8204,46 +7613,6 @@
       "note": "Ctv. 36. § / eIDAS (egyes iratoknál fokozott biztonságú is elég)"
     },
     {
-      "id": "pnp-216",
-      "prompt": "24 Az alábbiak közül melyik minősül különleges végrehajtási eljárásnak?",
-      "options": [
-        {
-          "id": "q216-opt-0",
-          "label": "a",
-          "text": "pénzkövetelés kielégítésére irányuló végrehajtás",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q216-opt-1",
-          "label": "b",
-          "text": "ideiglenes intézkedés végrehajtása",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q216-opt-2",
-          "label": "c",
-          "text": "zálogjogból való kielégítésre irányuló végrehajtás",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q216-opt-3",
-          "label": "d",
-          "text": "biztosítási intézkedés végrehajtása",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 206,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Vht. 204/A. § (zálogjogból való kielégítésre irányuló végrehajtás)"
-    },
-    {
       "id": "pnp-217",
       "prompt": "Az alábbiak közül melyik okirat nem szolgálhat bírósági végrehajtás 27 elrendelésének alapjául?",
       "options": [
@@ -8404,46 +7773,6 @@
       "note": "Ctv. 64. § (2) (nyilvánvalóan jogszabálysértő döntés esetén)"
     },
     {
-      "id": "pnp-221",
-      "prompt": "32 Milyen okirat alapján állíthat ki a közjegyző végrehajtási záradékot?",
-      "options": [
-        {
-          "id": "q221-opt-0",
-          "label": "a",
-          "text": "perbeli egyezség",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q221-opt-1",
-          "label": "b",
-          "text": "jogerős fizetési meghagyás",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q221-opt-2",
-          "label": "c",
-          "text": "közjegyzői okirat",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q221-opt-3",
-          "label": "d",
-          "text": "keresettel meg nem támadott munkáltatói intézkedés",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 207,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Vht. 23/C. § (közjegyzői okirat)"
-    },
-    {
       "id": "pnp-222",
       "prompt": "33 Az alábbiakban felsoroltak közül ki vehet részt az árverésen?",
       "options": [
@@ -8524,46 +7853,6 @@
       "note": "Ctv. 2. § (1) (nem minősül cégnek)"
     },
     {
-      "id": "pnp-224",
-      "prompt": "35 Milyen határidővel nem találkozhatunk a cégbejegyzési eljárásban?",
-      "options": [
-        {
-          "id": "q224-opt-0",
-          "label": "a",
-          "text": "Mindhárommal találkozhatunk.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q224-opt-1",
-          "label": "b",
-          "text": "15 munkanap",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q224-opt-2",
-          "label": "c",
-          "text": "8 munkanap",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q224-opt-3",
-          "label": "d",
-          "text": "8 nap",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 207,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 46–48. § (15 munkanap, 8 munkanap és 8 nap is előfordul)"
-    },
-    {
       "id": "pnp-225",
       "prompt": "A cégbíróság az általános szabályok szerinti cégbejegyzési eljárásban a kérelem 37 beérkezését követő 12. munkanapon azt észleli, hogy a kérelem hiányosan került előterjesztésre. Mit tehet ilyenkor a cégbíróság?",
       "options": [
@@ -8604,126 +7893,6 @@
       "note": "Ctv. 46. § (hiánypótlásra felhívó végzés)"
     },
     {
-      "id": "pnp-226",
-      "prompt": "40 Az alábbiak közül melyikre nincs lehetőség?",
-      "options": [
-        {
-          "id": "q226-opt-0",
-          "label": "a",
-          "text": "Visszautasított cégbejegyzési kérelem esetén a társaság választhat, hogy fellebbezéssel él vagy meghatározott határidőn belül ismét benyújtja a kérelmet.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q226-opt-1",
-          "label": "b",
-          "text": "Cégalapításra, közzétételi költségtérítés megfizetése nélkül.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q226-opt-2",
-          "label": "c",
-          "text": "Elektronikus aláírással ellátott dokumentumok kinyomtatást követő, papír alapú felhasználására.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q226-opt-3",
-          "label": "d",
-          "text": "Végelszámolás megindítására az adóhatóságnak történő bejelentéssel.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 208,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 36. § (közzétételi költségtérítés megfizetése kötelező)"
-    },
-    {
-      "id": "pnp-227",
-      "prompt": "42 Csődeljárásban ki dönt a fizetési haladék meghosszabbításáról?",
-      "options": [
-        {
-          "id": "q227-opt-0",
-          "label": "a",
-          "text": "A nem vitatott követelések hitelezői.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q227-opt-1",
-          "label": "b",
-          "text": "A vagyonfelügyelő.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q227-opt-2",
-          "label": "c",
-          "text": "A csődeljárást lefolytató bíróság.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q227-opt-3",
-          "label": "d",
-          "text": "A biztosított és nem biztosított hitelezői osztályokba tartozó hitelezők többségi vagy kétharmados szavazattal.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 208,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Cstv. 18. § (3) (a csődeljárást lefolytató bíróság)"
-    },
-    {
-      "id": "pnp-228",
-      "prompt": "43 Melyik esetben nem feltétlenül kötelező a jogi képviselő igénybevétele?",
-      "options": [
-        {
-          "id": "q228-opt-0",
-          "label": "a",
-          "text": "Egyszerűsített cégeljárásban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q228-opt-1",
-          "label": "b",
-          "text": "Csődeljárásban, a kérelem benyújtásával kapcsolatban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q228-opt-2",
-          "label": "c",
-          "text": "Változásbejegyzési eljárásban, a kérelem benyújtása kapcsán.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q228-opt-3",
-          "label": "d",
-          "text": "Cégirat cégbírósághoz történő benyújtása esetén.",
-          "isCorrect": true,
-          "certainty": "law"
-        }
-      ],
-      "pageNumber": 208,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 35. § (egyszerű cégirat benyújtása esetén)"
-    },
-    {
       "id": "pnp-229",
       "prompt": "A cégbíróság hiánypótlási felhívást intéz a céghez, amelyben konkrétan arra utal, hogy számos - a Cégtörvény 1. számú melléklet szerinti - mellékletet elmulasztottak csatolni a kérelemhez. A hiánypótlást a cég határidőben 44 teljesíti és két további dokumentumot becsatol. A cégbíróság azonban végzéssel elutasítja a kérelmet, hiszen megítélése szerint még további egy mellékletet is csatolnia kellett volna a cégnek. Helyesen járt-e el a cégbíróság? (az alábbiak közül kizárólag egy állítás igaz maradéktalanul)",
       "options": [
@@ -8762,46 +7931,6 @@
         "correct": 0
       },
       "note": "Ctv. 46. § (2) (a hiánypótlási felhívásnak pontosan meg kell jelölnie a pótolandó hiányokat)"
-    },
-    {
-      "id": "pnp-230",
-      "prompt": "46 Az alábbiak közül melyik eset nem történhet meg?",
-      "options": [
-        {
-          "id": "q230-opt-0",
-          "label": "a",
-          "text": "Kft. alapítása során a természetes személyek távazonosítása.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q230-opt-1",
-          "label": "b",
-          "text": "Ügyvédi ellenjegyzés személyes jelenlét nélkül.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q230-opt-2",
-          "label": "c",
-          "text": "Mindhárom lehetséges.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q230-opt-3",
-          "label": "d",
-          "text": "Fokozott biztonságú aláírás használata Cégtörvény szerinti eljárásokban.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 209,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. / Üttv. (mindhárom lehetséges)"
     },
     {
       "id": "pnp-231",
@@ -8964,46 +8093,6 @@
       "note": "Ctv. 114. § (4) (a végelszámolást az általános szabályok szerint folytatja)"
     },
     {
-      "id": "pnp-235",
-      "prompt": "54 Melyik előtársasággal kapcsolatos állítás hamis?",
-      "options": [
-        {
-          "id": "q235-opt-0",
-          "label": "a",
-          "text": "Az előtársaság jogi helyzete a természetes személy méhmagzati státuszához hasonlatos.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q235-opt-1",
-          "label": "b",
-          "text": "Az előtársasági létszakaszban hatósági engedélyhez kötött tevékenység is folytatható.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q235-opt-2",
-          "label": "c",
-          "text": "A vezető tisztségviselő a bejegyzési kérelem benyújtását követően már aláírhat a társaság tulajdonába tartozó ingatlanok vonatkozásában bérleti szerződéseket.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q235-opt-3",
-          "label": "d",
-          "text": "Az ügyvédi ellenjegyzést követően, a bejegyzési kérelem benyújtása előtt a társaság tagjai nem alkothatnak üzleti terveket.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 210,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ptk. 3:100. § (hatósági engedélyhez kötött tevékenység előtársaságként nem folytatható)"
-    },
-    {
       "id": "pnp-236",
       "prompt": "Mi a következménye annak, ha a bíróság a csődeljárás kezdő időpontját 56 követően tudomást szerez arról, hogy az adós ellen egy másik törvényszék előtt korábban már csődeljárás indult, ami továbbra is folyamatban van?",
       "options": [
@@ -9042,46 +8131,6 @@
         "correct": 0
       },
       "note": "Cstv. 9. § (4) e) / 14. § (a bíróság megszünteti az eljárást)"
-    },
-    {
-      "id": "pnp-237",
-      "prompt": "57 A csődegyezségre az alábbi állítások közül melyik nem igaz?",
-      "options": [
-        {
-          "id": "q237-opt-0",
-          "label": "a",
-          "text": "A csődegyezség azokra a hitelezőkre is kiterjed, akik az egyezségi tárgyaláson szabályszerű meghívásuk ellenére nem vettek részt.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q237-opt-1",
-          "label": "b",
-          "text": "A csődegyezség azokra a hitelezőkre is kiterjed, akiknek a követelését vitatott követelésként vette nyilvántartásba a vagyonfelügyelő.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q237-opt-2",
-          "label": "c",
-          "text": "A csődegyezség azokra a hitelezőkre is kiterjed, akik az egyezségi tárgyaláson tartózkodtak a szavazástól.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q237-opt-3",
-          "label": "d",
-          "text": "A csődegyezség azokra a hitelezőkre is kiterjed, akik az egyezségi tárgyaláson nemmel szavaztak.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 210,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Cstv. 20. § (1) (a vitatott követelésekre eltérő szabályok vonatkoznak)"
     },
     {
       "id": "pnp-238",
@@ -9202,46 +8251,6 @@
         "correct": 0
       },
       "note": "Cstv. 25. § / 27. § (a bíróság elutasítja/felfüggeszti – a bankban 'b' / 'c')"
-    },
-    {
-      "id": "pnp-241",
-      "prompt": "68 Az alábbiak közül melyik - csődeljárással kapcsolatos - állítás hamis?",
-      "options": [
-        {
-          "id": "q241-opt-0",
-          "label": "a",
-          "text": "Az ideiglenes moratórium megszűnhet abban az esetben is, ha rendes moratórium megadására nem kerül sor. ?",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q241-opt-1",
-          "label": "b",
-          "text": "Expressis verbis nem mondja ki a Csődtörvény, hogy a moratórium kizárólag egyetlen alkalommal hosszabbítható meg.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q241-opt-2",
-          "label": "c",
-          "text": "A moratórium legfeljebb a csődeljárás iránti kérelem előterjesztésétől számított egy évig tart.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q241-opt-3",
-          "label": "d",
-          "text": "Az ideiglenes (és azonnali) moratórium nem minden esetben illeti meg a kérelem benyújtóját.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 211,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Cstv. 18. § (3) (a moratórium a kezdő időponttól, nem a kérelem előterjesztésétől max 365 nap)"
     },
     {
       "id": "pnp-242",
@@ -9404,86 +8413,6 @@
       "note": "Cstv. 9. § (4) a) (8 munkanap a hiánypótlásra a csődeljárásban)"
     },
     {
-      "id": "pnp-246",
-      "prompt": "76 Melyik állítás igaz a hagyatéki eljárás vonatkozásában?",
-      "options": [
-        {
-          "id": "q246-opt-0",
-          "label": "a",
-          "text": "Nincs helye az eljárás szünetelésének.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q246-opt-1",
-          "label": "b",
-          "text": "Nincs helye az eljárás félbeszakadásának.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q246-opt-2",
-          "label": "c",
-          "text": "Nincs helye az eljárás felfüggesztésének.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q246-opt-3",
-          "label": "d",
-          "text": "Nincs helye az eljárás megszüntetésének.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 212,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Hetv. 10. § / Bpnp. (nincs helye szünetelésnek)"
-    },
-    {
-      "id": "pnp-247",
-      "prompt": "77 Mi nem igaz az osztályos egyezségre?",
-      "options": [
-        {
-          "id": "q247-opt-0",
-          "label": "a",
-          "text": "Nem minősül élők közötti jogügyletnek.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q247-opt-1",
-          "label": "b",
-          "text": "A közjegyző – ha az egyezség a jogszabályoknak megfelel – végzésével jóváhagyja.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q247-opt-2",
-          "label": "c",
-          "text": "A hagyatéki eljárásban az örökös és a dologi hagyományos is megkötheti.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q247-opt-3",
-          "label": "d",
-          "text": "A hagyatéki vagyontárgyak megszerzésének a jogcíme osztályos egyezség esetén is öröklés.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 212,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Hetv. 94. § (dologi hagyományos nem köthet osztályos egyezséget, csak örökösök)"
-    },
-    {
       "id": "pnp-248",
       "prompt": "Válaszoljon az alábbi, a végrehajtás megszüntetése, korlátozása iránti perekre vonatkozó kérdésekre!",
       "options": [],
@@ -9533,86 +8462,6 @@
         "correct": 0
       },
       "note": "Cstv. 6. § (a választmány a bíróság előtti peres/nemperes képviseletre önmagában nem jogosult, csak a hitelezői érdekek képviseletére)"
-    },
-    {
-      "id": "pnp-251",
-      "prompt": "Korlátolt felelősségű társaság csődeljárása során a vagyonfelügyelő észleli, hogy a cég egyetlen ügyvezetője fiktív megállapodásokkal pénzt von ki a társaságból. Kivel szemben nem áll fenn a vagyonfelügyelő értesítési vagy tájékoztatási kötelezettsége?",
-      "options": [
-        {
-          "id": "q251-opt-0",
-          "label": "a",
-          "text": "A bírósággal szemben.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q251-opt-1",
-          "label": "b",
-          "text": "A felügyelőbizottsággal szemben.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q251-opt-2",
-          "label": "c",
-          "text": "A hitelezői választmánnyal szemben.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q251-opt-3",
-          "label": "d",
-          "text": "A vezető tisztségviselővel szemben.",
-          "isCorrect": true,
-          "certainty": "law"
-        }
-      ],
-      "pageNumber": 218,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Cstv. 16. § (a vezető tisztségviselővel szemben nem)"
-    },
-    {
-      "id": "pnp-252",
-      "prompt": "144 Melyik állítás igaz?",
-      "options": [
-        {
-          "id": "q252-opt-0",
-          "label": "a",
-          "text": "Korlátolt felelősségű társaságnak nem lehet igazgatósága.",
-          "isCorrect": true,
-          "certainty": "law"
-        },
-        {
-          "id": "q252-opt-1",
-          "label": "b",
-          "text": "Ha a céggel szemben egy követelés kapcsán pert indítanak, az egyszerűsített végelszámolásról nem minden esetben kell áttérni az általános szabályok alkalmazására.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q252-opt-2",
-          "label": "c",
-          "text": "A végelszámoló a végelszámolási kifogás következményeként 5 ezer forinttól 900 ezer forintig terjedő pénzbírsággal sújtható.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q252-opt-3",
-          "label": "d",
-          "text": "A cégbíróság cégbejegyzési eljárásban akár a kérelem beérkezését követő nyolcadik és tizenötödik munkanap között is élhet hiánypótlási felhívással.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 219,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ptk. (Kft.-nek ügyvezetője van, igazgatósága csak Rt.-nek lehet)"
     },
     {
       "id": "pnp-253",
@@ -10020,72 +8869,6 @@
         "correct": 0
       },
       "answerText": "a csődeljárás elrendeléséről szóló végzés közzétételétől számított 30 napon belül"
-    },
-    {
-      "id": "pnp-286",
-      "prompt": "Milyen melléklet csatolható a fizetési meghagyás kibocsátása iránti kérelemhez? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q286-opt-0",
-          "label": "a",
-          "text": "Bármilyen melléklet csatolható.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q286-opt-1",
-          "label": "b",
-          "text": "Csak meghatalmazás.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q286-opt-2",
-          "label": "c",
-          "text": "Nem csatolható melléklet.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q286-opt-3",
-          "label": "d",
-          "text": "Csak meghatalmazás és a követelést alátámasztó szerződés.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 343,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Fmhtv. 20. § (2)"
-    },
-    {
-      "id": "pnp-287",
-      "prompt": "Budai Komornyik Kft. végelszámolása rendben lezajlik és valamennyi hitelező kielégítésre kerül. A végelszámoló személye azonos a korábbi vezető tisztségviselő személyével. A végelszámolás lezárultával megjelenik egy korábbi hitelező, aki a társaság irodáját bérleti jogviszonyban biztosította és aki elmulasztotta az arra nyitva álló határidőn belül bejelenteni hitelezői követelését. A bérbeadóként megjelenő cég képviselője elismeri ugyan, hogy határidőt mulasztott, de elévülési időn belül arra hivatkozik, hogy a végelszámoló előtt követelése ismert volt, hiszen az időszakos számlákat mindig megkapta - azokat e-mail formájában vissza is igazolta - és vezető tisztségviselőként számtalanszor teljesített korábbi számlák alapján. Megállapítható-e egy perben a végelszámoló kártérítési felelőssége? Válasszon ki egyet:",
-      "options": [
-        {
-          "id": "q287-opt-0",
-          "label": "a",
-          "text": "Nem, hiszen a hitelezői követelések bejelentésére kizárólag 40 nap áll rendelkezésre.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q287-opt-1",
-          "label": "b",
-          "text": "Nem, hiszen a záródokumentumok jóváhagyását követően már követelés nem vehető",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        }
-      ],
-      "pageNumber": 350,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 106. §"
     },
     {
       "id": "pnp-288",
