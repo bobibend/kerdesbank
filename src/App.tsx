@@ -5,6 +5,7 @@ import {
   Edit3,
   FileUp,
   Play,
+  RefreshCw,
   Scale,
   Shuffle,
   Trash2,
@@ -45,36 +46,93 @@ export default function App() {
   const [filterByDeck, setFilterByDeck] = useState<Record<string, QuestionFilter>>({});
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const lastSyncRef = useRef<number>(0);
+  const [syncing, setSyncing] = useState(false);
 
-  useEffect(() => {
-    (async () => {
+  const syncBuiltInDecks = async (force = false) => {
+    const now = Date.now();
+    if (!force && now - lastSyncRef.current < 30_000) return;
+    lastSyncRef.current = now;
+    if (force) setSyncing(true);
+
+    try {
       let loaded = await loadAllDecks();
+      let serverVersions: Record<string, number> = { gezuka: 4, pnpOsszes: 8 };
+      try {
+        const vRes = await fetch(`./version.json?t=${now}`, { cache: 'no-store' });
+        if (vRes.ok) {
+          serverVersions = (await vRes.json()) as Record<string, number>;
+        }
+      } catch {
+        // Offline
+      }
+
       const builtInDecks = [
-        { id: 'gezuka-2025', file: './gezuka.json', flag: 'jogquiz-seeded-gezuka-v4' },
-        { id: 'pnp-osszes-2025', file: './pnp-osszes.json', flag: 'jogquiz-seeded-pnp-osszes-v8' },
+        {
+          id: 'gezuka-2025',
+          file: './gezuka.json',
+          verKey: 'jogquiz-ver-gezuka',
+          serverVer: serverVersions.gezuka ?? 4,
+        },
+        {
+          id: 'pnp-osszes-2025',
+          file: './pnp-osszes.json',
+          verKey: 'jogquiz-ver-pnp-osszes',
+          serverVer: serverVersions.pnpOsszes ?? 8,
+        },
       ];
+
       let changed = false;
       for (const item of builtInDecks) {
-        if (!localStorage.getItem(item.flag)) {
+        const localVer = Number(localStorage.getItem(item.verKey) || '0');
+        const existingDeck = loaded.find((d) => d.id === item.id);
+        if (force || localVer < item.serverVer || !existingDeck) {
           try {
-            const res = await fetch(item.file);
+            const res = await fetch(`${item.file}?t=${now}`, { cache: 'no-store' });
             if (res.ok) {
-              const deck = (await res.json()) as Deck;
-              await saveDeck({ ...deck, updatedAt: Date.now() });
-              localStorage.setItem(item.flag, '1');
+              const incoming = (await res.json()) as Deck;
+              // Preserve existing per-question stats by matching normalized prompt
+              const statsByPrompt = new Map(
+                (existingDeck?.questions ?? []).map((q) => [q.prompt.trim().toLowerCase(), q.stats])
+              );
+              const mergedQuestions = incoming.questions.map((q) => ({
+                ...q,
+                stats: statsByPrompt.get(q.prompt.trim().toLowerCase()) ?? q.stats,
+              }));
+              await saveDeck({ ...incoming, questions: mergedQuestions, updatedAt: Date.now() });
+              localStorage.setItem(item.verKey, String(item.serverVer));
               changed = true;
             }
           } catch {
-            // Ignore if offline before first cache
+            // Ignore offline errors
           }
         }
       }
-      if (changed) {
+
+      if (changed || loaded.length === 0) {
         loaded = await loadAllDecks();
       }
       setDecks(loaded);
+    } finally {
       setLoadingDecks(false);
-    })();
+      if (force) setSyncing(false);
+    }
+  };
+
+  useEffect(() => {
+    void syncBuiltInDecks(true);
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') {
+        void syncBuiltInDecks(false);
+      }
+    };
+    const onFocus = () => void syncBuiltInDecks(false);
+    document.addEventListener('visibilitychange', onVisible);
+    window.addEventListener('focus', onFocus);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisible);
+      window.removeEventListener('focus', onFocus);
+    };
   }, []);
 
   const activeDeck = decks.find((d) => d.id === activeDeckId) ?? null;
@@ -250,10 +308,21 @@ export default function App() {
           <span>JogQuiz</span>
         </div>
         {view === 'home' && (
-          <button className="btn btn-primary btn-sm" onClick={() => fileInputRef.current?.click()}>
-            <FileUp size={16} />
-            Anyag betöltése
-          </button>
+          <div style={{ display: 'flex', gap: 8 }}>
+            <button
+              className="btn btn-secondary btn-sm"
+              onClick={() => void syncBuiltInDecks(true)}
+              disabled={syncing}
+              title="Kérdésbankok frissítése"
+            >
+              <RefreshCw size={16} />
+              {syncing ? 'Frissítés...' : 'Frissítés'}
+            </button>
+            <button className="btn btn-primary btn-sm" onClick={() => fileInputRef.current?.click()}>
+              <FileUp size={16} />
+              Anyag betöltése
+            </button>
+          </div>
         )}
       </header>
 
