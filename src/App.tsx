@@ -1,0 +1,450 @@
+import { useEffect, useRef, useState } from 'react';
+import {
+  BookOpen,
+  Download,
+  Edit3,
+  FileUp,
+  Play,
+  Scale,
+  Shuffle,
+  Trash2,
+} from 'lucide-react';
+import { DeckEditor } from './components/DeckEditor';
+import { QuizView } from './components/QuizView';
+import { parsePdfToQuestions } from './lib/pdfParser';
+import { deleteDeck, exportDeckAsJson, loadAllDecks, saveDeck } from './lib/storage';
+import { parsePlainTextToQuestions } from './lib/textParser';
+import type { Deck, Question, QuestionFilter, QuizMode } from './types';
+
+function shuffleArray<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export default function App() {
+  const [decks, setDecks] = useState<Deck[]>([]);
+  const [loadingDecks, setLoadingDecks] = useState(true);
+  const [parsingStatus, setParsingStatus] = useState<string | null>(null);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [isDragging, setIsDragging] = useState(false);
+
+  // Active view state
+  const [activeDeckId, setActiveDeckId] = useState<string | null>(null);
+  const [view, setView] = useState<'home' | 'quiz' | 'edit'>('home');
+
+  // Quiz configuration
+  const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
+  const [quizMode, setQuizMode] = useState<QuizMode>('practice');
+  const [shuffleQ, setShuffleQ] = useState(true);
+  const [shuffleOpts, setShuffleOpts] = useState(false);
+  const [filterByDeck, setFilterByDeck] = useState<Record<string, QuestionFilter>>({});
+
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    loadAllDecks().then((loaded) => {
+      setDecks(loaded);
+      setLoadingDecks(false);
+    });
+  }, []);
+
+  const activeDeck = decks.find((d) => d.id === activeDeckId) ?? null;
+
+  const handleFiles = async (files: FileList | null) => {
+    if (!files || files.length === 0) return;
+    setErrorMsg(null);
+
+    for (const file of Array.from(files)) {
+      const lower = file.name.toLowerCase();
+      try {
+        if (lower.endsWith('.json')) {
+          const text = await file.text();
+          const parsed = JSON.parse(text) as Deck | Deck[];
+          const list = Array.isArray(parsed) ? parsed : [parsed];
+          for (const d of list) {
+            if (!d.questions || !Array.isArray(d.questions)) {
+              throw new Error('Érvénytelen JSON kérdésbank formátum.');
+            }
+            const normalized: Deck = {
+              ...d,
+              id: d.id || `deck-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+              updatedAt: Date.now(),
+            };
+            await saveDeck(normalized);
+          }
+        } else if (lower.endsWith('.pdf')) {
+          setParsingStatus(`PDF feldolgozása: ${file.name}...`);
+          const questions = await parsePdfToQuestions(file, ({ currentPage, totalPages }) => {
+            setParsingStatus(`Feldolgozás: ${currentPage} / ${totalPages}. oldal...`);
+          });
+          if (questions.length === 0) {
+            throw new Error(
+              'Nem sikerült kérdéseket felismerni ebben a PDF-ben. Ellenőrizd, hogy szöveges PDF-ről van-e szó (nem szkennelt kép).'
+            );
+          }
+          const newDeck: Deck = {
+            id: `deck-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+            title: file.name.replace(/\.pdf$/i, ''),
+            sourceFileName: file.name,
+            createdAt: Date.now(),
+            updatedAt: Date.now(),
+            questions,
+          };
+          await saveDeck(newDeck);
+        } else if (lower.endsWith('.txt') || lower.endsWith('.md')) {
+          setParsingStatus(`Dokumentum feldolgozása: ${file.name}...`);
+          const text = await file.text();
+          const questions = parsePlainTextToQuestions(text);
+          if (questions.length === 0) {
+            throw new Error('Nem sikerült kérdéseket felismerni a szövegfájlban.');
+          }
+          const newDeck: Deck = {
+            id: `deck-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+            title: file.name.replace(/\.(txt|md)$/i, ''),
+            sourceFileName: file.name,
+            createdAt: Date.now(),
+            updatedAt: Date.now(),
+            questions,
+          };
+          await saveDeck(newDeck);
+        } else {
+          throw new Error('Támogatott formátumok: .pdf, .txt, .md, .json');
+        }
+      } catch (err) {
+        setErrorMsg(err instanceof Error ? err.message : 'Ismeretlen hiba a fájl betöltésekor.');
+      } finally {
+        setParsingStatus(null);
+      }
+    }
+
+    const updated = await loadAllDecks();
+    setDecks(updated);
+    if (fileInputRef.current) fileInputRef.current.value = '';
+  };
+
+  const getFilteredQuestions = (deck: Deck, filter: QuestionFilter): Question[] => {
+    switch (filter) {
+      case 'wrong':
+        return deck.questions.filter((q) => q.stats.lastCorrect === false);
+      case 'unanswered':
+        return deck.questions.filter((q) => q.stats.attempts === 0);
+      case 'uncertain':
+        return deck.questions.filter((q) => q.options.some((o) => o.certainty === 'uncertain'));
+      case 'unmarked':
+        return deck.questions.filter((q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect));
+      default:
+        return deck.questions;
+    }
+  };
+
+  const startQuiz = (deck: Deck, mode: QuizMode, customSubset?: Question[]) => {
+    const filter = filterByDeck[deck.id] ?? 'all';
+    const base = customSubset ?? getFilteredQuestions(deck, filter);
+    const prepared = shuffleQ ? shuffleArray(base) : [...base];
+    setActiveDeckId(deck.id);
+    setQuizMode(mode);
+    setQuizQuestions(prepared);
+    setView('quiz');
+  };
+
+  const handleRecordAnswer = async (questionId: string, isCorrect: boolean) => {
+    if (!activeDeck) return;
+    const updatedDeck: Deck = {
+      ...activeDeck,
+      updatedAt: Date.now(),
+      questions: activeDeck.questions.map((q) =>
+        q.id === questionId
+          ? {
+              ...q,
+              stats: {
+                attempts: q.stats.attempts + 1,
+                correct: q.stats.correct + (isCorrect ? 1 : 0),
+                lastAnsweredAt: Date.now(),
+                lastCorrect: isCorrect,
+              },
+            }
+          : q
+      ),
+    };
+    setDecks((prev) => prev.map((d) => (d.id === updatedDeck.id ? updatedDeck : d)));
+    await saveDeck(updatedDeck);
+  };
+
+  const handleToggleOptionCorrect = async (questionId: string, optionId: string) => {
+    if (!activeDeck) return;
+    const updatedDeck: Deck = {
+      ...activeDeck,
+      updatedAt: Date.now(),
+      questions: activeDeck.questions.map((q) => {
+        if (q.id !== questionId) return q;
+        return {
+          ...q,
+          options: q.options.map((o) => {
+            if (o.id !== optionId) return o;
+            const nextCorrect = !o.isCorrect;
+            return {
+              ...o,
+              isCorrect: nextCorrect,
+              certainty: nextCorrect ? 'confirmed' : 'unmarked',
+            };
+          }),
+        };
+      }),
+    };
+    setDecks((prev) => prev.map((d) => (d.id === updatedDeck.id ? updatedDeck : d)));
+    setQuizQuestions((prev) =>
+      prev.map((q) => updatedDeck.questions.find((uq) => uq.id === q.id) ?? q)
+    );
+    await saveDeck(updatedDeck);
+  };
+
+  const handleDeleteDeck = async (deckId: string) => {
+    await deleteDeck(deckId);
+    setDecks((prev) => prev.filter((d) => d.id !== deckId));
+  };
+
+  return (
+    <div className="app-shell">
+      <header className="topbar">
+        <div className="brand">
+          <div className="brand-badge">
+            <Scale size={20} />
+          </div>
+          <span>JogQuiz</span>
+        </div>
+        {view === 'home' && (
+          <button className="btn btn-primary btn-sm" onClick={() => fileInputRef.current?.click()}>
+            <FileUp size={16} />
+            Anyag betöltése
+          </button>
+        )}
+      </header>
+
+      <input
+        ref={fileInputRef}
+        type="file"
+        accept=".pdf,.txt,.md,.json,application/pdf"
+        multiple
+        style={{ display: 'none' }}
+        onChange={(e) => handleFiles(e.target.files)}
+      />
+
+      {view === 'quiz' && activeDeck && (
+        <QuizView
+          deckTitle={activeDeck.title}
+          questions={quizQuestions}
+          mode={quizMode}
+          shuffleOptions={shuffleOpts}
+          onRecordAnswer={handleRecordAnswer}
+          onToggleOptionCorrect={handleToggleOptionCorrect}
+          onExit={() => setView('home')}
+          onRetryWrong={(wrong) => startQuiz(activeDeck, quizMode, wrong)}
+        />
+      )}
+
+      {view === 'edit' && activeDeck && (
+        <DeckEditor
+          deck={activeDeck}
+          onToggleOptionCorrect={handleToggleOptionCorrect}
+          onBack={() => setView('home')}
+        />
+      )}
+
+      {view === 'home' && (
+        <>
+          <div
+            className={`upload-zone ${isDragging ? 'dragging' : ''}`}
+            onClick={() => fileInputRef.current?.click()}
+            onDragOver={(e) => {
+              e.preventDefault();
+              setIsDragging(true);
+            }}
+            onDragLeave={() => setIsDragging(false)}
+            onDrop={(e) => {
+              e.preventDefault();
+              setIsDragging(false);
+              handleFiles(e.dataTransfer.files);
+            }}
+          >
+            <FileUp size={28} color="var(--primary)" style={{ marginBottom: 8 }} />
+            <div style={{ fontWeight: 700, fontSize: '1.02rem' }}>
+              Kérdésbank betöltése (PDF, TXT, MD, JSON)
+            </div>
+            <div style={{ color: 'var(--text-muted)', fontSize: '0.88rem', marginTop: 4 }}>
+              A rendszer kizárólag a dokumentumban szereplő kérdéseket és válaszokat kérdezi vissza.
+              Automatikusan felismeri a zöld és sárga kiemeléseket is.
+            </div>
+            {parsingStatus && (
+              <div style={{ marginTop: 12, fontWeight: 700, color: 'var(--accent)' }}>{parsingStatus}</div>
+            )}
+          </div>
+
+          {errorMsg && (
+            <div
+              className="card"
+              style={{
+                background: 'var(--red-bg)',
+                borderColor: 'var(--red-border)',
+                color: 'var(--red)',
+                fontWeight: 600,
+              }}
+            >
+              {errorMsg}
+            </div>
+          )}
+
+          <div className="card" style={{ display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center' }}>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: '0.9rem', fontWeight: 600 }}>
+              <input
+                type="checkbox"
+                checked={shuffleQ}
+                onChange={(e) => setShuffleQ(e.target.checked)}
+              />
+              <Shuffle size={15} />
+              Kérdések keverése
+            </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: '0.9rem', fontWeight: 600 }}>
+              <input
+                type="checkbox"
+                checked={shuffleOpts}
+                onChange={(e) => setShuffleOpts(e.target.checked)}
+              />
+              Válaszlehetőségek keverése
+            </label>
+          </div>
+
+          {loadingDecks ? (
+            <div className="card" style={{ textAlign: 'center', color: 'var(--text-muted)' }}>
+              Kérdésbankok betöltése...
+            </div>
+          ) : decks.length === 0 ? (
+            <div className="card" style={{ textAlign: 'center', color: 'var(--text-muted)', padding: 28 }}>
+              <BookOpen size={28} style={{ marginBottom: 8, opacity: 0.6 }} />
+              <div style={{ fontWeight: 600 }}>Még nincs betöltött kérdésbank.</div>
+              <div style={{ fontSize: '0.88rem', marginTop: 4 }}>
+                Tölts fel egy PDF-et vagy szövegfájlt a fenti gombra koppintva!
+              </div>
+            </div>
+          ) : (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              {decks.map((deck) => {
+                const total = deck.questions.length;
+                const answered = deck.questions.filter((q) => q.stats.attempts > 0).length;
+                const wrong = deck.questions.filter((q) => q.stats.lastCorrect === false).length;
+                const uncertain = deck.questions.filter((q) =>
+                  q.options.some((o) => o.certainty === 'uncertain')
+                ).length;
+                const unmarked = deck.questions.filter(
+                  (q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect)
+                ).length;
+                const lastCorrectCount = deck.questions.filter((q) => q.stats.lastCorrect === true).length;
+                const masteryPct = total > 0 ? Math.round((lastCorrectCount / total) * 100) : 0;
+                const currentFilter = filterByDeck[deck.id] ?? 'all';
+                const filteredCount = getFilteredQuestions(deck, currentFilter).length;
+
+                return (
+                  <div key={deck.id} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'flex-start' }}>
+                      <div>
+                        <h3 style={{ margin: 0, fontSize: '1.08rem' }}>{deck.title}</h3>
+                        <div style={{ color: 'var(--text-muted)', fontSize: '0.84rem', marginTop: 2 }}>
+                          {total} kérdés • {answered} megválaszolva • {masteryPct}% elsajátítva
+                        </div>
+                      </div>
+                      <div style={{ display: 'flex', gap: 6 }}>
+                        <button
+                          className="btn btn-secondary btn-sm"
+                          onClick={() => exportDeckAsJson(deck)}
+                          title="Exportálás JSON-ként"
+                        >
+                          <Download size={15} />
+                        </button>
+                        <button
+                          className="btn btn-danger btn-sm"
+                          onClick={() => handleDeleteDeck(deck.id)}
+                          title="Pakli törlése"
+                        >
+                          <Trash2 size={15} />
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="progress-track">
+                      <div className="progress-fill" style={{ width: `${masteryPct}%` }} />
+                    </div>
+
+                    <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                      <span className="pill pill-green">{total - unmarked - uncertain} biztos</span>
+                      {uncertain > 0 && <span className="pill pill-yellow">{uncertain} bizonytalan (sárga)</span>}
+                      {unmarked > 0 && <span className="pill pill-red">{unmarked} jelöletlen</span>}
+                      {wrong > 0 && <span className="pill pill-red">{wrong} hibázott</span>}
+                    </div>
+
+                    <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+                      <select
+                        value={currentFilter}
+                        onChange={(e) =>
+                          setFilterByDeck((prev) => ({
+                            ...prev,
+                            [deck.id]: e.target.value as QuestionFilter,
+                          }))
+                        }
+                        style={{
+                          padding: '9px 12px',
+                          borderRadius: 10,
+                          border: '1px solid var(--border)',
+                          background: 'var(--surface)',
+                          fontSize: '0.9rem',
+                          fontWeight: 600,
+                          flex: '1 1 180px',
+                        }}
+                      >
+                        <option value="all">Összes kérdés ({total})</option>
+                        <option value="wrong">Csak a hibázottak ({wrong})</option>
+                        <option value="unanswered">Még nem látott ({total - answered})</option>
+                        <option value="uncertain">Sárga / bizonytalan ({uncertain})</option>
+                        <option value="unmarked">Jelöletlen válaszúak ({unmarked})</option>
+                      </select>
+
+                      <button
+                        className="btn btn-primary"
+                        disabled={filteredCount === 0}
+                        onClick={() => startQuiz(deck, 'practice')}
+                      >
+                        <Play size={16} />
+                        Gyakorlás ({filteredCount})
+                      </button>
+
+                      <button
+                        className="btn btn-secondary"
+                        disabled={filteredCount === 0}
+                        onClick={() => startQuiz(deck, 'exam')}
+                      >
+                        Vizsga
+                      </button>
+
+                      <button
+                        className="btn btn-secondary"
+                        onClick={() => {
+                          setActiveDeckId(deck.id);
+                          setView('edit');
+                        }}
+                      >
+                        <Edit3 size={16} />
+                        Szerkesztés
+                      </button>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+}

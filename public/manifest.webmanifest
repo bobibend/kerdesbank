@@ -1,0 +1,18 @@
+{
+  "name": "JogQuiz – Kérdésbank Tanuló",
+  "short_name": "JogQuiz",
+  "description": "Saját PDF és dokumentum kérdésbankok gyakorlása iPhone-on, iPad-en és gépen.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e293b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

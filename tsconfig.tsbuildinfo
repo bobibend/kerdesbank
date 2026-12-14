@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/deckeditor.tsx","./src/components/quizview.tsx","./src/lib/pdfparser.ts","./src/lib/storage.ts","./src/lib/textparser.ts"],"version":"5.9.3"}
