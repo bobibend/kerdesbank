@@ -42,7 +42,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 52. § d) (az adósnak nincs lefoglalható vagyontárgya)"
     },
     {
       "id": "pnp-1",
@@ -358,7 +359,7 @@
     },
     {
       "id": "pnp-9",
-      "prompt": "Melyik törvényességi felügyeleti intézkedésre vonatkozó állítás hamis? Budai Kormonyik Kft. végelszámolása rendben lezajlik és valamennyi hitelező kielégítésre kerül. A végelszámoló személye azonos a korábbi vezető tisztségviselő személyével. A végelszámolás lezárultával megjelenik egy korábbi hitelező, aki a társaság irodáját bérleti jogviszonyban biztosította, és aki elmulasztotta az arra nyitva álló határidőn belül bejelenti hitelezői követelését. A bérbeadóként megjelenő cég képviselője elismeri ugyan, hogy határidőt mulasztott, de elévülési időn belül arra hivatkozik, hogy a végelszámoló előtt követelése ismert volt, hiszen az időszakos számlákat mindig megkapta – azokat e-mail formájában vissza is igazolta – és vezető tisztségviselőként számtalanszor teljesített korábbi számlák alapján. Megállapítható-e egy perben a végelszámoló kártérítési felelőssége?",
+      "prompt": "Budai Kormonyik Kft. végelszámolása rendben lezajlik és valamennyi hitelező kielégítésre kerül. A végelszámoló személye azonos a korábbi vezető tisztségviselő személyével. A végelszámolás lezárultával megjelenik egy korábbi hitelező, aki a társaság irodáját bérleti jogviszonyban biztosította, és aki elmulasztotta az arra nyitva álló határidőn belül bejelenti hitelezői követelését. A bérbeadóként megjelenő cég képviselője elismeri ugyan, hogy határidőt mulasztott, de elévülési időn belül arra hivatkozik, hogy a végelszámoló előtt követelése ismert volt, hiszen az időszakos számlákat mindig megkapta – azokat e-mail formájában vissza is igazolta – és vezető tisztségviselőként számtalanszor teljesített korábbi számlák alapján. Megállapítható-e egy perben a végelszámoló kártérítési felelőssége?",
       "options": [
         {
           "id": "q9-opt-0",
@@ -5099,39 +5100,6 @@
       }
     },
     {
-      "id": "pnp-133",
-      "prompt": "Melyik törvényességi felügyeleti intézkedésre vonatkozó állítás hamis?",
-      "options": [
-        {
-          "id": "q133-opt-0",
-          "label": "a",
-          "text": "A cégbíróság hivatalból is törölhet jogszabálysértő adatot.",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "q133-opt-1",
-          "label": "b",
-          "text": "A cégbíróság akár első intézkedésként is megszűntnek nyilváníthatja a céget.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q133-opt-2",
-          "label": "c",
-          "text": "A cégbíróság több intézkedést együttesen is alkalmazhat és pénzbírságot akár többször",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 18,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      },
-      "note": "Ctv. 81. §"
-    },
-    {
       "id": "pnp-134",
       "prompt": "Mi a következménye annak, ha a bíróság a csődeljárás kezdő időpontját követően tudomást szerez arról, hogy az adós ellen egy másik törvényszék előtt korábban már csődeljárás indult, ami továbbra is folyamatban van?",
       "options": [
@@ -7196,15 +7164,15 @@
           "id": "q204-opt-2",
           "label": "c",
           "text": "végrehajtást kérő kérelme alapján",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q204-opt-3",
           "label": "d",
           "text": "az adósnak nincs lefoglalható vagyontárgya",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 205,
@@ -7212,7 +7180,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Vht. 52. § b) (végrehajtást kérő kérelme alapján)"
+      "note": "Vht. 52. § d) (az adósnak nincs lefoglalható vagyontárgya)"
     },
     {
       "id": "pnp-205",
