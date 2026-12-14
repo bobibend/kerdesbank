@@ -36,4 +36,4 @@ export interface Deck {
 }
 
 export type QuizMode = 'practice' | 'exam';
-export type QuestionFilter = 'all' | 'wrong' | 'unanswered' | 'uncertain' | 'unmarked';
+export type QuestionFilter = 'all' | 'wrong' | 'unanswered' | 'uncertain' | 'unmarked' | 'uncertain_or_unmarked';

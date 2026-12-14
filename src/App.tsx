@@ -35,6 +35,7 @@ export default function App() {
   // Active view state
   const [activeDeckId, setActiveDeckId] = useState<string | null>(null);
   const [view, setView] = useState<'home' | 'quiz' | 'edit'>('home');
+  const [editorFilter, setEditorFilter] = useState<'all' | 'unmarked' | 'uncertain'>('all');
 
   // Quiz configuration
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
@@ -160,6 +161,12 @@ export default function App() {
         return deck.questions.filter((q) => q.options.some((o) => o.certainty === 'uncertain'));
       case 'unmarked':
         return deck.questions.filter((q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect));
+      case 'uncertain_or_unmarked':
+        return deck.questions.filter(
+          (q) =>
+            q.options.some((o) => o.certainty === 'uncertain') ||
+            (q.options.length > 0 && !q.options.some((o) => o.isCorrect))
+        );
       default:
         return deck.questions;
     }
@@ -273,6 +280,7 @@ export default function App() {
       {view === 'edit' && activeDeck && (
         <DeckEditor
           deck={activeDeck}
+          initialFilter={editorFilter}
           onToggleOptionCorrect={handleToggleOptionCorrect}
           onBack={() => setView('home')}
         />
@@ -403,9 +411,37 @@ export default function App() {
 
                     <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                       <span className="pill pill-green">{total - unmarked - uncertain} biztos</span>
-                      {uncertain > 0 && <span className="pill pill-yellow">{uncertain} bizonytalan (sárga)</span>}
-                      {unmarked > 0 && <span className="pill pill-red">{unmarked} jelöletlen</span>}
-                      {wrong > 0 && <span className="pill pill-red">{wrong} hibázott</span>}
+                      {uncertain > 0 && (
+                        <button
+                          className="pill pill-yellow"
+                          onClick={() => startQuiz(deck, 'practice', getFilteredQuestions(deck, 'uncertain'))}
+                          title="Csak a bizonytalan (sárga) kérdések gyakorlása"
+                        >
+                          {uncertain} bizonytalan (sárga) →
+                        </button>
+                      )}
+                      {unmarked > 0 && (
+                        <button
+                          className="pill pill-red"
+                          onClick={() => {
+                            setActiveDeckId(deck.id);
+                            setEditorFilter('unmarked');
+                            setView('edit');
+                          }}
+                          title="Jelöletlen kérdések megnyitása szerkesztésre"
+                        >
+                          {unmarked} jelöletlen →
+                        </button>
+                      )}
+                      {wrong > 0 && (
+                        <button
+                          className="pill pill-red"
+                          onClick={() => startQuiz(deck, 'practice', getFilteredQuestions(deck, 'wrong'))}
+                          title="Csak a hibázott kérdések gyakorlása"
+                        >
+                          {wrong} hibázott →
+                        </button>
+                      )}
                     </div>
 
                     <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
@@ -432,6 +468,9 @@ export default function App() {
                         <option value="unanswered">Még nem látott ({total - answered})</option>
                         <option value="uncertain">Sárga / bizonytalan ({uncertain})</option>
                         <option value="unmarked">Jelöletlen válaszúak ({unmarked})</option>
+                        <option value="uncertain_or_unmarked">
+                          Bizonytalan + jelöletlen ({getFilteredQuestions(deck, 'uncertain_or_unmarked').length})
+                        </option>
                       </select>
 
                       <button
@@ -455,6 +494,7 @@ export default function App() {
                         className="btn btn-secondary"
                         onClick={() => {
                           setActiveDeckId(deck.id);
+                          setEditorFilter('all');
                           setView('edit');
                         }}
                       >

@@ -4,13 +4,14 @@ import type { Deck } from '../types';
 
 interface DeckEditorProps {
   deck: Deck;
+  initialFilter?: 'all' | 'unmarked' | 'uncertain';
   onToggleOptionCorrect: (questionId: string, optionId: string) => void;
   onBack: () => void;
 }
 
-export function DeckEditor({ deck, onToggleOptionCorrect, onBack }: DeckEditorProps) {
+export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect, onBack }: DeckEditorProps) {
   const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<'all' | 'unmarked' | 'uncertain'>('all');
+  const [filter, setFilter] = useState<'all' | 'unmarked' | 'uncertain'>(initialFilter);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
