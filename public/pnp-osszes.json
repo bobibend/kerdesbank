@@ -2304,7 +2304,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. / Cstv. (a Ctv. nem tartalmaz expressis verbis tilalmat; a két eljárás célja ellentétes)"
     },
     {
       "id": "pnp-59",
@@ -6844,15 +6845,15 @@
           "id": "q193-opt-2",
           "label": "c",
           "text": "A két eljárás teljesen ellentétes célzatú, ezért fogalmilag kizárt e két eljárás párhuzamosan történő lefolytatása",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "confirmed"
         },
         {
           "id": "q193-opt-3",
           "label": "d",
           "text": "A Cégtörvény végelszámolási eljárásra vonatkozó része expressis verbis kizárja a végelszámolás során a csődeljárás megindítását, erre hivatkozással a kérelmet a bíróság vissza fogja utasítani.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 182,
@@ -6860,7 +6861,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Ctv. 98. § / Cstv. (végelszámolás alatt csődeljárás nem indítható)"
+      "note": "Ctv. / Cstv. (a Ctv. nem tartalmaz expressis verbis tilalmat; a két eljárás célja ellentétes)"
     },
     {
       "id": "pnp-194",
@@ -7963,16 +7964,16 @@
         {
           "id": "q233-opt-2",
           "label": "c",
-          "text": "A két eljárás teljesen ellentétes célzatú, ezért fogalmilag kizárt e két eljárás párhuzamosan történő lefolytatása ?",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "text": "A két eljárás teljesen ellentétes célzatú, ezért fogalmilag kizárt e két eljárás párhuzamosan történő lefolytatása",
+          "isCorrect": true,
+          "certainty": "confirmed"
         },
         {
           "id": "q233-opt-3",
           "label": "d",
           "text": "A Cégtörvény végelszámolási eljárásra vonatkozó része expressis verbis kizárja a végelszámolás során a csődeljárás megindítását, erre hivatkozással a kérelmet a bíróság vissza fogja utasítani.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 209,
@@ -7980,7 +7981,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Ctv. 98. § / Cstv. (végelszámolás alatt csődeljárás nem indítható)"
+      "note": "Ctv. / Cstv. (a Ctv. nem tartalmaz expressis verbis tilalmat; a két eljárás célja ellentétes)"
     },
     {
       "id": "pnp-234",

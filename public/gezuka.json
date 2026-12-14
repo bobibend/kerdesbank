@@ -6113,12 +6113,12 @@
     {
       "id": "q-153-xfamq",
       "section": "IV. CÉGELJÁRÁSOK, TÖRVÉNYESSÉGI FELÜGYELET ÉS VÉGELSZÁMOLÁS",
-      "prompt": "Budai Komornyik Kft. végelszámolási eljárást indított, melyről 2021.",
+      "prompt": "Budai Komornyik Kft. végelszámolási eljárást indított, melyről 2021. január 21-én értesülhettünk a Cégközlönyből. A társaság végelszámolójának egy korábbi ügyvezetőt, Budai Eduárdot választotta. A végelszámolás során – ahogy érkeztek a hitelezői követelések – Budai úr január 31-én felhívta a társaság valamennyi tagját telefonon, hogy még ugyan nincs komoly probléma, de attól tart, hogy később akár fizetésképtelenségi veszély is fenyegethet. A végelszámolónak ezt követően támadt egy ötlete, mégpedig az, hogy egy csődeljárással biztosítaná, hogy ne legyen komolyabb baj. A végelszámoló február 21-re összehívott egy taggyűlést, melyen elhatározták a csődeljárás megindítását is. Az ügyvezető a következő napon benyújtotta a csődeljárás iránti kérelmet. Mit tesz a bíróság?",
       "options": [
         {
           "id": "opt-0-iey4t",
           "label": "a",
-          "text": "A végelszámolási eljárás alatt a legfőbb szerv nem ülésezhet, ezért a bíróság január 21-én értesülhettünk a Cégközlönyben. A társaság végelszámolójának egy korábbi ügyvezetőt, Budai Eduárdot választotta. A végelszámolás során ahogy érkeztek a hitelezői követelések- Budai úr január 31-én felhívta a társaság valamennyi tagját telefonon, hogy még ugyan nincs komoly probléma, de attól tart, hogy később akár fizetésképtelenségi veszély is fenyegethet. A végelszámolónak ezt követően támadt egy ötlete, mégpedig az, hogy egy csődeljárással biztosítaná, hogy ne legyen komolyabb baj. A végelszámoló február 21-re összehívott egy taggyűlést, melyen elhatározták a csődeljárás megindítását is. Az ügyvezető a következő napon benyújtotta a csődeljárás iránti kérelmet. Mit tesz a bíróság? a kérelmet erre hivatkozással vissza fogja utasítani.",
+          "text": "A végelszámolási eljárás alatt a legfőbb szerv nem ülésezhet, ezért a bíróság a kérelmet erre hivatkozással vissza fogja utasítani.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
@@ -6795,12 +6795,12 @@
     {
       "id": "q-170-4dz9j",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Budai Komornyik Kft. végelszámolási eljárást indított, melyről 2021.",
+      "prompt": "Budai Komornyik Kft. végelszámolási eljárást indított, melyről 2021. január 21-én értesülhettünk a Cégközlönyből. A társaság végelszámolójának egy korábbi ügyvezetőt, Budai Eduárdot választotta. A végelszámolás során – ahogy érkeztek a hitelezői követelések – Budai úr január 31-én felhívta a társaság valamennyi tagját telefonon, hogy még ugyan nincs komoly probléma, de attól tart, hogy később akár fizetésképtelenségi veszély is fenyegethet. A végelszámolónak ezt követően támadt egy ötlete, mégpedig az, hogy egy csődeljárással biztosítaná, hogy ne legyen komolyabb baj. A végelszámoló február 21-re összehívott egy taggyűlést, melyen elhatározták a csődeljárás megindítását is. Az ügyvezető a következő napon benyújtotta a csődeljárás iránti kérelmet. Mit tesz a bíróság?",
       "options": [
         {
           "id": "opt-0-6czkk",
           "label": "a",
-          "text": "A végelszámolási eljárás alatt a legfőbb szerv nem ülésezhet, ezért a bíróság január 21-én értesülhettünk a Cégközlönyben. Atársaság végelszámolójának egy korábbi ügyvezetőt, Budai Eduárdot választotta. A végelszámolás során ahogy érkeztek a hitelezői követelések- Budai úr január 31-én felhívta a társaság valamennyi tagját telefonon, hogy még ugyan nincs komoly probléma, de attól tart, hogy később akár fizetésképtelenségi veszély is fenyegethet. A végelszámolónak ezt követően támadt egy ötlete, mégpedig az, hogy egy csődeljárással biztosítaná, hogy ne legyen komolyabb baj. A végelszámoló február 21-re összehívott egy taggyűlést, melyen elhatározták a csődeljárás megindítását is. Az ügyvezető a következő napon benyújtotta a csődeljárás iránti kérelmet. Mit tesz a bíróság? a kérelxmet erre hivatkozással vissza fogja utasítani.",
+          "text": "A végelszámolási eljárás alatt a legfőbb szerv nem ülésezhet, ezért a bíróság a kérelmet erre hivatkozással vissza fogja utasítani.",
           "isCorrect": false,
           "certainty": "unmarked"
         },
