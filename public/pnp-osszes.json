@@ -1884,7 +1884,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 20. § (1) a) (csak belföldi ingatlan esetén kötelező leltározni; a hitelező mint öröklésben érdekelt kérelmére is kötelező)"
     },
     {
       "id": "pnp-48",
@@ -5119,15 +5120,15 @@
           "id": "q137-opt-2",
           "label": "c",
           "text": "…a hagyatékban egy bécsi lakás szerepel.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "confirmed"
         },
         {
           "id": "q137-opt-3",
           "label": "d",
           "text": "…az egyik hagyatéki hitelező a leltározást kéri.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 23,
@@ -5135,7 +5136,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Hetv. 20. §"
+      "note": "Hetv. 20. § (1) a) (csak belföldi ingatlan esetén kötelező leltározni; a hitelező mint öröklésben érdekelt kérelmére is kötelező)"
     },
     {
       "id": "pnp-139",
@@ -5225,7 +5226,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 20. § (1) a) (csak belföldi ingatlan esetén kötelező leltározni; a hitelező mint öröklésben érdekelt kérelmére is kötelező)"
     },
     {
       "id": "pnp-143",
