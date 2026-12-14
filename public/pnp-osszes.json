@@ -502,15 +502,16 @@
           "id": "q12-opt-3",
           "label": "d",
           "text": "A határidő lejártát követő 61. napon a végelszámolás befejezésének tényét bejegyzi és az egyszerűsített végelszámolás befejezését végzéssel megállapítja.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 1,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 114. § (4)"
     },
     {
       "id": "pnp-13",
@@ -1002,8 +1003,8 @@
           "id": "q25-opt-2",
           "label": "c",
           "text": "a bíróság elutasítja a kérelmet",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q25-opt-3",
@@ -1017,7 +1018,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 25. §"
     },
     {
       "id": "pnp-26",
@@ -1626,8 +1628,8 @@
           "id": "q41-opt-2",
           "label": "c",
           "text": "A törvényszék elsőfokú hatáskörébe tartozó eljárásokban a fellebbezést benyújtó fél számára.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q41-opt-3",
@@ -1641,7 +1643,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Bpnp."
     },
     {
       "id": "pnp-42",
@@ -2522,16 +2525,17 @@
         {
           "id": "q64-opt-3",
           "label": "d",
-          "text": "csak meghatalmazás és a követelést alátámasztó szerződés A közjegyzői okiratról készített hiteles másolat közokirat.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "text": "csak meghatalmazás és a követelést alátámasztó szerződés",
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 5,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Fmhtv. 20. § (2)"
     },
     {
       "id": "pnp-65",
@@ -2899,29 +2903,30 @@
           "id": "q74-opt-1",
           "label": "b",
           "text": "A kapcsolattartásra vonatkozó határozatban foglaltak kérelmező tudomására jutásáról számított 30 napon belül...",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q74-opt-2",
           "label": "c",
           "text": "A kapcsolattartásra vonatkozó határozatban foglaltak megszegésétől számított 15 napon belül lehet előterjeszteni....",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q74-opt-3",
           "label": "d",
           "text": "A kapcsolattartásra vonatkozó határozatban foglaltak megszegésétől vagy annak a kérelmező tudomásra jutásá.... belül lehet előterjeszteni.",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 5,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Bpnp. 22/A. §"
     },
     {
       "id": "pnp-75",
@@ -4491,8 +4496,8 @@
           "id": "q116-opt-0",
           "label": "a",
           "text": "Az eIDAS rendelet alapján három fő típusát ismerjük az elektronikus aláírásoknak.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q116-opt-1",
@@ -5098,8 +5103,8 @@
           "id": "q133-opt-0",
           "label": "a",
           "text": "A cégbíróság hivatalból is törölhet jogszabálysértő adatot.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q133-opt-1",
@@ -5112,15 +5117,16 @@
           "id": "q133-opt-2",
           "label": "c",
           "text": "A cégbíróság több intézkedést együttesen is alkalmazhat és pénzbírságot akár többször",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 18,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 81. §"
     },
     {
       "id": "pnp-134",
@@ -5137,8 +5143,8 @@
           "id": "q134-opt-1",
           "label": "b",
           "text": "a bíróság felfüggeszti az eljárást a másik csődeljárás jogerős",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 19,
@@ -5155,8 +5161,8 @@
           "id": "q135-opt-0",
           "label": "a",
           "text": "Az ügyvezetőt 100 ezer forinttól 10 millió forintig terjedő pénzbírsággal sújtja.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q135-opt-1",
@@ -5170,7 +5176,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 81. §"
     },
     {
       "id": "pnp-136",
@@ -5180,15 +5187,15 @@
           "id": "q136-opt-0",
           "label": "a",
           "text": "a bíróság visszautasítja a kérelmet",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q136-opt-1",
           "label": "b",
           "text": "a bíróság elutasítja a kérelmet",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q136-opt-2",
@@ -5201,15 +5208,16 @@
           "id": "q136-opt-3",
           "label": "d",
           "text": "a felszámolási eljárás a csődeljárás jogerős befejezéséig szünetel",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 22,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 25. §"
     },
     {
       "id": "pnp-137",
@@ -5219,22 +5227,22 @@
           "id": "q137-opt-0",
           "label": "a",
           "text": "…az örökhagyó a végrendeletével alapítványt kívánt létesíteni.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q137-opt-1",
           "label": "b",
           "text": "…örökösként egy kiskorú személy merül fel, akinek az öröklési érdeke veszélyeztetve van.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q137-opt-2",
           "label": "c",
           "text": "…a hagyatékban egy bécsi lakás szerepel.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q137-opt-3",
@@ -5248,7 +5256,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 20. §"
     },
     {
       "id": "pnp-138",
@@ -5265,29 +5274,30 @@
           "id": "q138-opt-1",
           "label": "b",
           "text": "Nincs helye az eljárás félbeszakadásának.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q138-opt-2",
           "label": "c",
           "text": "Nincs helye az eljárás felfüggesztésének.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q138-opt-3",
           "label": "d",
           "text": "Nincs helye az eljárás megszüntetésének.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 23,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 10. §"
     },
     {
       "id": "pnp-139",
@@ -5297,15 +5307,15 @@
           "id": "q139-opt-0",
           "label": "a",
           "text": "Nem minősül élők közötti jogügyletnek.",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q139-opt-1",
           "label": "b",
           "text": "A közjegyző – ha az egyezség a jogszabályoknak megfelel – végzésével jóváhagyja.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q139-opt-2",
@@ -5318,40 +5328,27 @@
           "id": "q139-opt-3",
           "label": "d",
           "text": "A hagyatéki vagyontárgyak megszerzésének a jogcíme osztályos egyezség esetén is öröklés.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 23,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 94. §"
     },
     {
       "id": "pnp-140",
       "prompt": "Milyen végrehajtás alapjául szolgáló okiratok alapján rendelhet el végrehajtást a közjegyző végrehajtási lappal? - a közjegyző által hozott, marasztalást tartalmazó határozat - a közjegyző által jóváhagyott – a bírósági egyezséggel azonos hatályú – egyezség - a közjegyzőnek a közjegyzői nemperes eljárás lefolytatásáért felszámított díjról és költségről kiállított költségjegyzéke - európai fizetési meghagyás, ha azt a magyar közjegyző bocsátotta ki Válaszoljon az alábbi, a végrehajtás megszüntetése, korlátozása iránti perekre vonatkozó kérdésekre!",
-      "options": [
-        {
-          "id": "q140-opt-0",
-          "label": "a",
-          "text": "Ki lehet a perben alperes? a végrehajtást kérő",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q140-opt-1",
-          "label": "b",
-          "text": "Milyen esetekben kérhető a végrehajtási záradékkal ellátott okirattal elrendelt végrehajtás",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        }
-      ],
+      "options": [],
       "pageNumber": 30,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "answerText": "a) Ki lehet a perben alperes? a végrehajtást kérő\nb) Milyen esetekben kérhető a végrehajtási záradékkal ellátott okirattal elrendelt végrehajtás"
     },
     {
       "id": "pnp-141",
@@ -5595,8 +5592,8 @@
           "id": "q147-opt-0",
           "label": "a",
           "text": "Az eIDAS rendelet alapján három fő típusát ismerjük az elektronikus aláírásoknak.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q147-opt-1",
@@ -5627,22 +5624,22 @@
           "id": "q148-opt-1",
           "label": "b",
           "text": "A cég vezető tisztségviselője nem hívja össze a cég éves legfőbb szervi ülését.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q148-opt-2",
           "label": "c",
           "text": "A cégnek nincsen vezető tisztségviselője.végelszámol",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q148-opt-3",
           "label": "d",
           "text": "A székhelyre vonatkozóan megkötött határozott idejű bérleti szerződés másfél éve lejárt",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 73,
@@ -5659,15 +5656,15 @@
           "id": "q149-opt-0",
           "label": "a",
           "text": "Kft. alapítása során a természetes személyek távazonosítása.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q149-opt-1",
           "label": "b",
           "text": "Ügyvédi ellenjegyzés személyes jelenlét nélkül.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q149-opt-2",
@@ -5680,8 +5677,8 @@
           "id": "q149-opt-3",
           "label": "d",
           "text": "Fokozott biztonságú aláírás használata Cégtörvény szerinti eljárásokban.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 74,
@@ -5698,8 +5695,8 @@
           "id": "q150-opt-0",
           "label": "a",
           "text": "A cégbíróság hivatalból is törölhet jogszabálysértő adatot.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q150-opt-1",
@@ -5712,15 +5709,16 @@
           "id": "q150-opt-2",
           "label": "c",
           "text": "A cégbíróság több intézkedést együttesen is alkalmazhat és pénzbírságot akár többször",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 75,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 81. §"
     },
     {
       "id": "pnp-151",
@@ -5737,8 +5735,8 @@
           "id": "q151-opt-1",
           "label": "b",
           "text": "a bíróság felfüggeszti az eljárást a másik csődeljárás jogerős",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 76,
@@ -5755,8 +5753,8 @@
           "id": "q152-opt-0",
           "label": "a",
           "text": "Az ügyvezetőt 100 ezer forinttól 10 millió forintig terjedő pénzbírsággal sújtja.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q152-opt-1",
@@ -5770,7 +5768,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 81. §"
     },
     {
       "id": "pnp-153",
@@ -5780,15 +5779,15 @@
           "id": "q153-opt-0",
           "label": "a",
           "text": "a bíróság visszautasítja a kérelmet",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q153-opt-1",
           "label": "b",
           "text": "a bíróság elutasítja a kérelmet",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q153-opt-2",
@@ -5801,15 +5800,16 @@
           "id": "q153-opt-3",
           "label": "d",
           "text": "a felszámolási eljárás a csődeljárás jogerős befejezéséig szünetel",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 79,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 25. §"
     },
     {
       "id": "pnp-154",
@@ -5826,15 +5826,16 @@
           "id": "q154-opt-1",
           "label": "b",
           "text": "az, hogy a vagyonfelügyelő elismert vagy nem vitatott követelésként vegye",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 79,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 18. §"
     },
     {
       "id": "pnp-155",
@@ -5851,29 +5852,30 @@
           "id": "q155-opt-1",
           "label": "b",
           "text": "A végzés hatályát veszti.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q155-opt-2",
           "label": "c",
           "text": "A közjegyző a hagyatéki eljárást megismétli.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q155-opt-3",
           "label": "d",
           "text": "A megszűnéstől számított 30 napon belül a jogosult újabb keresetet indíthat, így addig",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 80,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 89. §"
     },
     {
       "id": "pnp-156",
@@ -5883,22 +5885,22 @@
           "id": "q156-opt-0",
           "label": "a",
           "text": "…az örökhagyó a végrendeletével alapítványt kívánt létesíteni.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q156-opt-1",
           "label": "b",
           "text": "…örökösként egy kiskorú személy merül fel, akinek az öröklési érdeke veszélyeztetve van.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q156-opt-2",
           "label": "c",
           "text": "…a hagyatékban egy bécsi lakás szerepel.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q156-opt-3",
@@ -5912,7 +5914,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Hetv. 20. §"
     },
     {
       "id": "pnp-157",
@@ -6677,15 +6680,15 @@
           "id": "q176-opt-0",
           "label": "a",
           "text": "Bármilyen melléklet csatolható.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q176-opt-1",
           "label": "b",
           "text": "Csak meghatalmazás.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q176-opt-2",
@@ -6698,15 +6701,16 @@
           "id": "q176-opt-3",
           "label": "d",
           "text": "Csak meghatalmazás és a követelést alátámasztó szerződés.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 113,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Fmhtv. 20. § (2)"
     },
     {
       "id": "pnp-177",
@@ -6716,8 +6720,8 @@
           "id": "q177-opt-0",
           "label": "a",
           "text": "Nem, hiszen a hitelezői követelések bejelentésére kizárólag 40 nap áll rendelkezésre.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q177-opt-1",
@@ -6731,7 +6735,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 106. §"
     },
     {
       "id": "pnp-178",
@@ -6748,29 +6753,30 @@
           "id": "q178-opt-1",
           "label": "b",
           "text": "Az állami adóhatóságnak.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q178-opt-2",
           "label": "c",
           "text": "A taggyűlésnek.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q178-opt-3",
           "label": "d",
           "text": "A cégbíróságnak.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 119,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 114. §"
     },
     {
       "id": "pnp-179",
@@ -6780,15 +6786,15 @@
           "id": "q179-opt-0",
           "label": "a",
           "text": "A bírósággal szemben.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q179-opt-1",
           "label": "b",
           "text": "A hitelezői választmánnyal szemben.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q179-opt-2",
@@ -6801,15 +6807,16 @@
           "id": "q179-opt-3",
           "label": "d",
           "text": "A felügyelőbizottsággal szemben.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 120,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 16. §"
     },
     {
       "id": "pnp-180",
@@ -6819,22 +6826,22 @@
           "id": "q180-opt-0",
           "label": "a",
           "text": "Az egyszerűsített cégeljárásban.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q180-opt-1",
           "label": "b",
           "text": "A fizetési meghagyásos eljárásban.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q180-opt-2",
           "label": "c",
           "text": "Mindhárom eljárásban",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q180-opt-3",
@@ -6848,7 +6855,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 9. § (4) a)"
     },
     {
       "id": "pnp-181",
@@ -6865,29 +6873,30 @@
           "id": "q181-opt-1",
           "label": "b",
           "text": "felszámolás költségei",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q181-opt-2",
           "label": "c",
           "text": "adótartozás",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q181-opt-3",
           "label": "d",
           "text": "kölcsön követelés",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 121,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 57. § (1)"
     },
     {
       "id": "pnp-182",
@@ -7186,38 +7195,6 @@
           "text": "pénzbírság",
           "isCorrect": false,
           "certainty": "unmarked"
-        }
-      ],
-      "pageNumber": 134,
-      "stats": {
-        "attempts": 0,
-        "correct": 0
-      }
-    },
-    {
-      "id": "pnp-190",
-      "prompt": "Miről nem állíthat ki a közjegyző ténytanúsítványt? arról, hogy a közjegyzői irodában megjelent személy életben van A cégbíróság törvényességi felügyeleti eljárásban észleli.. jogi képviselő 50ezer-900ezer forint pénzbírság Mi nem igaz az osztályos egyezségre? A közjegyző-ha az egyezség a jogszabályoknak megfelel- végzéssel jóváhagyja Mi történik, ha a perindítást megelőzően elrendelt ideiglenes intézkedés esetén a kérelmező...keresetlevelét... ideiglenes intézkedés hatályát veszti Melyik előtársasággal kapcsolatos állítás hamis?",
-      "options": [
-        {
-          "id": "q190-opt-0",
-          "label": "a",
-          "text": "Az előtársaság jogi helyzete a természetes személy méhmagzati státuszához hasonlatos.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q190-opt-1",
-          "label": "b",
-          "text": "Az előtársasági létszakaszban hatósági engedélyhez kötött tevékenység is folytatható.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
-          "id": "q190-opt-2",
-          "label": "c",
-          "text": "A vezető tisztségviselő a bejegyzési kérelem benyújtását követően már aláírhat a társaság tulajdonába",
-          "isCorrect": true,
-          "certainty": "confirmed"
         }
       ],
       "pageNumber": 134,
@@ -9685,8 +9662,8 @@
           "id": "q254-opt-0",
           "label": "a",
           "text": "Az ügyvezetőt 100 ezer forinttól 10 millió forintig terjedő pénzbírsággal sújtja.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q254-opt-1",
@@ -9700,7 +9677,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 81. §"
     },
     {
       "id": "pnp-255",
@@ -10051,15 +10029,15 @@
           "id": "q286-opt-0",
           "label": "a",
           "text": "Bármilyen melléklet csatolható.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q286-opt-1",
           "label": "b",
           "text": "Csak meghatalmazás.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q286-opt-2",
@@ -10072,15 +10050,16 @@
           "id": "q286-opt-3",
           "label": "d",
           "text": "Csak meghatalmazás és a követelést alátámasztó szerződés.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 343,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Fmhtv. 20. § (2)"
     },
     {
       "id": "pnp-287",
@@ -10090,8 +10069,8 @@
           "id": "q287-opt-0",
           "label": "a",
           "text": "Nem, hiszen a hitelezői követelések bejelentésére kizárólag 40 nap áll rendelkezésre.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q287-opt-1",
@@ -10105,7 +10084,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 106. §"
     },
     {
       "id": "pnp-288",

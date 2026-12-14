@@ -2561,34 +2561,6 @@
           "certainty": "unmarked"
         },
         {
-          "id": "opt-1-vvl0f",
-          "label": "b",
-          "text": "ha a követelés polgári bíróság olyan elsőfokú határozatán alapul, amelyben későbbi kielégítése veszélyben van, mi a szükséges és elégséges feltétel 1 132/F. § * (1) Az árverést lefolytató végrehajtó kérelemre aktiválja az elektronikus árverési rendszer árverezőként történő árverezők nyilvántartásában szereplő személy vagy szervezet",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-2-tenqh",
-          "label": "a",
-          "text": "a becsérték 10%-ának megfelelő árverési előleget a végrehajtónál letétbe helyezte, vagy átutalta és azt a végrehajtói letéti számlán jóváírtá",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-3-jwy3b",
-          "label": "b",
-          "text": "az árverésből nincs kizárva; és",
-          "isCorrect": false,
-          "certainty": "unmarked"
-        },
-        {
-          "id": "opt-4-jgniq",
-          "label": "c",
-          "text": "–előárverezési jog gyakorlására is lehetőséget adó felhasználói jogosultság igénylése esetén a marasztalt fél fellebbezéssel élt ( itt nem teljesen látszik a mondat) használatához szükséges felhasználói nevet és jelszót, ha az k; –igazolta azt, hogy az árverésen e törvény szerint előárverezésre jogosult.",
-          "isCorrect": true,
-          "certainty": "confirmed"
-        },
-        {
           "id": "opt-5-pgx58",
           "label": "c",
           "text": "ha belföldi bíróságnál vagyonjogi keresetet indítottak, egyúttal a követelés létrejöttét közokirattal igazolták",
@@ -4381,8 +4353,8 @@
           "id": "opt-0-yup4b",
           "label": "a",
           "text": "Akülföldi vállalkozás kereskedelmi képviselete nem minősül cégnek, mert nem folytat üzletszerű gazdasági tevékenységet.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-bxety",
@@ -4395,8 +4367,8 @@
           "id": "opt-2-0kj25",
           "label": "c",
           "text": "A Cégtörvény szerint a cégre vonatkozó fogalmi definíció szerint az üzletszerű gazdasági tevékenység is fogalmi elemnek minősül. Azonban ez alól törvény kivételt tehet, így például a külföldi vállalkozás kereskedelmi képviselete ugyan cégnek minősül, de nem folytat üzletszerű gazdasági tevékenységet",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-fovh5",
@@ -4410,7 +4382,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 2. § (1)"
     },
     {
       "id": "q-110-iozup",
@@ -4501,36 +4474,37 @@
           "id": "opt-0-cmkli",
           "label": "a",
           "text": "A külföldi vállalkozás kereskedelmi képviselete nem minősül cégnek, mert nem folytat üzletszerű gazdasági tevékenységet.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         },
         {
           "id": "opt-1-e260s",
           "label": "b",
           "text": "A Cégtörvény szerint a cégre vonatkozó fogalmi definíció szerint az üzletszerű gazdasági tevékenység is fogalmi elemnek minősül. Ennek megfelelően a képviselet cégnek minősül és üzletszerű gazdasági tevékenységet folytat.",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-4ktmq",
           "label": "c",
           "text": "A Cégtörvény szerint a cégre vonatkozó fogalmi definíció szerint az üzletszerű gazdasági tevékenység is fogalmi elemnek minősül. Azonban ez alól törvény kivételt tehet, így például a külföldi vállalkozás kereskedelmi képviselete Magyarországon nem kerül bejegyzésre, ezért nem is minősül cégnek.",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-3-ck2dm",
           "label": "d",
           "text": "A külföldi vállalkozás kereskedelmi képviselete Magyarországon nem kerül bejegyzésre, ezért nem is minösül cégnek.",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 24,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Ctv. 2. § (1)"
     },
     {
       "id": "q-113-19dwm",
@@ -6232,8 +6206,8 @@
           "id": "opt-1-9p04h",
           "label": "b",
           "text": "A végelszámolási eljárást minden esetben változásbejegyzési kérelemmel kell bejelenteni a cégbíróságnak.",
-          "isCorrect": true,
-          "certainty": "uncertain"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-2-gespd",
@@ -7061,7 +7035,7 @@
     {
       "id": "q-176-49crl",
       "section": "V.FIZETÉSKÉPTELENSGI ELJÁRÁSOK",
-      "prompt": "Az alábbiak közül melyik az a vagyonelem, amelyet a Csődtv. nem vesz ki a csőd- ,illetve felszámolási vagyon köréből? 84. Az alábbi állítások közül melyik az, amelyik csak a csődeljárásra igaz, a felszámolási eljárásra nem?",
+      "prompt": "Az alábbiak közül melyik az a vagyonelem, amelyet a Csődtv. nem vesz ki a csőd-, illetve felszámolási vagyon köréből?",
       "options": [
         {
           "id": "opt-0-nijrz",
@@ -7088,8 +7062,8 @@
           "id": "opt-3-usy9g",
           "label": "d",
           "text": "az adós munkavállalóinak a munkabéréből a csődeljárás elrendelése után levont, de még ki nem fizetett személyi jövedelemadó u.e. f pont az eljárás lefolytatásának akkor van helye, ha az adós fizetésképtelen az eljárás kérelemre indul ez az eljárás a törvényszék hatáskörébe tartozik az eljárásban nincs helye félbeszakadásnak",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         }
       ],
       "pageNumber": 41,
