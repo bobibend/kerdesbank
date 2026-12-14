@@ -2002,7 +2002,8 @@
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Cstv. 6. § (a követelések összege, nem a hitelezők darabszáma dönt)"
     },
     {
       "id": "pnp-53",
@@ -8231,15 +8232,15 @@
           "id": "q250-opt-0",
           "label": "a",
           "text": "A hitelezői választmány kizárólag a csődeljárásban és a felszámolási eljárásban jogosult a választmányhoz csatlakozó hitelezők bíróság előtti képviseletére.",
-          "isCorrect": true,
-          "certainty": "law"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "q250-opt-1",
           "label": "b",
           "text": "Ha ugyanannál az adósnál több hitelezői választmány alakul, azt kell hitelezői választmánynak tekinteni, amelyikhez több hitelező csatlakozott.",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "confirmed"
         },
         {
           "id": "q250-opt-2",
@@ -8261,7 +8262,7 @@
         "attempts": 0,
         "correct": 0
       },
-      "note": "Cstv. 6. § (a választmány a bíróság előtti peres/nemperes képviseletre önmagában nem jogosult, csak a hitelezői érdekek képviseletére)"
+      "note": "Cstv. 6. § (a követelések összege, nem a hitelezők darabszáma dönt)"
     },
     {
       "id": "pnp-253",
