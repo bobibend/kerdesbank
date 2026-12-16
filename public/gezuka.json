@@ -3,7 +3,7 @@
   "title": "PNP Kérdésbank 2025 (Gézuka)",
   "sourceFileName": "kérdésbank-gezuka.pdf",
   "createdAt": 1797263068336,
-  "updatedAt": 1797263068336,
+  "updatedAt": 1797432890562,
   "questions": [
     {
       "id": "q-0-3xley",
@@ -1260,8 +1260,8 @@
           "id": "opt-0-0g549",
           "label": "a",
           "text": "Minden szakban van helye",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-n58of",
@@ -1281,15 +1281,16 @@
           "id": "opt-3-fcm1n",
           "label": "d",
           "text": "Perindítási szak",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 6,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Pp. 334. §: folyamatban lévő perben előzetes bizonyításnak a keresetlevél perfelvételre alkalmasságától kezdődően van helye, így a perindítási szakban nincs helye."
     },
     {
       "id": "q-32-ua8hy",
@@ -3029,8 +3030,8 @@
           "id": "opt-0-yjfcw",
           "label": "a",
           "text": "a követeléseket egymáshoz viszonyított arányuk szerint elégítik ki.",
-          "isCorrect": true,
-          "certainty": "confirmed"
+          "isCorrect": false,
+          "certainty": "unmarked"
         },
         {
           "id": "opt-1-kg7x2",
@@ -3050,15 +3051,16 @@
           "id": "opt-3-0fhbo",
           "label": "d",
           "text": "a munkáltatóhoz előbb érkezett letiltást előbb elégítik ki",
-          "isCorrect": false,
-          "certainty": "unmarked"
+          "isCorrect": true,
+          "certainty": "law"
         }
       ],
       "pageNumber": 14,
       "stats": {
         "attempts": 0,
         "correct": 0
-      }
+      },
+      "note": "Vht. 64. § (2): munkabérből történő letiltás esetén az azonos pont alá tartozó, versengő követeléseket főszabály szerint a munkáltatóhoz való érkezés sorrendjében kell kielégíteni."
     },
     {
       "id": "q-76-cliqu",

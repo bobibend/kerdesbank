@@ -57,7 +57,7 @@ export default function App() {
 
     try {
       let loaded = await loadAllDecks();
-      let serverVersions: Record<string, number> = { gezuka: 4, pnpOsszes: 8 };
+      let serverVersions: Record<string, number> = { gezuka: 9, pnpOsszes: 14, ujPnp2025: 1, vizsga2025: 1 };
       try {
         const vRes = await fetch(`./version.json?t=${now}`, { cache: 'no-store' });
         if (vRes.ok) {
@@ -69,16 +69,28 @@ export default function App() {
 
       const builtInDecks = [
         {
+          id: 'vizsga-2025-12-19',
+          file: './vizsga-2025.json',
+          verKey: 'jogquiz-ver-vizsga-2025',
+          serverVer: serverVersions.vizsga2025 ?? 1,
+        },
+        {
+          id: 'uj-pnp-2025',
+          file: './uj-pnp-2025.json',
+          verKey: 'jogquiz-ver-uj-pnp-2025',
+          serverVer: serverVersions.ujPnp2025 ?? 1,
+        },
+        {
           id: 'gezuka-2025',
           file: './gezuka.json',
           verKey: 'jogquiz-ver-gezuka',
-          serverVer: serverVersions.gezuka ?? 4,
+          serverVer: serverVersions.gezuka ?? 9,
         },
         {
           id: 'pnp-osszes-2025',
           file: './pnp-osszes.json',
           verKey: 'jogquiz-ver-pnp-osszes',
-          serverVer: serverVersions.pnpOsszes ?? 8,
+          serverVer: serverVersions.pnpOsszes ?? 14,
         },
       ];
 

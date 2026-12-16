@@ -1,0 +1,2017 @@
+{
+  "id": "vizsga-2025-12-19",
+  "title": "Polgári nemperes vizsga (2025.12.19.)",
+  "sourceFileName": "Polgari_nemperes_vizsga_2025-12-19.pdf",
+  "createdAt": 1797432890562,
+  "updatedAt": 1797432890562,
+  "questions": [
+    {
+      "id": "v25-1",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "1. Melyik állítás igaz!",
+      "options": [
+        {
+          "id": "v25-1-a",
+          "label": "a",
+          "text": "A polgári nemperes eljárások a közigazgatási eljárás részei.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-1-b",
+          "label": "b",
+          "text": "A polgári nemperes eljárás meghatározott cselekmények által létrehozott eljárási jogviszonyok összessége.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-1-c",
+          "label": "c",
+          "text": "A polgári nemperes eljárás vagyoni vagy gazdasági jellegű eljárás lehet csak.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-1-d",
+          "label": "d",
+          "text": "A polgári nemperes eljárások jellemzően kontradiktórius eljárások.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Polgári eljárásjogi alapfogalom: a polgári nemperes eljárás meghatározott cselekmények által létrehozott eljárási jogviszonyok összessége (nem közigazgatási eljárás, nem kizárólag vagyoni jellegű, és nem jellemzően kontradiktórius).",
+      "pageNumber": 1,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-2",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "2. Melyik állítás a hamis?",
+      "options": [
+        {
+          "id": "v25-2-a",
+          "label": "a",
+          "text": "A bírósági nemperes eljárásban személyi keresethalmazat lehetséges.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-2-b",
+          "label": "b",
+          "text": "A bírósági nemperes eljárásban kizárt a beavatkozás.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-2-c",
+          "label": "c",
+          "text": "A bírósági nemperes eljárás felei a kérelmező és a kérelmezett.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-2-d",
+          "label": "d",
+          "text": "A bírósági nemperes eljárások illetékmentesek.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Itv. / Bpnp.: a bírósági nemperes eljárások főszabály szerint nem illetékmentesek; személyi keresethalmazat lehetséges, a beavatkozás kizárt (Bpnp. 1. § (4) c)), a felek a kérelmező és a kérelmezett.",
+      "pageNumber": 1,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-3",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "3. Melyik állítás hamis!",
+      "options": [
+        {
+          "id": "v25-3-a",
+          "label": "a",
+          "text": "A halál tényének megállapítása egy jogi deklaráció, amely a meghalt személy közokirattal nem igazolható halálának tényét regisztrálja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-3-b",
+          "label": "b",
+          "text": "A halál tényének megállapítása esetén a halál bekövetkezése kétségtelen és annak helye, valamint ideje is bizonyítható kell, hogy legyen.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-3-c",
+          "label": "c",
+          "text": "A holtnak nyilvánítás esetén a halál ténye bizonytalan és egy megdönthető vélelem kimondására irányul ezen nemperes eljárás.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-3-d",
+          "label": "d",
+          "text": "Az eltűnt személy holtnak nyilvánítása öt év elteltével akkor is kimondható, ha ezalatt az öt év alatt az eltűnt személy életben létére utaló adat merült fel, de az eltűnt személy holléte ennek ellenére nem állapítható meg.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ptk. 2:5. § (1): holtnak nyilvánításra akkor van lehetőség, ha az eltűnt személyről 5 éve nincs hír, hogy él; ha az 5 év alatt életben létére utaló adat merült fel, a 5 éves határidő nem teljesül.",
+      "pageNumber": 1,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-4",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "4. A perindítást megelőző ideiglenes intézkedés iránti kérelem melyik bíróságon terjeszthető elő?",
+      "options": [
+        {
+          "id": "v25-4-a",
+          "label": "a",
+          "text": "A kérelmezett lakóhelye szerinti bíróság előtt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-4-b",
+          "label": "b",
+          "text": "A kérelmező lakóhelye szerinti járásbíróság előtt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-4-c",
+          "label": "c",
+          "text": "A perre hatáskörrel és illetékességgel rendelkező bíróság előtt.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-4-d",
+          "label": "d",
+          "text": "A perre hatáskörrel és illetékességgel rendelkező járásbíróság előtt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Pp. 103. § (2) és 108. § (1): a perindítást megelőző ideiglenes intézkedés iránti kérelmet a perre hatáskörrel és illetékességgel rendelkező bíróság előtt kell előterjeszteni.",
+      "pageNumber": 1,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-5",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "5. Mi történik, ha az apaság vélelmének megdöntését megállapító végzés nem emelkedik jogerőre?",
+      "options": [
+        {
+          "id": "v25-5-a",
+          "label": "a",
+          "text": "Az eljárás során tett teljes hatályú apai elismerő nyilatkozat hatályát ez nem érinti.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-5-b",
+          "label": "b",
+          "text": "Az apaság vélelmének a megdöntése iránti igény csak peres eljárásban érvényesíthető újból.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-5-c",
+          "label": "c",
+          "text": "Az eljárás során tett teljes hatályú apai elismerő nyilatkozat érvénytelen lesz.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-5-d",
+          "label": "d",
+          "text": "Az eljárás során tett teljes hatályú apai elismerő nyilatkozat hatálytalan lesz.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Bpnp. 18. § (2): ha az apaság vélelmének megdöntését megállapító végzés nem emelkedik jogerőre, az eljárás során tett teljes hatályú apai elismerő nyilatkozat hatálytalan lesz.",
+      "pageNumber": 1,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-6",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "6. Mi a közjegyző feladata és jogállása?",
+      "options": [
+        {
+          "id": "v25-6-a",
+          "label": "a",
+          "text": "A közjegyző a felek megbízása alapján az igazságszolgáltatási szervezet részeként jogszolgáltató hatósági tevékenységet végez.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-6-b",
+          "label": "b",
+          "text": "A közjegyző a jogszabály által meghatározott hatáskörében a bírósági szervezet részeként jogszolgáltató hatósági tevékenységet végez, nemperes eljárásokat folytat le bírói megbízottként.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-6-c",
+          "label": "c",
+          "text": "A közjegyző a jogszabály által meghatározott hatáskörében az állam igazságszolgáltató tevékenysége részeként jogszolgáltató hatósági tevékenységet végez.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-6-d",
+          "label": "d",
+          "text": "A közjegyző a jogszabály által meghatározott hatáskörében peres és nemperes eljárásokban az állam igazságszolgáltató tevékenysége részeként jogszolgáltató hatósági tevékenységet végez.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Kjtv. 1. § (1): a közjegyző a jogszabály által meghatározott hatáskörében az állam igazságszolgáltató tevékenysége részeként jogszolgáltató hatósági tevékenységet végez (peres eljárást nem folytat).",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-7",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "7. Mikor nem szükséges a hagyatéki eljárás lefolytatása?",
+      "options": [
+        {
+          "id": "v25-7-a",
+          "label": "a",
+          "text": "Ha az összes örökös egyetért az öröklés rendjében.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-7-b",
+          "label": "b",
+          "text": "Ha az örökhagyónak nincsen hagyatéka vagy hagyatékának értéke a jogszabályban meghatározott minimális összeget sem éri el.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-7-c",
+          "label": "c",
+          "text": "Ha az örökhagyó végintézkedést hagyott hátra.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-7-d",
+          "label": "d",
+          "text": "Mindig kötelező a hagyatéki eljárás lefolytatása.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Hetv. 20. § és 29. §: nem szükséges a hagyatéki eljárás lefolytatása, ha az örökhagyónak nincs hagyatéka, vagy annak értéke a törvényben meghatározott minimális összeget sem éri el.",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-8",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "8. Budaörsi szokásos tartózkodási helyű francia állampolgár hagyatékába tartozó balatonfüredi ingatlanok öröklésének megállapítására kinek van joghatósága?",
+      "options": [
+        {
+          "id": "v25-8-a",
+          "label": "a",
+          "text": "Az eljárásban való joghatóságot a megelőzés dönti el.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-8-b",
+          "label": "b",
+          "text": "A magyarországi ingatlan tekintetében a balatonfüredi közjegyzőnek, a cannes-i ingatlan tekintetében a felkért francia közjegyzőnek.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-8-c",
+          "label": "c",
+          "text": "Az állampolgárság szerinti eljárásra jogosult hatóságnak.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-8-d",
+          "label": "d",
+          "text": "A halál hónapjában illetékes budaörsi közjegyzőnek.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "650/2012/EU rendelet 4. cikk (utolsó szokásos tartózkodási hely szerinti tagállam joghatósága) és Hetv. 15. § (1): a halál hónapjában illetékes budaörsi közjegyző jár el.",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-9",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "9. Mikor kerülhet sor a hagyatéki eljárás megismétlésére a közjegyző előtt?",
+      "options": [
+        {
+          "id": "v25-9-a",
+          "label": "a",
+          "text": "Mivel az öröklési igények nem évülnek el, határidő nélkül bármikor.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-9-b",
+          "label": "b",
+          "text": "A teljes hatályú hagyatékátadó végzés jogerőre emelkedésétől számított egy éven belül.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-9-c",
+          "label": "c",
+          "text": "A megismétlésre okot adó tények az örökös tudomására jutásától számított három hónapon belül.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-9-d",
+          "label": "d",
+          "text": "A közjegyző előtt nem kerülhet sor a hagyatéki eljárás megismétlésére.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Hetv. 114. § (1): a hagyatéki eljárás megismétlése a teljes hatályú hagyatékátadó végzés jogerőre emelkedésétől számított 1 éven belül kérhető.",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-10",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "10. A közjegyzői ügyleti és ténytanúsító okiratok közokirati bizonyító erővel bírnak. Ez az állítás igaz vagy hamis?",
+      "options": [
+        {
+          "id": "v25-10-a",
+          "label": "a",
+          "text": "igaz",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-10-b",
+          "label": "b",
+          "text": "hamis",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Kjtv. 111. § és Pp. 323. §: mind a közjegyzői ügyleti okiratok, mind a ténytanúsító okiratok közokirati bizonyító erővel bírnak.",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-11",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "11. A közjegyzői ügyleti okiratok pusztán elektronikus alapon is készülhetnek. Ez az állítás igaz vagy hamis?",
+      "options": [
+        {
+          "id": "v25-11-a",
+          "label": "a",
+          "text": "igaz",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-11-b",
+          "label": "b",
+          "text": "hamis",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Kjtv. 111. § (3): a közjegyzői okirat, hiteles kiadmánya és hiteles másolata – ha törvény eltérően nem rendelkezik – elektronikus úton is elkészíthető.",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-12",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "12. Igazságügyi szakértő kirendelésére irányuló nemperes eljárásban a kérelmező a szakértő személyét kiválaszthatja kérelmében. Ez az állítás igaz vagy hamis?",
+      "options": [
+        {
+          "id": "v25-12-a",
+          "label": "a",
+          "text": "igaz",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-12-b",
+          "label": "b",
+          "text": "hamis",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Kjnp. (2008. évi XLV. tv.) 21. §: az igazságügyi szakértő kirendelésére irányuló nemperes eljárásban a szakértőt a közjegyző választja ki a névjegyzékből, a kérelmező nem választhatja ki a személyét.",
+      "pageNumber": 2,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-13",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "13. Melyik állítás hamis? A közjegyző visszautasítja a fizetési meghagyás kibocsátása iránti kérelmet, ha megállapítható, hogy…",
+      "options": [
+        {
+          "id": "v25-13-a",
+          "label": "a",
+          "text": "…a magyar közjegyzőnek nincs joghatósága.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-13-b",
+          "label": "b",
+          "text": "…a jogosult adók módjára behajtandó köztartozás iránt indította az eljárást.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-13-c",
+          "label": "c",
+          "text": "…az ügyben per van folyamatban.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-13-d",
+          "label": "d",
+          "text": "…a jogosult polgári jogi társaság.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Fmhtv. 24. § (1) d) és Pp. 180. § (1): puszta perindítás (perindítási szak) önmagában nem visszautasítási ok, csak ha ugyanazon felek között ugyanazon jog iránt a perben a perindítás joghatása már beállt (keresetlevél közlése az alperessel). Az a), b) és d) pontok az Fmhtv. 24. § (1) a), b) és e) alapján visszautasítási okok (a Pjt.-nek nincs perbeli jogképessége, Ptk. 6:498. §, Pp. 33. §).",
+      "pageNumber": 3,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-14",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "14. Melyik állítás igaz? A közjegyző visszautasítja a fizetési meghagyás kibocsátása iránti kérelmet, ha megállapítható, hogy…",
+      "options": [
+        {
+          "id": "v25-14-a",
+          "label": "a",
+          "text": "…a kötelezett a kérelem beadásakor felszámolás alatt áll.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-14-b",
+          "label": "b",
+          "text": "…a kötelezett a kérelem beadásakor csődeljárás hatálya alatt áll.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-14-c",
+          "label": "c",
+          "text": "…a kötelezett a kérelem beadásakor végelszámolás alatt áll.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-14-d",
+          "label": "d",
+          "text": "…a kötelezett a kérelem beadását követően felszámolás alá került.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Fmhtv. 24. § (1) b) és Cstv. 38. § (3): ha a kötelezett a kérelem beadásakor felszámolás alatt áll, pénzkövetelés kizárólag a felszámolási eljárásban érvényesíthető, ezért a közjegyző a kérelmet visszautasítja.",
+      "pageNumber": 3,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-15",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "15. Mi a következménye annak, ha a kötelezett a fizetési meghagyásra válaszul benyújtott beadványában arra hivatkozik, hogy az érvényesített követelést a fizetési meghagyás kézbesítését megelőzően már teljesítette, és a jogosult a kötelezett állítását vitatja?",
+      "options": [
+        {
+          "id": "v25-15-a",
+          "label": "a",
+          "text": "Az eljárás perré alakul.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-15-b",
+          "label": "b",
+          "text": "A fizetési meghagyás jogerős és végrehajtható.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-15-c",
+          "label": "c",
+          "text": "A fizetési meghagyás jogerős, de nem hajtható végre.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-15-d",
+          "label": "d",
+          "text": "A közjegyző az eljárást megszünteti.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Fmhtv. 29. § (4) és 37. §: a kézbesítés előtti teljesítésre való hivatkozás a jogosult vitatása esetén ellentmondásnak minősül, így az eljárás perré alakul.",
+      "pageNumber": 3,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-16",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "16. A jogosult és a kötelezett is belföldi székhellyel rendelkező gazdasági társaság, a közöttük fennálló vállalkozói szerződésből eredő, lejárt pénzkövetelés (pótmunkadíj) összege 28 millió Ft. A jogosult késedelmi kamatot is felszámít, amelynek a felhalmozódott összege a kérelem benyújtásának napján 3 millió Ft. Van-e helye fizetési meghagyásos eljárásnak ebben az esetben?",
+      "options": [
+        {
+          "id": "v25-16-a",
+          "label": "a",
+          "text": "A fizetési meghagyásos eljárás kötelező.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-16-b",
+          "label": "b",
+          "text": "A fizetési meghagyásos eljárás kizárt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-16-c",
+          "label": "c",
+          "text": "A fizetési meghagyásos eljárás mellett – vagylagosan – polgári peres eljárás is indítható.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-16-d",
+          "label": "d",
+          "text": "A fizetési meghagyásos eljárás kötelező azzal, hogy helyette a Pp. 167-168. § szerinti eljárás, kis értékű követelések európai eljárása vagy választottbírósági eljárás is indítható, illetve a már megindított polgári perben a követelés viszontkereset vagy beszámítás útján történő érvényesítése is lehetséges, ha az adott eljárásra vonatkozó szabály ezt megengedi.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Fmhtv. 3. § (2)–(3) és Pp. 21. § (2): a 30 millió Ft-os felső értékhatár számításánál a járulékokat (késedelmi kamatot) figyelmen kívül kell hagyni; a 28 millió Ft tőkekövetelés 3 és 30 millió Ft közé esik, így az FMH mellett vagylagosan polgári per is indítható.",
+      "pageNumber": 3,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-17",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "17. A fizetési meghagyás kibocsátása iránti kérelem jogerős visszautasítása esetén a kérelem beadásához fűződő joghatályok hány napon belül történő ismételt szabályszerű igényérvényesítés (fizetési meghagyás kibocsátása iránti kérelem vagy keresetlevél benyújtása) esetén maradnak fenn?",
+      "options": [
+        {
+          "id": "v25-17-a",
+          "label": "a",
+          "text": "8 nap",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-17-b",
+          "label": "b",
+          "text": "15 nap",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-17-c",
+          "label": "c",
+          "text": "30 nap",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-17-d",
+          "label": "d",
+          "text": "45 nap",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Fmhtv. 24. § (3): a kérelem jogerős visszautasítása esetén a beadáshoz fűződő joghatályok 30 napon belül történő ismételt, szabályszerű igényérvényesítés esetén maradnak fenn.",
+      "pageNumber": 3,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-18",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "18. Melyik – a fizetési meghagyásos eljárással kapcsolatos – állítás hamis?",
+      "options": [
+        {
+          "id": "v25-18-a",
+          "label": "a",
+          "text": "A fizetési meghagyásos eljárásban a közjegyző nem vizsgálja az érvényesített követelés megalapozottságát.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-18-b",
+          "label": "b",
+          "text": "Nem minősül ellentmondásnak, ha a kötelezett a meghagyásban foglalt követelést elismeri, de egyben jelzi, hogy részletfizetést szeretne igénybe venni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-18-c",
+          "label": "c",
+          "text": "A fizetési meghagyás kibocsátása iránti kérelem kézbesítéséhez a keresetindítás joghatályai fűződnek.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-18-d",
+          "label": "d",
+          "text": "Ha a jogosult a fizetési meghagyás kibocsátása iránti kérelmet papír alapon nyújtja be, az a közjegyző fog eljárni, akihez a kérelmet benyújtotta.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Fmhtv. 22. § (1): a keresetindítás (keresetlevél beadása) joghatályai a fizetési meghagyás kibocsátása iránti kérelem előterjesztéséhez fűződnek, nem a kézbesítéséhez.",
+      "pageNumber": 4,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-19",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "19. A fizetési meghagyás kézbesítése nem járt sikerrel a természetes személy kötelezett részére, a posta tájékoztatása szerint az illető a megadott címen ismeretlen. Hogyan folytatódik az eljárás?",
+      "options": [
+        {
+          "id": "v25-19-a",
+          "label": "a",
+          "text": "A közjegyző felhívást intéz a jogosulthoz, hogy – amennyiben az eljárás folytatását szeretné – végrehajtói kézbesítést kell kérnie.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-19-b",
+          "label": "b",
+          "text": "Az eljárást a közjegyző megszünteti.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-19-c",
+          "label": "c",
+          "text": "A közjegyző megkeresi a lakcím-nyilvántartót a helyes cím végett.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-19-d",
+          "label": "d",
+          "text": "A közjegyző felhívást intéz a jogosulthoz, hogy adja meg a helyes címet.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Fmhtv. 28. § / 23. §: sikertelen kézbesítés (címzett ismeretlen) esetén nem áll be kézbesítési vélelem, a közjegyző felhívja a jogosultat a helyes belföldi kézbesítési cím megadására.",
+      "pageNumber": 4,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-20",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "20. Mikor nem kerülhet sor az eljárás felfüggesztésére a cégbejegyzési, illetve változásbejegyzési eljárásban?",
+      "options": [
+        {
+          "id": "v25-20-a",
+          "label": "a",
+          "text": "A cég törvénybe ütköző működését észlelő ügyész kérelmére.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-20-b",
+          "label": "b",
+          "text": "A cégbejegyzési eljárásban, amennyiben átalakulás bejegyzése történik.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-20-c",
+          "label": "c",
+          "text": "A változásbejegyzési eljárásban, amennyiben átalakulás bejegyzése történik.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-20-d",
+          "label": "d",
+          "text": "Az elektronikus ügyintézést támogató rendszer kommunikációs hibája miatt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Ctv. 32. § (1): az eljárás felfüggesztésére csak a törvényben meghatározott esetekben kerülhet sor (törvényességi felügyeleti kérelem, NAV adószám-megállapítás, változásbejegyzési illetve átalakulás miatti cégbejegyzési eljárás, elektronikus rendszer kommunikációs hibája); önmagában az ügyész kérelme nem ilyen ok.",
+      "pageNumber": 4,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-21",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "21. Milyen bizonyításnak van helye a cégbejegyzési eljárásban? Melyik állítás igaz?",
+      "options": [
+        {
+          "id": "v25-21-a",
+          "label": "a",
+          "text": "Az eljárás során – ha a Cégtörvény másként nem rendelkezik – csak okirati bizonyításnak, valamint az ügyben érintettek személyes meghallgatásának van helye.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-21-b",
+          "label": "b",
+          "text": "Az eljárás során a Pp. szerinti bizonyítás lefolytatásának van helye.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-21-c",
+          "label": "c",
+          "text": "Az eljárás során – ha a Cégtörvény másként nem rendelkezik – csak a területileg illetékes gazdasági, illetve szakmai kamara állásfoglalása beszerzésének van helye.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-21-d",
+          "label": "d",
+          "text": "Az eljárás során csak okirati bizonyítás folytatható le.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ctv. 32. § (2): a cégbejegyzési (és változásbejegyzési) eljárás során csak okirati bizonyítás folytatható le.",
+      "pageNumber": 4,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-22",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "22. Mi a cég fióktelepe? Jelölje a helyes választ!",
+      "options": [
+        {
+          "id": "v25-22-a",
+          "label": "a",
+          "text": "A cég fióktelepe olyan telephely, amely ugyanazon a településen van, mint a cég központi ügyintézésének helye.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-22-b",
+          "label": "b",
+          "text": "A cég fióktelepe olyan telephely, amely más településen – magyar cég külföldön lévő fióktelepe esetén más országban – van, mint a cég központi ügyintézésének helye.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-22-c",
+          "label": "c",
+          "text": "A cég fióktelepe olyan telephely, amely más településen – magyar cég külföldön lévő fióktelepe esetén más országban – van, mint a cég székhelye.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-22-d",
+          "label": "d",
+          "text": "A cég fióktelepe a cég önállósult üzleti (üzemi) letelepedéssel járó helye.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Ctv. 7. § (2): a cég fióktelepe olyan telephely, amely más településen – magyar cég külföldön lévő fióktelepe esetén más országban – van, mint a cég székhelye.",
+      "pageNumber": 4,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-23",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "23. Mi a kérelem késedelmes benyújtásának a szankciója a változásbejegyzési eljárásban?",
+      "options": [
+        {
+          "id": "v25-23-a",
+          "label": "a",
+          "text": "A cégbíróság visszautasítja a változásbejegyzési kérelmet.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-23-b",
+          "label": "b",
+          "text": "A cégbíróság elutasítja a változásbejegyzési kérelmet.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-23-c",
+          "label": "c",
+          "text": "A cégbíróság a cég vezető tisztségviselőjét eltiltja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-23-d",
+          "label": "d",
+          "text": "A cégbíróság a cég vezető tisztségviselőjét pénzbírsággal sújtja.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ctv. 34. § (2): a bejelentési kötelezettség késedelmes teljesítése esetén a cégbíróság 50 000 Ft-tól 900 000 Ft-ig terjedő pénzbírsággal sújtja a mulasztót (vezető tisztségviselőt).",
+      "pageNumber": 4,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-24",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "24. A Kancsalicsiga Kft. cégbejegyzése során a cégbejegyzési kérelem az eljárásban eljáró ügyvédhez a céginformációs és az elektronikus cégeljárásban közreműködő szolgálattól azzal érkezik vissza, hogy a kérelem formanyomtatványa és mellékletei informatikai szempontból hibásak. Ebben az esetben a jogi képviselő akkor jár el helyesen, ha…",
+      "options": [
+        {
+          "id": "v25-24-a",
+          "label": "a",
+          "text": "…fellebbezést nyújt be a céginformációs szolgálat elektronikus igazolásával szemben.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-24-b",
+          "label": "b",
+          "text": "…nem tesz semmit, mert az informatikai szempontból szabálytalannak minősülő iratok is megérkeznek a cégbíróságra, és ott majd hiánypótlásra fogják felhívni, megjelölve az informatikai hiányosságokat, amelyek pótlására ott lehetősége lesz.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-24-c",
+          "label": "c",
+          "text": "…nem tesz semmit, mert az informatikai szempontból szabálytalannak minősülő iratok is megérkeznek a cégbíróságra, és ott majd a kérelmet vissza fogják utasítani, megjelölve a visszautasítás okát.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-24-d",
+          "label": "d",
+          "text": "…a kérelmet ismételten benyújtja, javítva az informatikai hibákat, mivel a hibás e-akta be nem nyújtottnak minősül.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ctv. 36. § (4): az informatikai szempontból hibás elektronikus akta be nem nyújtottnak minősül, ezért a jogi képviselőnek a hibák javítása után ismételten be kell nyújtania a kérelmet.",
+      "pageNumber": 5,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-25",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "25. Kis Milán 50%-os és Nagy Noémi 50%-os társasági tag a Kft.-jükben társasági szerződést módosítanak, székhelyáthelyezés miatt. Kinek kell feltétlenül aláírnia az ügyvéd által készített, a módosításokkal egységes szerkezetbe foglalt társasági szerződést? Jelölje a helyes választ!",
+      "options": [
+        {
+          "id": "v25-25-a",
+          "label": "a",
+          "text": "A módosításokkal egységes szerkezetbe foglalt társasági szerződést Kis Milán és Nagy Noémi társasági tagoknak kell aláírniuk az irat végén, annak utolsó oldalán.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-25-b",
+          "label": "b",
+          "text": "A módosításokkal egységes szerkezetbe foglalt társasági szerződést Kis Milán és Nagy Noémi társasági tagoknak minden oldalon alá kell írniuk és az ügyvéd ellenjegyzi azt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-25-c",
+          "label": "c",
+          "text": "Az egységes szerkezetbe foglalt társasági szerződést Kis Milán és Nagy Noémi társasági tagoknak nem kell aláírniuk, kizárólag az eljáró ügyvéd ellenjegyzi azt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-25-d",
+          "label": "d",
+          "text": "Az egységes szerkezetbe foglalt társasági szerződést Kis Milán és Nagy Noémi társasági tagoknak nem kell aláírniuk, az iraton az ügyvéd aláírásával igazolja, hogy az egységes szerkezetbe foglalt szöveg megfelel a társasági szerződés-módosítások alapján hatályos tartalomnak.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ctv. 51. § (3): az egységes szerkezetbe foglalt létesítő okiratot a tagoknak nem kell aláírniuk, azon az eljáró ügyvéd aláírásával igazolja, hogy a szöveg megfelel a módosítások alapján hatályos tartalomnak.",
+      "pageNumber": 5,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-26",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "26. Melyik nem a törvényességi felügyeleti eljárásra okot adó körülmény az alábbiak közül?",
+      "options": [
+        {
+          "id": "v25-26-a",
+          "label": "a",
+          "text": "A létesítő okirat ügyvédi, illetve kamarai jogtanácsosi ellenjegyzésére vagy közjegyzői okiratba foglalására nem került sor.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-26-b",
+          "label": "b",
+          "text": "A létesítő okirat vagy annak módosítása a bejegyzést megelőzően már fennálló ok folytán törvénysértő.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-26-c",
+          "label": "c",
+          "text": "A cégjegyzékbe bejegyzett adat a bejegyzést követően keletkezett ok miatt törvénysértő.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-26-d",
+          "label": "d",
+          "text": "A cég a működése során nem tartja be a létesítő okiratában foglaltakat.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Ctv. 68. § (1) a) és 74. § (2): a létesítő okirat ügyvédi/kamarai jogtanácsosi ellenjegyzésének vagy közjegyzői okiratba foglalásának hiánya a cégalapítás érvénytelensége iránti per alapja, nem törvényességi felügyeleti ok.",
+      "pageNumber": 5,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-27",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "27. Mi a hibás az alábbi kijelentésben? A céggel szembeni törvényességi felügyeleti eljárásban a cégbíróság által kirendelt felügyelőbiztos feladata a cég törvényes működésének helyreállításához szükséges intézkedések megtétele, ennek érdekében a vezető tisztségviselőktől, illetve a cég vezető állású munkavállalóitól felvilágosítást kérhet. A cég üzleti titkait köteles megőrizni és a birtokába jutott információkról csak a cégbíróságot, az ügyészt, valamint a cég felügyeletét ellátó gazdasági, illetve szakmai kamarát tájékoztathatja.",
+      "options": [
+        {
+          "id": "v25-27-a",
+          "label": "a",
+          "text": "A felügyelőbiztos kizárólag a cég vezető tisztségviselőitől jogosult felvilágosítást kérni, a munkavállalóktól nem.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-27-b",
+          "label": "b",
+          "text": "A felügyelőbiztos a birtokába jutott információkról nem jogosult a cég felügyeletét ellátó gazdasági, illetve szakmai kamarát tájékoztatni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-27-c",
+          "label": "c",
+          "text": "A felügyelőbiztos a birtokába jutott információkról nem jogosult az ügyészt tájékoztatni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-27-d",
+          "label": "d",
+          "text": "A felügyelőbiztos a birtokába jutott információkról nem jogosult sem az ügyészt, sem a cég felügyeletét ellátó gazdasági, illetve szakmai kamarát tájékoztatni.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ctv. 83. § (3): a felügyelőbiztos a cég üzleti titkait köteles megőrizni, és a birtokába jutott információkról kizárólag a cégbíróságot tájékoztathatja (sem az ügyészt, sem a kamarát nem).",
+      "pageNumber": 6,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-28",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "28. Mely megállapítás nem igaz a törvényességi felügyeleti eljárásra?",
+      "options": [
+        {
+          "id": "v25-28-a",
+          "label": "a",
+          "text": "A törvényességi felügyelet nem terjed ki a cég gazdálkodásának és döntéseinek gazdasági-célszerűségi szempontból való felülvizsgálatára.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-28-b",
+          "label": "b",
+          "text": "A törvényességi felügyeleti eljárást addig kell folytatni, amíg a törvényes állapot, illetve a cég törvényes működése helyre nem áll.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-28-c",
+          "label": "c",
+          "text": "A cég a törvényességi felügyeleti eljárásban kérelmét kizárólag elektronikus úton nyújthatja be.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-28-d",
+          "label": "d",
+          "text": "Amennyiben a törvényességi felügyeleti eljárásban a cégbíróság tudomást szerez arról, hogy a céggel szemben kényszertörlési eljárás indult, a törvényességi felügyeleti eljárást a kényszertörlés elrendeléséről szóló jogerős határozat meghozataláig felfüggeszti.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Ctv. 77. § (3a): ha a céggel szemben kényszertörlési (vagy felszámolási) eljárás indul, a törvényességi felügyeleti eljárást a cégbíróság megszünteti, nem pedig felfüggeszti.",
+      "pageNumber": 6,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-29",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "29. Az alábbiak közül melyik szervnek nincs szerepe a Kft. egyszerűsített végelszámolásában?",
+      "options": [
+        {
+          "id": "v25-29-a",
+          "label": "a",
+          "text": "A cégbíróságnak.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-29-b",
+          "label": "b",
+          "text": "Az állami adóhatóságnak.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-29-c",
+          "label": "c",
+          "text": "A taggyűlés által megválasztott végelszámolónak.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-29-d",
+          "label": "d",
+          "text": "A taggyűlésnek.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Ctv. 114. §: egyszerűsített végelszámolás esetén a legfőbb szerv nem választ külön végelszámolót, a feladatokat a cég vezető tisztségviselői látják el.",
+      "pageNumber": 6,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-30",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "30. Az alábbiak közül melyik – csődeljárással kapcsolatos – állítás igaz?",
+      "options": [
+        {
+          "id": "v25-30-a",
+          "label": "a",
+          "text": "Az ideiglenes moratórium minden esetben megilleti a kérelem benyújtóját a kérelem beérkezésétől kezdve.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-30-b",
+          "label": "b",
+          "text": "Ha a bíróság a csődeljárás iránti kérelmet visszautasítja, az ideiglenes moratórium a végzés meghozatalával azonnal megszűnik.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-30-c",
+          "label": "c",
+          "text": "A rendes moratórium meghosszabbítás hiányában is több, mint 180 napig tart.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-30-d",
+          "label": "d",
+          "text": "A Csődtörvény szerint a rendes moratóriumot – attól függően, hogy a fizetési haladékot a hitelezők mekkora többsége támogatja – vagy 240 nappal, vagy 365 nappal lehet meghosszabbítani.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 10. § (4): a rendes moratórium a közzétételt követő 180. napot követő második munkanap 0 óráig tart, tehát meghosszabbítás hiányában is több mint 180 napig (a d) azért hamis, mert 240/365 napra – nem nappal – hosszabbítható meg).",
+      "pageNumber": 6,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-31",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "31. Mi a csődeljárás kezdő időpontja?",
+      "options": [
+        {
+          "id": "v25-31-a",
+          "label": "a",
+          "text": "A csődeljárás iránti kérelem hatáskörrel és illetékességgel rendelkező bírósághoz történő beérkezésének a napja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-31-b",
+          "label": "b",
+          "text": "A csődeljárás iránti kérelem Cégközlönyben történt közzétételének a napja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-31-c",
+          "label": "c",
+          "text": "A csődeljárást elrendelő végzés meghozatalának a napja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-31-d",
+          "label": "d",
+          "text": "A csődeljárást elrendelő végzés Cégközlönyben történő közzétételének a napja.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Cstv. 7. § (3): a csődeljárás kezdő időpontja a csődeljárást elrendelő végzés Cégközlönyben történő közzétételének a napja.",
+      "pageNumber": 6,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-32",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "32. Mi a következménye annak, ha a bíróság a csődeljárás kezdő időpontja után azt állapítja meg, hogy az eljárás lefolytatására nincs illetékessége?",
+      "options": [
+        {
+          "id": "v25-32-a",
+          "label": "a",
+          "text": "A bíróság átteszi a kérelmet az illetékes törvényszékhez.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-32-b",
+          "label": "b",
+          "text": "A bíróság megszünteti az eljárást.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-32-c",
+          "label": "c",
+          "text": "A bíróság elutasítja a kérelmet.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-32-d",
+          "label": "d",
+          "text": "A bíróság visszautasítja a kérelmet.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 6. § (1): míg felszámolási eljárásban az illetéktelen bíróság átteszi a kérelmet, csődeljárásban az illetékesség hiánya miatt a már megindult eljárást a bíróság megszünteti.",
+      "pageNumber": 7,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-33",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "33. Két gazdasági társaság egymással bérleti szerződést kötött, melyben kifejezetten kikötötték, hogy bármelyik fél felmondhatja a szerződést, ha a másik féllel szemben csődeljárás vagy felszámolási eljárás indul, vagy a másik fél végelszámolás alá kerül. Az egyik szerződő fél – az adós – vezető tisztségviselője csődeljárás lefolytatása iránti kérelmet nyújtott be az illetékes törvényszékhez. A bíróság a csődeljárás lefolytatását az adóssal szemben elrendelte, a csődeljárás jelenleg folyamatban van, egyezségi tárgyalásra még nem került sor. A felek közötti szerződés rendelkezése alapján a másik fél – a hitelező – a csődeljárás kezdő időpontját követő 15. napon felmondta a felek közötti szerződést, arra hivatkozva, hogy az adóssal szemben csődeljárás indult. Jogosult-e a hitelező ezen az alapon felmondani a szerződést?",
+      "options": [
+        {
+          "id": "v25-33-a",
+          "label": "a",
+          "text": "Igen, jogosult a szerződést felmondani, mert a szerződési szabadság elve érvényesül és a felek kifejezetten kikötötték a felmondási jogot.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-33-b",
+          "label": "b",
+          "text": "Igen, jogosult a szerződést felmondani, mert csak a felszámolási eljárás során van korlátozva a felmondási jog.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-33-c",
+          "label": "c",
+          "text": "Nem jogosult a szerződést felmondani, mert felmondási jogot csak a vagyonfelügyelő számára biztosít a törvény.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-33-d",
+          "label": "d",
+          "text": "Nem jogosult a szerződést felmondani a szerződéses kikötés ellenére sem, mert fizetési haladék illeti meg az adóst.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Cstv. 11. § (2) e): a fizetési haladék (moratórium) időtartama alatt az adóssal kötött szerződést nem lehet felmondani pusztán arra hivatkozva, hogy az adós csődeljárás hatálya alatt áll, szerződéses kikötés ellenére sem.",
+      "pageNumber": 7,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-34",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "34. Melyik esetben állapítja meg a bíróság az adós fizetésképtelenségét?",
+      "options": [
+        {
+          "id": "v25-34-a",
+          "label": "a",
+          "text": "Ha a bíróság az adós csődeljárás iránti kérelmét elutasítja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-34-b",
+          "label": "b",
+          "text": "Ha az adós szerződésen alapuló, elismert tartozását a teljesítési határidőn belül nem egyenlítette ki, és az azt követő 15 napon belül sem teljesít.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-34-c",
+          "label": "c",
+          "text": "Ha az adóssal szemben lefolytatott végrehajtás során nem sikerült lefoglalható vagyontárgyat felkutatni.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-34-d",
+          "label": "d",
+          "text": "Ha az adós a közvetítői eljárásban kötött és közjegyzői okiratba foglalt egyezséget nem teljesíti.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 27. § (2) c): a bíróság megállapítja az adós fizetésképtelenségét, ha az adóssal szemben lefolytatott végrehajtás eredménytelen volt (a b) 20 nap lenne, nem 15).",
+      "pageNumber": 7,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-35",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "35. A felszámolási eljárással kapcsolatos alábbi állítások közül melyik állítás hamis?",
+      "options": [
+        {
+          "id": "v25-35-a",
+          "label": "a",
+          "text": "A felszámolási kérelem benyújtása tekintetében a kérelmező számára a jogi képviselő igénybevétele kötelező.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-35-b",
+          "label": "b",
+          "text": "A felszámolási eljárás során nincs lehetőség moratórium alkalmazására.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-35-c",
+          "label": "c",
+          "text": "A büntetőügyben eljáró bíróság értesítése alapján induló felszámolási eljárásban a felszámolás elrendelésekor az adós fizetésképtelenségét nem kell vizsgálni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-35-d",
+          "label": "d",
+          "text": "Eredménytelen csődeljárást követően a felszámolás elrendelésekor a csődeljárásban kirendelt vagyonfelügyelőt ideiglenes vagyonfelügyelőként kell kirendelni.",
+          "isCorrect": true,
+          "certainty": "law"
+        }
+      ],
+      "note": "Cstv. 21/B. § és 16. §: eredménytelen csődeljárást követően a bíróság hivatalból elrendeli a felszámolást és a vagyonfelügyelő megbízatása a felszámoló tevékenységének megkezdéséig meghosszabbodik (nem külön ideiglenes vagyonfelügyelői kirendelés történik a felszámolás elrendelésekor). Az a) (Cstv. 22. § (3)), b) és c) (Cstv. 22. § (1) d), (2)) igaz.",
+      "pageNumber": 7,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-36",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "36. Az alábbi állítások közül melyik az, amelyik csak a felszámolási eljárásra igaz, a csődeljárásra nem?",
+      "options": [
+        {
+          "id": "v25-36-a",
+          "label": "a",
+          "text": "A kifogás alapján indult eljárásban akár magánszakértőt is lehet alkalmazni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-36-b",
+          "label": "b",
+          "text": "A kifogás alapján indult eljárásban van helye beavatkozásnak.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-36-c",
+          "label": "c",
+          "text": "Az eljárásban nincs helye félbeszakadásnak.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-36-d",
+          "label": "d",
+          "text": "Az eljárásban sor kerülhet bírósági tárgyalásra.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 6. § (3) b) bb): a kifogás alapján indult eljárásban való beavatkozás lehetősége kifejezetten csak a felszámolási eljárásra igaz (csődeljárásban nincs helye beavatkozásnak); a magánszakértő (6. § (3) h)), a félbeszakadás kizárása és a kivételes tárgyalás mindkettőre irányadó.",
+      "pageNumber": 7,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-37",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "37. A hitelező egy vállalkozási szerződésből fakadó, számlával igazolt, az adós által addig nem vitatott, de nem is teljesített vállalkozói díjigény tekintetében írásbeli fizetési felszólítással él az adóssal szemben. Az adós részére 2025. december 1-jén postán kézbesített fizetési felszólításban az szerepel, hogy az adós a 2025. november 3-án lejárt, 1.200.000 forint összegű vállalkozói díjrészletet haladéktalanul, de legkésőbb 8 napon belül fizesse meg. Megállapítható-e az adós fizetésképtelensége a hitelező felszámolási kérelme alapján?",
+      "options": [
+        {
+          "id": "v25-37-a",
+          "label": "a",
+          "text": "Igen, mivel a hitelező valamennyi kritérium teljesülésével kéri az adós fizetésképtelenségének megállapítását.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-37-b",
+          "label": "b",
+          "text": "Nem, mivel a felszólításban nem szerepel az, hogy a póthatáridő eredménytelen elteltét követően a hitelező felszámolási eljárást fog indítani vagy egyéb jogi úton fogja érvényesíteni a követelését.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-37-c",
+          "label": "c",
+          "text": "Nem, mivel az adós fizetésképtelenségét kizárólag elismert követelés esetén lehet végrehajtási eljárás mellőzésével megállapítani, a vitatás hiánya önmagában nem elegendő.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-37-d",
+          "label": "d",
+          "text": "Nem, mivel kétszer kellett volna fizetési felszólítást küldeni az adósnak.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 27. § (3): a hitelezői fizetési felszólítás kötelező eleme a figyelmeztetés, hogy a póthatáridő eredménytelen elteltét követően a hitelező felszámolási eljárást fog kezdeményezni vagy egyéb jogi úton érvényesíti követelését.",
+      "pageNumber": 8,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-38",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "38. A Csődtörvény 33/A. § (1) bekezdése alapján melyik állítás igaz a vezetők felszámolási eljárás alatti felelősségének megállapítására irányuló keresettel kapcsolatban?",
+      "options": [
+        {
+          "id": "v25-38-a",
+          "label": "a",
+          "text": "A felelősség megállapítására csak akkor kerülhet sor, ha a vezető a felszámolási eljárás megindításától számított három éven belül tanúsított a hitelezők érdekeit sértő magatartást.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-38-b",
+          "label": "b",
+          "text": "A vezető felelőssége akkor állapítható meg, ha a vezető pozitív cselekménnyel csökkentette a gazdálkodó szervezet vagyonát. Mulasztás, például környezetvédelmi kötelezettség elmulasztása nem alapozhatja meg a felelősséget.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-38-c",
+          "label": "c",
+          "text": "A felelősség akkor állapítható meg, ha az, aki az adós vezetője volt a felszámolás kezdő időpontját megelőző három évben, a fizetésképtelenséggel fenyegető helyzet bekövetkezte után nem a hitelezők érdekeire tekintettel járt el, és emiatt az adós vagyona csökkent vagy a hitelezők kielégítése meghiúsulhat.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-38-d",
+          "label": "d",
+          "text": "A vezető felelőssége akkor állapítható meg, ha az érintett személy a felszámolás kezdő időpontjában is az adós vezetője volt; korábbi vezetők felelőssége nem vizsgálható.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 33/A. § (1): a felelősség azzal szemben állapítható meg, aki a felszámolás kezdő időpontját megelőző 3 évben volt vezető, és a fizetésképtelenséggel fenyegető helyzet bekövetkezte után nem a hitelezők érdekeire tekintettel járt el, amivel vagyoncsökkenést vagy kielégítés meghiúsulását okozta (mulasztással is megvalósítható).",
+      "pageNumber": 8,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-39",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "39. Melyik állítás igaz a felszámoló jogszabálysértő intézkedése vagy mulasztása elleni kifogásra a Csődtörvény alapján?",
+      "options": [
+        {
+          "id": "v25-39-a",
+          "label": "a",
+          "text": "Kifogást kizárólag a hitelező nyújthat be, és a határidő a felszámolás elrendelésének időpontjától számított 15 nap.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-39-b",
+          "label": "b",
+          "text": "Kifogást bárki benyújthatja, aki a felszámolási eljárásban érintett, és azt a felszámolónál kell megtenni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-39-c",
+          "label": "c",
+          "text": "A kifogást a sérelmet szenvedett fél, a hitelezői választmány vagy a hitelezői képviselő nyújthatja be, a tudomásszerzéstől számított 15 napon belül.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-39-d",
+          "label": "d",
+          "text": "Kifogást bárki jogosult benyújtani, aki az adós alkalmazásában állt a felszámolás elrendelésekor.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 51. § (1): a felszámoló jogszabálysértő intézkedése vagy mulasztása ellen a sérelmet szenvedett fél, a hitelezői választmány vagy a hitelezői képviselő a tudomásszerzéstől számított 15 napon belül kifogást nyújthat be a bírósághoz.",
+      "pageNumber": 8,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-40",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "40. Az adós felszámolásának kezdő időpontja 2024. december 18. napja. A felszámolási eljárásban a felszámoló 2025. február 1-jén azonnali hatállyal felmondja az adós és a Kiss & Nagy Kft. között fennálló szerződést, amelynek alapján a felek korábban már részben teljesítettek egymás felé. A Kiss & Nagy Kft. a felmondás következtében követelést kíván érvényesíteni az adóssal szemben. Meddig kell a Kiss & Nagy Kft-nek bejelentenie a követelését?",
+      "options": [
+        {
+          "id": "v25-40-a",
+          "label": "a",
+          "text": "2025. március 13-ig, mert a felszámoló felmondásától számított 40 nap áll rendelkezésre.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-40-b",
+          "label": "b",
+          "text": "2025. december 18-ig, mert a hitelező a követelését ebben az esetben legkésőbb a felszámolás kezdő időpontját követő 1 éven belül kell, hogy bejelentse.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-40-c",
+          "label": "c",
+          "text": "A hitelezői követelések bejelentési határideje a felszámolást elrendelő és a felszámolót kirendelő végzések kivonata Cégközlönyben való közzétételének napjától számított 40 nap, azaz 2025. január 27. napja, így a Kiss & Nagy Kft. a hitelezői követelését nem érvényesítheti.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-40-d",
+          "label": "d",
+          "text": "2025. március 1-ig, mert felmondás esetén a határidő a teljesítési időponttól kezdődik, nem a felmondás közlésétől.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Cstv. 47. § (3): a felszámoló általi felmondásból eredő követelést a felmondás közlésétől számított 40 napon belül kell bejelenteni; 2025. február 1. + 40 nap = 2025. március 13. (2025 nem szökőév, 27 nap februárban + 13 nap márciusban).",
+      "pageNumber": 9,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-41",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "41. Mit tesz a végrehajtás elrendelésére jogosult bíróság, ha az egyébként a végrehajtás feltételeinek megfelelő végrehajtási kérelmet a követelés elévülését követően terjeszti elő a végrehajtást kérő?",
+      "options": [
+        {
+          "id": "v25-41-a",
+          "label": "a",
+          "text": "Visszautasítja a végrehajtási kérelmet.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-41-b",
+          "label": "b",
+          "text": "Megtagadja a végrehajtható okirat kiállítását.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-41-c",
+          "label": "c",
+          "text": "Elrendeli a végrehajtást.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-41-d",
+          "label": "d",
+          "text": "Megszünteti a végrehajtást.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 57. § (4): a követelés vagy a végrehajtási jog elévülését a bíróság nem vizsgálja hivatalból, kizárólag az adós kérelmére, ezért az elrendelési feltételeknek egyébként megfelelő kérelem alapján elrendeli a végrehajtást.",
+      "pageNumber": 9,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-42",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "42. Milyen okirat alapján állíthat ki a közjegyző végrehajtási lapot?",
+      "options": [
+        {
+          "id": "v25-42-a",
+          "label": "a",
+          "text": "közjegyzői okirat",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-42-b",
+          "label": "b",
+          "text": "jogerős fizetési meghagyás",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-42-c",
+          "label": "c",
+          "text": "keresettel meg nem támadott munkáltatói intézkedés",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-42-d",
+          "label": "d",
+          "text": "perbeli egyezség",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 15. § (1) és Fmhtv. 52. §: a közjegyző jogerős fizetési meghagyás alapján állít ki végrehajtási lapot (közjegyzői okiratot végrehajtási záradékkal lát el).",
+      "pageNumber": 9,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-43",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "43. A bírósági végrehajtást a bíróságon és közjegyzőn kívül milyen szerv vagy személy rendelheti még el?",
+      "options": [
+        {
+          "id": "v25-43-a",
+          "label": "a",
+          "text": "Alapvetően a bíróság és közjegyző rendeli el, de kivételes esetben a nyomozóhatóságnak is megvan rá a jogi lehetősége, hiszen a végrehajtható okiratok között számos olyan található, melynek kiállítására a nyomozóhatóságon és az ügyészségen kívül más nem lehet jogosult.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-43-b",
+          "label": "b",
+          "text": "Semmilyen más személy vagy szervezet. Bírósági végrehajtás elrendelésére kizárólag a hatáskörrel és illetékességgel rendelkező bíróság vagy közjegyző jogosult.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-43-c",
+          "label": "c",
+          "text": "Speciális esetben az állami adóhatóság is jogosult, például a Vht. 4. §-ának az alkalmazása során.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-43-d",
+          "label": "d",
+          "text": "A feltett kérdésre egyik fenti válasz sem helytálló megoldás.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 10. § és 15. §: bírósági végrehajtást kizárólag a hatáskörrel és illetékességgel rendelkező bíróság vagy közjegyző rendelhet el (az adóhatóság közigazgatási/adóvégrehajtást folytat).",
+      "pageNumber": 9,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-44",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "44. Melyik esetben szünetel a végrehajtás?",
+      "options": [
+        {
+          "id": "v25-44-a",
+          "label": "a",
+          "text": "Az adósnak nincs lefoglalható vagyontárgya.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-44-b",
+          "label": "b",
+          "text": "A végrehajtást kérő kérelme alapján.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-44-c",
+          "label": "c",
+          "text": "A zálogjogosult bekapcsolódás iránti kérelme alapján.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-44-d",
+          "label": "d",
+          "text": "A végrehajtható okirat vagy a végrehajtó intézkedése elleni jogorvoslat alapján.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 52. § d): szünetel a végrehajtás, ha az adósnak nincs lefoglalható vagyontárgya (a végrehajtást kérő kérelme a Vht. 48. § (1) alapján felfüggesztési ok, nem szünetelési).",
+      "pageNumber": 9,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-45",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "45. Mi a jogkövetkezménye az ingatlan végrehajtási eljárás keretében történő lefoglalásának?",
+      "options": [
+        {
+          "id": "v25-45-a",
+          "label": "a",
+          "text": "Elidegenítési és terhelési tilalom keletkezik.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-45-b",
+          "label": "b",
+          "text": "Semmi.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-45-c",
+          "label": "c",
+          "text": "Az ingatlanra vonatkozólag jogot csak azzal a feltétellel lehet szerezni, hogy az a végrehajtást kérő végrehajtási jogát nem sérti.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-45-d",
+          "label": "d",
+          "text": "Megindul a végrehajtási eljárás.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 138. § (6): az ingatlan lefoglalását követően az ingatlanra vonatkozóan jogot csak azzal a feltétellel lehet szerezni, hogy az a végrehajtást kérő végrehajtási jogát nem sérti.",
+      "pageNumber": 10,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-46",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "46. Mit jelöl a licitküszöb?",
+      "options": [
+        {
+          "id": "v25-46-a",
+          "label": "a",
+          "text": "A legalacsonyabb érvényes ajánlatnak a becsértékhez viszonyított hányadát.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-46-b",
+          "label": "b",
+          "text": "Az árverési előlegnek a becsértékhez viszonyított hányadát.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-46-c",
+          "label": "c",
+          "text": "Az érvényes árverési ajánlatnak a becsérték mely hányadával kell meghaladnia az előző érvényes ajánlatot.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-46-d",
+          "label": "d",
+          "text": "Az árverésből kizáró szabályokat.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 145/A. §: a licitküszöb azt jelöli, hogy az érvényes árverési ajánlatnak a becsérték mely hányadával kell meghaladnia az előző érvényes ajánlatot.",
+      "pageNumber": 10,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-47",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "47. Gazdasági társaság adóssal szemben folyó végrehajtási eljárásban, egymással konkuráló alábbi követelések közül melyiket kell a többi előtt kielégíteni?",
+      "options": [
+        {
+          "id": "v25-47-a",
+          "label": "a",
+          "text": "természetes személy végrehajtást kérőt megillető sérelemdíj",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-47-b",
+          "label": "b",
+          "text": "általános forgalmi adóhátralék",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-47-c",
+          "label": "c",
+          "text": "az adós által szerződésben vállalt tartásdíj",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-47-d",
+          "label": "d",
+          "text": "hibás teljesítés miatti szavatossági igény alapján járó árleszállítás összege",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 165. § (1) f): a kielégítési sorrendben az adótartozás (általános forgalmi adóhátralék) megelőzi a sérelemdíjat, a szerződéses (nem jogszabályon alapuló) tartásdíjat és a szavatossági igényt (g) egyéb követelések).",
+      "pageNumber": 10,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-48",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "48. Ingóság lefoglalása esetén van-e helye annak árverésen kívüli értékesítésének?",
+      "options": [
+        {
+          "id": "v25-48-a",
+          "label": "a",
+          "text": "Van! A felek közös kérelmére és az általuk meghatározott becsértéken.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-48-b",
+          "label": "b",
+          "text": "Nincs! Ingóságot csak hagyományos és elektronikus ingóárverés keretében lehet értékesíteni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-48-c",
+          "label": "c",
+          "text": "Nincs! Még akkor sem, ha ehhez a részt vevő felek és a zálogjogosult is a hozzájárulását adja.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-48-d",
+          "label": "d",
+          "text": "Van! De csak nyílt pályázat útján, a felszámolási eljárás szabályainak megfelelő alkalmazásával.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 133. §: lefoglalt ingóság árverésen kívüli értékesítésének van helye a felek közös kérelmére és az általuk meghatározott becsértéken (az árverési vétel joghatályával).",
+      "pageNumber": 10,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-49",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "49. Mi nem képezheti eredményesen az alapját egy végrehajtás megszüntetése vagy korlátozása iránti pernek? Ha az adós arra hivatkozik, hogy…",
+      "options": [
+        {
+          "id": "v25-49-a",
+          "label": "a",
+          "text": "…a végrehajtani kívánt követelés vagy az annak alapjául szolgáló jogviszony érvényesen nem jött létre.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-49-b",
+          "label": "b",
+          "text": "…a követelés vagy annak egy része megszűnt.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-49-c",
+          "label": "c",
+          "text": "…a végrehajtást kérő a teljesítésre halasztást adott, és az időtartama nem járt le.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-49-d",
+          "label": "d",
+          "text": "…a követeléssel szemben beszámítható követelést kíván érvényesíteni.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Pp. 528. § (2): a hatályos Pp. szerint a végrehajtás megszüntetése vagy korlátozása iránti perben már nem lehet eredményesen arra hivatkozni, hogy a követelés vagy az alapjául szolgáló jogviszony érvényesen nem jött létre (ezt önálló érvénytelenségi perben kell érvényesíteni).",
+      "pageNumber": 10,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    },
+    {
+      "id": "v25-50",
+      "section": "Polgári nemperes eljárások vizsga (2025.12.19.)",
+      "prompt": "50. Ha a követelés kielégítése érdekében végrehajtható okiratot még nem lehet kiállítani, a végrehajtást kérő azonban valószínűsítette, hogy a követelés későbbi kielégítése veszélyben van, mi a szükséges és elégséges feltétel ahhoz, hogy a végrehajtást kérő eredményesen kérhesse biztosítási intézkedés elrendelését?",
+      "options": [
+        {
+          "id": "v25-50-a",
+          "label": "a",
+          "text": "Ha a követelés marasztaló, ideiglenes intézkedést elrendelő végzésen alapul.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-50-b",
+          "label": "b",
+          "text": "Ha a követelés polgári bíróság olyan elsőfokú, marasztaló határozatán alapul, amely ellen a marasztalt fél fellebbezéssel élt.",
+          "isCorrect": true,
+          "certainty": "law"
+        },
+        {
+          "id": "v25-50-c",
+          "label": "c",
+          "text": "Ha belföldi bíróságnál vagyonjogi keresetet indítottak, egyúttal a követelés létrejöttét közokirattal igazolták.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        },
+        {
+          "id": "v25-50-d",
+          "label": "d",
+          "text": "Ha a korlátolt felelősségű társasággal szemben a követelés teljesítése érdekében végrehajtható okiratot állítottak ki, a társaság tagjával szemben az említett követelés érdekében biztosítási intézkedés rendelhető el.",
+          "isCorrect": false,
+          "certainty": "unmarked"
+        }
+      ],
+      "note": "Vht. 185. § b): biztosítási intézkedés elrendelhető, ha a követelés polgári bíróság olyan elsőfokú, marasztaló határozatán alapul, amely ellen a marasztalt fél fellebbezéssel élt (feltéve, hogy a kielégítés veszélye valószínűsített).",
+      "pageNumber": 10,
+      "stats": {
+        "attempts": 0,
+        "correct": 0
+      }
+    }
+  ]
+}
