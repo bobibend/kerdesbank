@@ -142,6 +142,27 @@ select {
   color: var(--red);
 }
 
+.btn-known {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  border: 1.5px solid var(--border);
+}
+
+.btn-known:hover:not(:disabled) {
+  background: #e2e8f0;
+  color: var(--text);
+}
+
+.btn-known.active {
+  background: var(--green-bg);
+  color: var(--green);
+  border-color: var(--green-border);
+}
+
+.btn-known.active:hover:not(:disabled) {
+  background: #bbf7d0;
+}
+
 .btn-sm {
   padding: 8px 12px;
   font-size: 0.85rem;

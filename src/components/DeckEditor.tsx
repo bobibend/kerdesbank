@@ -1,24 +1,43 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, CheckCircle2, Search, AlertTriangle, HelpCircle } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowLeft,
+  CheckCircle2,
+  CheckSquare,
+  HelpCircle,
+  Search,
+  Square,
+} from 'lucide-react';
 import type { Deck } from '../types';
+
+export type EditorFilter = 'all' | 'unmarked' | 'uncertain' | 'law' | 'known' | 'unknown';
 
 interface DeckEditorProps {
   deck: Deck;
-  initialFilter?: 'all' | 'unmarked' | 'uncertain' | 'law';
+  initialFilter?: EditorFilter;
   onToggleOptionCorrect: (questionId: string, optionId: string) => void;
+  onToggleKnown: (questionId: string) => void;
   onBack: () => void;
 }
 
-export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect, onBack }: DeckEditorProps) {
+export function DeckEditor({
+  deck,
+  initialFilter = 'all',
+  onToggleOptionCorrect,
+  onToggleKnown,
+  onBack,
+}: DeckEditorProps) {
   const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<'all' | 'unmarked' | 'uncertain' | 'law'>(initialFilter);
+  const [filter, setFilter] = useState<EditorFilter>(initialFilter);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
     return deck.questions.filter((item) => {
-      if (filter === 'unmarked' && item.options.some((o) => o.isCorrect)) return false;
+      if (filter === 'unmarked' && (item.options.length === 0 || item.options.some((o) => o.isCorrect))) return false;
       if (filter === 'uncertain' && !item.options.some((o) => o.certainty === 'uncertain')) return false;
       if (filter === 'law' && !item.options.some((o) => o.certainty === 'law')) return false;
+      if (filter === 'known' && !item.stats.known) return false;
+      if (filter === 'unknown' && item.stats.known) return false;
       if (!q) return true;
       return (
         item.prompt.toLowerCase().includes(q) ||
@@ -69,6 +88,18 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
             Összes ({deck.questions.length})
           </button>
           <button
+            className={`btn btn-sm ${filter === 'unknown' ? 'btn-primary' : 'btn-secondary'}`}
+            onClick={() => setFilter('unknown')}
+          >
+            Még nem tudom ({deck.questions.filter((q) => !q.stats.known).length})
+          </button>
+          <button
+            className={`btn btn-sm ${filter === 'known' ? 'btn-primary' : 'btn-secondary'}`}
+            onClick={() => setFilter('known')}
+          >
+            Már tudom ({deck.questions.filter((q) => q.stats.known === true).length})
+          </button>
+          <button
             className={`btn btn-sm ${filter === 'uncertain' ? 'btn-primary' : 'btn-secondary'}`}
             onClick={() => setFilter('uncertain')}
           >
@@ -112,6 +143,16 @@ export function DeckEditor({ deck, initialFilter = 'all', onToggleOptionCorrect,
                     <HelpCircle size={12} /> Jelöletlen
                   </span>
                 )}
+                <button
+                  type="button"
+                  className={`btn btn-sm btn-known ${q.stats.known ? 'active' : ''}`}
+                  style={{ marginLeft: 'auto', padding: '4px 10px', fontSize: '0.8rem' }}
+                  onClick={() => onToggleKnown(q.id)}
+                  aria-pressed={Boolean(q.stats.known)}
+                >
+                  {q.stats.known ? <CheckSquare size={14} /> : <Square size={14} />}
+                  Már tudom
+                </button>
               </div>
               <div style={{ fontWeight: 600 }}>{q.prompt}</div>
               {q.options.length > 0 ? (

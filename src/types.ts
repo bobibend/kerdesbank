@@ -23,6 +23,7 @@ export interface Question {
     correct: number;
     lastAnsweredAt?: number;
     lastCorrect?: boolean;
+    known?: boolean;
   };
 }
 
@@ -36,4 +37,13 @@ export interface Deck {
 }
 
 export type QuizMode = 'practice' | 'exam';
-export type QuestionFilter = 'all' | 'wrong' | 'unanswered' | 'uncertain' | 'law' | 'unmarked' | 'uncertain_or_unmarked';
+export type QuestionFilter =
+  | 'all'
+  | 'unknown'
+  | 'known'
+  | 'wrong'
+  | 'unanswered'
+  | 'uncertain'
+  | 'law'
+  | 'unmarked'
+  | 'uncertain_or_unmarked';

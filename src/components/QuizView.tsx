@@ -4,9 +4,11 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
+  CheckSquare,
   Eye,
   HelpCircle,
   RotateCcw,
+  Square,
   XCircle,
 } from 'lucide-react';
 import type { Question, QuizMode } from '../types';
@@ -18,6 +20,7 @@ interface QuizViewProps {
   shuffleOptions: boolean;
   onRecordAnswer: (questionId: string, isCorrect: boolean) => void;
   onToggleOptionCorrect: (questionId: string, optionId: string) => void;
+  onToggleKnown: (questionId: string) => void;
   onExit: () => void;
   onRetryWrong: (wrongQuestions: Question[]) => void;
 }
@@ -44,6 +47,7 @@ export function QuizView({
   shuffleOptions,
   onRecordAnswer,
   onToggleOptionCorrect,
+  onToggleKnown,
   onExit,
   onRetryWrong,
 }: QuizViewProps) {
@@ -92,7 +96,7 @@ export function QuizView({
   const handleNext = () => {
     if (!currentQuestion) return;
 
-    if (mode === 'exam' && currentQuestion.options.length > 0) {
+    if (mode === 'exam' && currentQuestion.options.length > 0 && selectedOptionId) {
       const chosen = currentQuestion.options.find((o) => o.id === selectedOptionId);
       const isCorrect = Boolean(chosen?.isCorrect);
       if (hasMarkedCorrect) {
@@ -133,7 +137,12 @@ export function QuizView({
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (finished || !currentQuestion) return;
-      if (e.key === 'Enter' && (revealed || (mode === 'exam' && selectedOptionId))) {
+      const canAdvance =
+        currentQuestion.options.length > 0 &&
+        !editMode &&
+        (Boolean(currentQuestion.stats.known) ||
+          (mode === 'practice' ? revealed : Boolean(selectedOptionId)));
+      if (e.key === 'Enter' && canAdvance) {
         e.preventDefault();
         handleNext();
       }
@@ -403,16 +412,41 @@ export function QuizView({
           </div>
         )}
 
-        {currentQuestion.options.length > 0 && !editMode && (
-          <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: 4 }}>
+        {!editMode && (
+          <div
+            style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              gap: 10,
+              flexWrap: 'wrap',
+              marginTop: 4,
+            }}
+          >
             <button
-              className="btn btn-primary"
-              disabled={mode === 'practice' ? !revealed : !selectedOptionId}
-              onClick={handleNext}
+              type="button"
+              className={`btn btn-known ${currentQuestion.stats.known ? 'active' : ''}`}
+              onClick={() => onToggleKnown(currentQuestion.id)}
+              aria-pressed={Boolean(currentQuestion.stats.known)}
+              title="Jelöld be, ha ezt a kérdést már biztosan tudod"
             >
-              {index + 1 >= questions.length ? 'Eredmény megtekintése' : 'Következő kérdés'}
-              <ArrowRight size={18} />
+              {currentQuestion.stats.known ? <CheckSquare size={18} /> : <Square size={18} />}
+              Már tudom
             </button>
+
+            {(currentQuestion.options.length > 0 || currentQuestion.stats.known) && (
+              <button
+                className="btn btn-primary"
+                disabled={
+                  !currentQuestion.stats.known &&
+                  (mode === 'practice' ? !revealed : !selectedOptionId)
+                }
+                onClick={handleNext}
+              >
+                {index + 1 >= questions.length ? 'Eredmény megtekintése' : 'Következő kérdés'}
+                <ArrowRight size={18} />
+              </button>
+            )}
           </div>
         )}
       </div>

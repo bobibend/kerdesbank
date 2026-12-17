@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import {
   BookOpen,
+  CheckSquare,
   Download,
   Edit3,
   FileUp,
@@ -10,7 +11,7 @@ import {
   Shuffle,
   Trash2,
 } from 'lucide-react';
-import { DeckEditor } from './components/DeckEditor';
+import { DeckEditor, type EditorFilter } from './components/DeckEditor';
 import { QuizView } from './components/QuizView';
 import { parsePdfToQuestions } from './lib/pdfParser';
 import { deleteDeck, exportDeckAsJson, loadAllDecks, saveDeck } from './lib/storage';
@@ -36,7 +37,7 @@ export default function App() {
   // Active view state
   const [activeDeckId, setActiveDeckId] = useState<string | null>(null);
   const [view, setView] = useState<'home' | 'quiz' | 'edit'>('home');
-  const [editorFilter, setEditorFilter] = useState<'all' | 'unmarked' | 'uncertain' | 'law'>('all');
+  const [editorFilter, setEditorFilter] = useState<EditorFilter>('all');
 
   // Quiz configuration
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
@@ -44,11 +45,22 @@ export default function App() {
   const [quizSessionId, setQuizSessionId] = useState(0);
   const [shuffleQ, setShuffleQ] = useState(true);
   const [shuffleOpts, setShuffleOpts] = useState(false);
+  const [hideKnown, setHideKnown] = useState<boolean>(() => {
+    const saved = localStorage.getItem('jogquiz-hide-known');
+    return saved === null ? true : saved === 'true';
+  });
   const [filterByDeck, setFilterByDeck] = useState<Record<string, QuestionFilter>>({});
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const decksRef = useRef<Deck[]>(decks);
+  decksRef.current = decks;
   const lastSyncRef = useRef<number>(0);
   const [syncing, setSyncing] = useState(false);
+
+  const handleToggleHideKnown = (checked: boolean) => {
+    setHideKnown(checked);
+    localStorage.setItem('jogquiz-hide-known', String(checked));
+  };
 
   const syncBuiltInDecks = async (force = false) => {
     const now = Date.now();
@@ -222,27 +234,43 @@ export default function App() {
     if (fileInputRef.current) fileInputRef.current.value = '';
   };
 
-  const getFilteredQuestions = (deck: Deck, filter: QuestionFilter): Question[] => {
+  const getFilteredQuestions = (deck: Deck, filter: QuestionFilter, excludeKnown = hideKnown): Question[] => {
+    if (filter === 'known') {
+      return deck.questions.filter((q) => q.stats.known === true);
+    }
+    if (filter === 'unknown') {
+      return deck.questions.filter((q) => !q.stats.known);
+    }
+
+    let list: Question[];
     switch (filter) {
       case 'wrong':
-        return deck.questions.filter((q) => q.stats.lastCorrect === false);
+        list = deck.questions.filter((q) => q.stats.lastCorrect === false);
+        break;
       case 'unanswered':
-        return deck.questions.filter((q) => q.stats.attempts === 0);
+        list = deck.questions.filter((q) => q.stats.attempts === 0);
+        break;
       case 'uncertain':
-        return deck.questions.filter((q) => q.options.some((o) => o.certainty === 'uncertain'));
+        list = deck.questions.filter((q) => q.options.some((o) => o.certainty === 'uncertain'));
+        break;
       case 'law':
-        return deck.questions.filter((q) => q.options.some((o) => o.certainty === 'law'));
+        list = deck.questions.filter((q) => q.options.some((o) => o.certainty === 'law'));
+        break;
       case 'unmarked':
-        return deck.questions.filter((q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect));
+        list = deck.questions.filter((q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect));
+        break;
       case 'uncertain_or_unmarked':
-        return deck.questions.filter(
+        list = deck.questions.filter(
           (q) =>
             q.options.some((o) => o.certainty === 'uncertain') ||
             (q.options.length > 0 && !q.options.some((o) => o.isCorrect))
         );
+        break;
       default:
-        return deck.questions;
+        list = deck.questions;
     }
+
+    return excludeKnown ? list.filter((q) => !q.stats.known) : list;
   };
 
   const startQuiz = (deck: Deck, mode: QuizMode, customSubset?: Question[]) => {
@@ -256,16 +284,35 @@ export default function App() {
     setView('quiz');
   };
 
+  const updateActiveDeck = async (
+    updater: (deck: Deck) => Deck,
+    syncQuizQuestions = false
+  ) => {
+    if (!activeDeckId) return;
+    const currentDeck = decksRef.current.find((d) => d.id === activeDeckId);
+    if (!currentDeck) return;
+    const updatedDeck = updater(currentDeck);
+    const nextDecks = decksRef.current.map((d) => (d.id === updatedDeck.id ? updatedDeck : d));
+    decksRef.current = nextDecks;
+    setDecks(nextDecks);
+    if (syncQuizQuestions) {
+      setQuizQuestions((prev) =>
+        prev.map((q) => updatedDeck.questions.find((uq) => uq.id === q.id) ?? q)
+      );
+    }
+    await saveDeck(updatedDeck);
+  };
+
   const handleRecordAnswer = async (questionId: string, isCorrect: boolean) => {
-    if (!activeDeck) return;
-    const updatedDeck: Deck = {
-      ...activeDeck,
+    await updateActiveDeck((deck) => ({
+      ...deck,
       updatedAt: Date.now(),
-      questions: activeDeck.questions.map((q) =>
+      questions: deck.questions.map((q) =>
         q.id === questionId
           ? {
               ...q,
               stats: {
+                ...q.stats,
                 attempts: q.stats.attempts + 1,
                 correct: q.stats.correct + (isCorrect ? 1 : 0),
                 lastAnsweredAt: Date.now(),
@@ -274,37 +321,53 @@ export default function App() {
             }
           : q
       ),
-    };
-    setDecks((prev) => prev.map((d) => (d.id === updatedDeck.id ? updatedDeck : d)));
-    await saveDeck(updatedDeck);
+    }));
+  };
+
+  const handleToggleKnown = async (questionId: string) => {
+    await updateActiveDeck(
+      (deck) => ({
+        ...deck,
+        updatedAt: Date.now(),
+        questions: deck.questions.map((q) =>
+          q.id === questionId
+            ? {
+                ...q,
+                stats: {
+                  ...q.stats,
+                  known: !q.stats.known,
+                },
+              }
+            : q
+        ),
+      }),
+      true
+    );
   };
 
   const handleToggleOptionCorrect = async (questionId: string, optionId: string) => {
-    if (!activeDeck) return;
-    const updatedDeck: Deck = {
-      ...activeDeck,
-      updatedAt: Date.now(),
-      questions: activeDeck.questions.map((q) => {
-        if (q.id !== questionId) return q;
-        return {
-          ...q,
-          options: q.options.map((o) => {
-            if (o.id !== optionId) return o;
-            const nextCorrect = !o.isCorrect;
-            return {
-              ...o,
-              isCorrect: nextCorrect,
-              certainty: nextCorrect ? 'confirmed' : 'unmarked',
-            };
-          }),
-        };
+    await updateActiveDeck(
+      (deck) => ({
+        ...deck,
+        updatedAt: Date.now(),
+        questions: deck.questions.map((q) => {
+          if (q.id !== questionId) return q;
+          return {
+            ...q,
+            options: q.options.map((o) => {
+              if (o.id !== optionId) return o;
+              const nextCorrect = !o.isCorrect;
+              return {
+                ...o,
+                isCorrect: nextCorrect,
+                certainty: nextCorrect ? 'confirmed' : 'unmarked',
+              };
+            }),
+          };
+        }),
       }),
-    };
-    setDecks((prev) => prev.map((d) => (d.id === updatedDeck.id ? updatedDeck : d)));
-    setQuizQuestions((prev) =>
-      prev.map((q) => updatedDeck.questions.find((uq) => uq.id === q.id) ?? q)
+      true
     );
-    await saveDeck(updatedDeck);
   };
 
   const handleDeleteDeck = async (deckId: string) => {
@@ -358,6 +421,7 @@ export default function App() {
           shuffleOptions={shuffleOpts}
           onRecordAnswer={handleRecordAnswer}
           onToggleOptionCorrect={handleToggleOptionCorrect}
+          onToggleKnown={handleToggleKnown}
           onExit={() => setView('home')}
           onRetryWrong={(wrong) =>
             startQuiz(
@@ -374,6 +438,7 @@ export default function App() {
           deck={activeDeck}
           initialFilter={editorFilter}
           onToggleOptionCorrect={handleToggleOptionCorrect}
+          onToggleKnown={handleToggleKnown}
           onBack={() => setView('home')}
         />
       )}
@@ -439,6 +504,15 @@ export default function App() {
               />
               Válaszlehetőségek keverése
             </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: '0.9rem', fontWeight: 600 }}>
+              <input
+                type="checkbox"
+                checked={hideKnown}
+                onChange={(e) => handleToggleHideKnown(e.target.checked)}
+              />
+              <CheckSquare size={15} color="var(--green)" />
+              Már tudottak kihagyása
+            </label>
           </div>
 
           {loadingDecks ? (
@@ -458,7 +532,8 @@ export default function App() {
               {decks.map((deck) => {
                 const total = deck.questions.length;
                 const answered = deck.questions.filter((q) => q.stats.attempts > 0).length;
-                const wrong = deck.questions.filter((q) => q.stats.lastCorrect === false).length;
+                const knownCount = deck.questions.filter((q) => q.stats.known === true).length;
+                const wrong = getFilteredQuestions(deck, 'wrong').length;
                 const uncertain = deck.questions.filter((q) =>
                   q.options.some((o) => o.certainty === 'uncertain')
                 ).length;
@@ -468,8 +543,10 @@ export default function App() {
                 const unmarked = deck.questions.filter(
                   (q) => q.options.length > 0 && !q.options.some((o) => o.isCorrect)
                 ).length;
-                const lastCorrectCount = deck.questions.filter((q) => q.stats.lastCorrect === true).length;
-                const masteryPct = total > 0 ? Math.round((lastCorrectCount / total) * 100) : 0;
+                const masteredCount = deck.questions.filter(
+                  (q) => q.stats.known === true || q.stats.lastCorrect === true
+                ).length;
+                const masteryPct = total > 0 ? Math.round((masteredCount / total) * 100) : 0;
                 const currentFilter = filterByDeck[deck.id] ?? 'all';
                 const filteredCount = getFilteredQuestions(deck, currentFilter).length;
 
@@ -479,7 +556,7 @@ export default function App() {
                       <div>
                         <h3 style={{ margin: 0, fontSize: '1.08rem' }}>{deck.title}</h3>
                         <div style={{ color: 'var(--text-muted)', fontSize: '0.84rem', marginTop: 2 }}>
-                          {total} kérdés • {answered} megválaszolva • {masteryPct}% elsajátítva
+                          {total} kérdés • {answered} megválaszolva • {knownCount} már tudom • {masteryPct}% elsajátítva
                         </div>
                       </div>
                       <div style={{ display: 'flex', gap: 6 }}>
@@ -509,7 +586,14 @@ export default function App() {
                       {uncertain > 0 && (
                         <button
                           className="pill pill-yellow"
-                          onClick={() => startQuiz(deck, 'practice', getFilteredQuestions(deck, 'uncertain'))}
+                          onClick={() => {
+                            const subset = getFilteredQuestions(deck, 'uncertain');
+                            startQuiz(
+                              deck,
+                              'practice',
+                              subset.length > 0 ? subset : getFilteredQuestions(deck, 'uncertain', false)
+                            );
+                          }}
                           title="Csak a bizonytalan (sárga) kérdések gyakorlása"
                         >
                           {uncertain} bizonytalan (sárga) →
@@ -518,7 +602,14 @@ export default function App() {
                       {lawCount > 0 && (
                         <button
                           className="pill pill-blue"
-                          onClick={() => startQuiz(deck, 'practice', getFilteredQuestions(deck, 'law'))}
+                          onClick={() => {
+                            const subset = getFilteredQuestions(deck, 'law');
+                            startQuiz(
+                              deck,
+                              'practice',
+                              subset.length > 0 ? subset : getFilteredQuestions(deck, 'law', false)
+                            );
+                          }}
                           title="Csak a jogszabály alapján jelölt (kék) kérdések gyakorlása"
                         >
                           {lawCount} kék (jogszabály) →
@@ -546,6 +637,15 @@ export default function App() {
                           {wrong} hibázott →
                         </button>
                       )}
+                      {knownCount > 0 && (
+                        <button
+                          className="pill pill-green"
+                          onClick={() => startQuiz(deck, 'practice', getFilteredQuestions(deck, 'known'))}
+                          title="Már tudom jelölésű kérdések átismétlése"
+                        >
+                          ✓ {knownCount} már tudom →
+                        </button>
+                      )}
                     </div>
 
                     <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
@@ -567,12 +667,25 @@ export default function App() {
                           flex: '1 1 180px',
                         }}
                       >
-                        <option value="all">Összes kérdés ({total})</option>
+                        <option value="all">
+                          {hideKnown && knownCount > 0 ? 'Összes (tudottak nélkül)' : 'Összes kérdés'} (
+                          {getFilteredQuestions(deck, 'all').length})
+                        </option>
+                        <option value="unknown">Még nem tudom ({total - knownCount})</option>
+                        <option value="known">Már tudom ({knownCount})</option>
                         <option value="wrong">Csak a hibázottak ({wrong})</option>
-                        <option value="unanswered">Még nem látott ({total - answered})</option>
-                        <option value="uncertain">Sárga / bizonytalan ({uncertain})</option>
-                        <option value="law">Kék / jogszabály ({lawCount})</option>
-                        <option value="unmarked">Jelöletlen válaszúak ({unmarked})</option>
+                        <option value="unanswered">
+                          Még nem látott ({getFilteredQuestions(deck, 'unanswered').length})
+                        </option>
+                        <option value="uncertain">
+                          Sárga / bizonytalan ({getFilteredQuestions(deck, 'uncertain').length})
+                        </option>
+                        <option value="law">
+                          Kék / jogszabály ({getFilteredQuestions(deck, 'law').length})
+                        </option>
+                        <option value="unmarked">
+                          Jelöletlen válaszúak ({getFilteredQuestions(deck, 'unmarked').length})
+                        </option>
                         <option value="uncertain_or_unmarked">
                           Bizonytalan + jelöletlen ({getFilteredQuestions(deck, 'uncertain_or_unmarked').length})
                         </option>
