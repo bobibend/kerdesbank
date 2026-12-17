@@ -41,6 +41,7 @@ export default function App() {
   // Quiz configuration
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
   const [quizMode, setQuizMode] = useState<QuizMode>('practice');
+  const [quizSessionId, setQuizSessionId] = useState(0);
   const [shuffleQ, setShuffleQ] = useState(true);
   const [shuffleOpts, setShuffleOpts] = useState(false);
   const [filterByDeck, setFilterByDeck] = useState<Record<string, QuestionFilter>>({});
@@ -251,6 +252,7 @@ export default function App() {
     setActiveDeckId(deck.id);
     setQuizMode(mode);
     setQuizQuestions(prepared);
+    setQuizSessionId((id) => id + 1);
     setView('quiz');
   };
 
@@ -349,6 +351,7 @@ export default function App() {
 
       {view === 'quiz' && activeDeck && (
         <QuizView
+          key={quizSessionId}
           deckTitle={activeDeck.title}
           questions={quizQuestions}
           mode={quizMode}
@@ -356,7 +359,13 @@ export default function App() {
           onRecordAnswer={handleRecordAnswer}
           onToggleOptionCorrect={handleToggleOptionCorrect}
           onExit={() => setView('home')}
-          onRetryWrong={(wrong) => startQuiz(activeDeck, quizMode, wrong)}
+          onRetryWrong={(wrong) =>
+            startQuiz(
+              activeDeck,
+              quizMode,
+              wrong.map((w) => activeDeck.questions.find((q) => q.id === w.id) ?? w)
+            )
+          }
         />
       )}
 
